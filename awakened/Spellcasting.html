@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spellcasting · Awakened · The Rim by Night</title>
+<meta name="description" content="For exact roll rules, Yantra caps, Paradox and Disbelief numbers, and why a spell might not cast, see Spellcasting: rules and numbers.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/awakened/Spellcasting.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Spellcasting · Awakened · The Rim by Night">
+<meta property="og:description" content="For exact roll rules, Yantra caps, Paradox and Disbelief numbers, and why a spell might not cast, see Spellcasting: rules and numbers.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/awakened-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="awakened" style="--accent: #6670c8; --pale: #a9b1f3">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Awakened: pages</button>
+  <nav class="side" id="menu" aria-label="Awakened pages">
+  <a class="side-home" href="./">Awakened</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Awakened.html">Being Awakened</a>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Magic</summary>
+    <ul>
+      <li><a href="Spellcasting.html" aria-current="page">Spellcasting</a>
+        <ul><li><a href="Spellcasting-Details.html">Spellcasting: rules and numbers</a></li></ul>
+</li>
+      <li><a href="Hedge-Magic.html">Hedge magic</a>
+</li>
+      <li><a href="Places-and-Items.html">Places and items</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="The-Consilium.html">The Consilium</a>
+</li>
+      <li><a href="The-Sworn-Consilium.html">The sworn Consilium</a>
+</li>
+      <li><a href="Enemies.html">Enemies</a>
+</li>
+      <li><a href="Living-with-Others.html">Living with others</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Spells.html">Every spell</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Awakened</a></li>
+<li>Magic</li>    </ol></nav>
+    <h1>Spellcasting</h1>
+<p>
+For exact roll rules, Yantra caps, Paradox and Disbelief numbers, and why a spell might not cast, see <a href="Spellcasting-Details.html">Spellcasting: rules and numbers</a>.</p>
+<h2 id="rotes-praxes-and-improvised-spells">Rotes, Praxes and improvised spells<a class="anchor" href="#rotes-praxes-and-improvised-spells" aria-label="Link to Rotes, Praxes and improvised spells">#</a></h2>
+<p>
+Some spells are worked from another one in the book: Flight from Levitation, Wash Clean from Shaping, and the rest. Each says so at the top of its description. Knowing the first spell’s rote, or its Praxis, teaches the ones worked from it.</p>
+<ul>
+<li>
+<strong>Rotes</strong> are spells she knows by heart. They add the mudra, her best rote Skill, to the pool.</li>
+<li>
+<strong>Praxes</strong> are spells she has mastered. Three successes count as exceptional.</li>
+<li>
+<strong>Improvised</strong> spells are anything her Arcana reach. Outside her Ruling Arcana they cost a Mana.</li>
+</ul>
+<p>
+Spells sit on one power tile per Arcanum. Click one to cast it with its preset, or right-click it to open the builder. In the builder, <strong>Save as default</strong> changes what the button casts, and <strong>Save as a button</strong> gives the setup a name and a button of its own, so one rote or Praxis can have several. The Spells page of the Awakened tab shows each Arcanum’s spells as icons, as the Kindred tab shows Disciplines: click one to take it off the bar or put it back. Faint icons are rotes in her Order’s library she hasn’t learned.</p>
+<p>
+An Order’s library, the Consilium’s rote and grimoire, and Scribe Grimoire open one spell list with a search box, a chip for each Arcanum and dot rating, and “Can pick only”.</p>
+<h2 id="the-builder">The builder<a class="anchor" href="#the-builder" aria-label="Link to The builder">#</a></h2>
+<p>
+“Cast a spell” opens the builder. Pick a spell, then set:</p>
+<ul>
+<li>
+<strong>Potency, Duration and Scale.</strong> Each step past the free ones takes 2 dice off the pool.</li>
+<li>
+<strong>Range:</strong> touch, or sensory to reach anyone she can see.</li>
+<li>
+<strong>Casting Time:</strong> instant, or a ritual that takes longer and gets more help.</li>
+<li>
+<strong>Reach:</strong> Advanced factors and the spell’s own Reach effects. Reach past her free Reach rolls Paradox.</li>
+<li>
+<strong>Yantras:</strong> High Speech, concentration, runes, Path or Order tools (+1 die), a sacrament (+1, +2 from 50 silver, or +3 from 500 silver) and a Dedicated tool (-2 Paradox dice). Gnosis limits how many Yantras a cast can hold, and Yantras add 5 dice at most. An instant cast holds one without slowing down; each extra Yantra takes a turn. Carrying an Anomaly void shard adds 1 die to the spell and 1 Paradox die.</li>
+</ul>
+<p>
+A line that does nothing on the picked spell (Potency on a spell that never reads it, Duration on an instant one, Scale on a spell cast on herself) is left out, and its row stays empty so the window keeps its shape.</p>
+<p>
+The pool is Gnosis + Arcanum + Yantras. At -6 or worse, the spell can’t be cast.</p>
+<p>
+The tab’s <strong>Willpower</strong> habit says when the mage spends Willpower on her own. <strong>Never spend</strong>; <strong>To resist</strong> (the default), a point adds two to Resolve or Composure against a hostile spell or power as it lands; <strong>Spend freely</strong>, which also puts a point into each casting for three more dice. Letting a spell go and Scrutiny ask for Willpower as before, whatever the habit says.</p>
+<h2 id="sensory-range">Sensory range<a class="anchor" href="#sensory-range" aria-label="Link to Sensory range">#</a></h2>
+<p>
+A Sensory spell reaches as far as the mage can see: 24 cells times her Sight capacity, from 12 to 36. A healthy pair of eyes gives 24, bionic eyes about 30, and a lost or damaged eye shortens it. The spell’s tooltip says it: “Range: 30 cells (from sight)”. The Awakened setting “Sensory range from sight” (on by default) turns it off, and every mage then reaches a flat 24.</p>
+<p>
+Mage Sight, the Knowing spells, Growth, Room spells and Space’s view use the same range. Two things reach past it: sympathetic casting through a link, and Space’s Scrying, which lifts the fog on a spot and lets her cast sensory spells there with its first Reach.</p>
+<h2 id="rituals">Rituals<a class="anchor" href="#rituals" aria-label="Link to Rituals">#</a></h2>
+<p>
+Set Casting Time to a ritual in the builder. A ritual gives her time for runes and lets others help. How long it takes goes by her
+Gnosis:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Gnosis, One stretch"><table class="cols-2"><thead><tr><th scope="col">Gnosis</th><th scope="col">One stretch</th></tr></thead><tbody>
+<tr><td data-label="Gnosis">1 and 2</td><td data-label="One stretch">3 hours</td></tr>
+<tr><td data-label="Gnosis">3 and 4</td><td data-label="One stretch">1 hour</td></tr>
+<tr><td data-label="Gnosis">5 and 6</td><td data-label="One stretch">30 minutes</td></tr>
+<tr><td data-label="Gnosis">7 and 8</td><td data-label="One stretch">10 minutes</td></tr>
+<tr><td data-label="Gnosis">9 and 10</td><td data-label="One stretch">1 minute</td></tr>
+</tbody></table></div>
+<p>
+She can stay longer for more dice: each extra stretch adds one, up to five.</p>
+<p>
+Helpers walk over when it starts, and count only if they’re still within 4 cells of her when it ends.</p>
+<ul>
+<li>
+<strong>A mage</strong> rolls Gnosis + the spell’s Arcanum and adds their successes to hers. One who couldn’t cast the spell alone rolls Gnosis
+at -3. A helper can roll Paradox too.</li>
+<li>
+<strong>Anyone else</strong> adds one die, however many of them there are.</li>
+</ul>
+<h2 id="choices-after-the-cast">Choices after the cast<a class="anchor" href="#choices-after-the-cast" aria-label="Link to Choices after the cast">#</a></h2>
+<p>
+Some spells ask something once they land: which works a homunculus does, which animal to become, who to call. A window opens and the game pauses. Click an option to tick it and click it again to untick it, then press Done. If that pick leads to another question, it appears as the next step. Call off gives the Mana back.</p>
+<h2 id="lasting-spells">Lasting spells<a class="anchor" href="#lasting-spells" aria-label="Link to Lasting spells">#</a></h2>
+<p>
+A lasting spell counts against her Spell Control (her Gnosis, plus her Sanctum’s rating while she’s inside it). The tab lists each one with End, Let go (1 Willpower) and Let go safely (a Willpower dot).</p>
+<p>
+Going over the limit never ends a spell she holds. The cast costs one more Reach, plus one for each spell already over, and Reach past
+free risks Paradox. The game asks first when a spell you order would take her over the limit. Once she’s over, a power that would roll Paradox says so beside its cost.</p>
+<h2 id="paradox">Paradox<a class="anchor" href="#paradox" aria-label="Link to Paradox">#</a></h2>
+<p>
+Reach past free rolls Paradox dice by Gnosis. More dice come from outsiders watching, inured spells, the Abyss in her Pattern and earlier rolls this hour. The tab sets a policy: contain, release, or contain only when 5 or more dice come up.</p>
+<ul>
+<li>
+<strong>Containing</strong> rolls Wisdom. Each cancelled success is a bashing wound, and the rest becomes Backlash or Imago.</li>
+<li>
+<strong>Releasing</strong> spends the Reach on an Abyssal Tilt on the map, a new subject, or a warped spell.</li>
+<li>
+A Condition left to lapse adds the Abyss to her Pattern. The Scour button ends it at the price of a lethal cut.</li>
+</ul>
+<h2 id="paradox-witnesses">Paradox witnesses<a class="anchor" href="#paradox-witnesses" aria-label="Link to Paradox witnesses">#</a></h2>
+<p>
+Who counts as an outsider who saw a vulgar spell is Core’s shared witness rule, the same for every Rim by Night mod:</p>
+<ul>
+<li>
+<strong>Range:</strong> 20 cells (Core’s “Witness range” setting, 10 to 40), times the witness’s Sight capacity.</li>
+<li>
+<strong>Awake:</strong> a sleeping or downed Sleeper sees nothing, and neither does anyone without line of sight.</li>
+<li>
+<strong>Dark:</strong> the range halves when the mage stands in the dark, unless the witness has dark vision (the gene, a VPE Darkvision, or Nightvision) or a lamp, torch or fire lights her.</li>
+<li>
+<strong>Weather:</strong> rain, snow and fog shorten it outdoors, as they shorten a shot.</li>
+<li>
+<strong>Smoke:</strong> blind smoke on the line between them blocks the view, ours and VPE’s Smokepop included.</li>
+</ul>
+<p>
+Casting inside a Sanctum counts only those in the room, and Incognito Presence leaves none. A colonist, or anyone supernatural, isn’t a witness. The Lex Magica’s mage watchers use the same sight rule. Core’s settings “Darkness hides acts” and “Smoke hides acts” turn those two off.</p>
+<h3 id="sleepers-and-the-knowing">Sleepers and the knowing<a class="anchor" href="#sleepers-and-the-knowing" aria-label="Link to Sleepers and the knowing">#</a></h3>
+<p>
+The mod’s settings have a page called “Sleepers and the knowing”. It lists every xenotype, every custom xenotype and every humanlike race except Human. They all start as Sleepers. Untick “Counts as a Sleeper” on a row to make that kind knowing, or use “All knowing” to mark every row at once. A knowing pawn who sees a vulgar spell adds nothing to Paradox, Disbelief or the Lex. The setting is global and applies at once to every mage. Other mods’ witness rules don’t change.</p>
+<h2 id="disbelief">Disbelief<a class="anchor" href="#disbelief" aria-label="Link to Disbelief">#</a></h2>
+<p>
+How hard the Lie presses back on your mages, from 0 to 100, shown on the Awakened tab’s Overview.
+A Sleeper from outside the colony who saw a vulgar spell adds 4 once they get away from the map,
+twice that for a trader, and 10 at most for one caravan. The witness already added a Paradox die
+to the spell they saw; the score never adds that die again. It falls by about a third of a point a
+day, slower once it’s high.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Level, Score, What happens"><table class="cols-3"><thead><tr><th scope="col">Level</th><th scope="col">Score</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><td data-label="Level">Quiet</td><td data-label="Score">under 20</td><td data-label="What happens">Nothing</td></tr>
+<tr><td data-label="Level">Whispers</td><td data-label="Score">20</td><td data-label="What happens">A letter</td></tr>
+<tr><td data-label="Level">Disbelief</td><td data-label="Score">40</td><td data-label="What happens">Vulgar spells roll one more Paradox die</td></tr>
+<tr><td data-label="Level">Notice</td><td data-label="Score">60</td><td data-label="What happens">The Consilium’s Sentinel asks who keeps casting where Sleepers can see</td></tr>
+<tr><td data-label="Level">Hunted</td><td data-label="Score">80</td><td data-label="What happens">Two more Paradox dice, and the Seers of the Throne raid within three days</td></tr>
+</tbody></table></div>
+<p>
+When the Sentinel asks (or once 12 points are laid on one mage), name the mage and half of it is
+cleaned up, take the blame as a colony, or refuse. Standing with the Consilium moves 5 up, 5 down,
+or 15 down (a Status dot).</p>
+<h2 id="dissonance">Dissonance<a class="anchor" href="#dissonance" aria-label="Link to Dissonance">#</a></h2>
+<p>
+An obvious lasting spell that outsiders saw cast can be worn down by their disbelief. An hour after the cast they make one roll
+together: the steadiest one’s Integrity, usually 7, with better odds the more of them there were. The spell’s dots come off their
+successes. Each success left over takes a step off the spell, and with no steps left it ends. An exceptional success also cuts an
+Advanced Duration down to a short one.</p>
+<p>
+Cast it out of sight and none of this happens. A spell with more dots stands up to it better.</p>
+<h2 id="mage-armor">Mage Armor<a class="anchor" href="#mage-armor" aria-label="Link to Mage Armor">#</a></h2>
+<p>
+With 2 dots in an Arcanum she gets the <strong>Mage Armor</strong> button. It costs 1 Mana, lasts an hour and uses her strongest Arcanum. Which
+Arcanum it is makes no difference, only its dots.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Dots, Sharp and blunt armor, Melee dodge"><table class="cols-3"><thead><tr><th scope="col">Dots</th><th scope="col">Sharp and blunt armor</th><th scope="col">Melee dodge</th></tr></thead><tbody>
+<tr><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Sharp and blunt armor">+24%</td><td data-label="Melee dodge">+4</td></tr>
+<tr><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Sharp and blunt armor">+36%</td><td data-label="Melee dodge">+6</td></tr>
+<tr><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Sharp and blunt armor">+48%</td><td data-label="Melee dodge">+8</td></tr>
+<tr><td data-label="Dots"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Sharp and blunt armor">+60%</td><td data-label="Melee dodge">+10</td></tr>
+</tbody></table></div>
+<p>
+With <strong>Casting unasked</strong> on, she puts it up herself in a fight.</p>
+<h2 id="shapes-and-energies">Shapes and energies<a class="anchor" href="#shapes-and-energies" aria-label="Link to Shapes and energies">#</a></h2>
+<p>
+Thunderbolt, Telekinetic Strike and Piercing Earth each have more than one energy, picked on the builder as a button of its own. Thunderbolt throws a Lightning Bolt, a Fire Bolt (it can set them alight), a Frost Bolt (it chills toward hypothermia), a Radiation Bolt (no wound, but toxic buildup) or a Thunderclap (a stun, a small bruise and deafness). Telekinetic Strike is a Force Blow, an Air Blade or a Force Spike. Piercing Earth is Crushing Earth, Stone Spikes, or a Sand Blast that blinds for a few seconds. The builder’s search finds a button by its name, so typing “fire” finds Thunderbolt.</p>
+<p>
+Any aimed damage spell also takes a shape on the builder. A bolt hits one target, or one more for each step of Scale. A line runs from the mage through the target, 12 to 24 cells long by Scale, and a wall stops it. A cone fans out 8 to 16 cells deep. A burst hits everyone round the target, out to the Scale’s radius. A ring hits everyone 4 to 10 cells round the mage, who is spared. A chain hits the target and jumps to the nearest person within 8 cells, once for each subject the Scale allows, so 16 subjects is 16 jumps. Advanced Scale makes every shape bigger still. No one inside a line, cone, burst or ring can dodge it, and only a chain’s jumps can miss. Friends are hit as well, unless the mage pays a Reach to spare her side.</p>
+<p>
+<strong>Aiming at the ground.</strong> A line, cone, burst or ring can be aimed at any cell in range, with no target. The shape is laid from that cell and hits what’s in it, with no roll to hit. A plain bolt still needs a target, and a chain a creature to start from.</p>
+<p>
+<strong>Buildings and items.</strong> Forces, Matter and Space shapes also hit the buildings and items in their cells (fire still lights what burns). Life, Death, Mind, Spirit, Prime, Fate and Time shapes stay on creatures; Radiance still hits ghosts. A Forces, Matter or Space bolt can be aimed at a building too: a wall, a door, a turret, a mech structure. A wall that stops a Forces, Matter or Space shape takes its damage, and the shape still ends there. The other Arcana stop at walls without harming them.</p>
+<p>
+<strong>Breach.</strong> With 3 dots in the spell’s Arcanum, a Forces, Matter or Space spell does double damage to walls and doors. Below 3 it’s normal damage. The setting “Spells break walls” (on) turns the building hits off; aiming at the ground still works.</p>
+<h2 id="healing">Healing<a class="anchor" href="#healing" aria-label="Link to Healing">#</a></h2>
+<p>
+Knit heals light wounds, worst first, and Mend all kinds but aggravated: 2 wounds’ worth a Potency. Mend also sets every broken bone on every cast, outside that count, with no Reach. Both have a “fill the blood” Reach that clears blood loss, and fills hemogen with Biotech. Regeneration’s Lasting Reach (1 Reach and 1 Mana) keeps the regrown part when the spell ends, as an Indefinite Duration does. For which wounds are bashing, lethal or aggravated, and what heals them, see <a href="../core/Wounds.html">Wounds: bashing, lethal, aggravated</a>.</p>
+<h2 id="attacking-with-magic">Attacking with magic<a class="anchor" href="#attacking-with-magic" aria-label="Link to Attacking with magic">#</a></h2>
+<p>
+On the Awakened tab’s Conduct page, <strong>Attacks with</strong> sets what the mage fights with:</p>
+<ul>
+<li>
+<strong>Weapons</strong>: her gun or blade. Autocast still casts what its own setting allows.</li>
+<li>
+<strong>Magic</strong>: the hardest-hitting aimed attack rote that can reach the enemy, with its saved setup from Cast a Spell.
+Her weapon takes over only when no rote can go (out of range or sight, no Mana or Spell Control to spare).</li>
+<li>
+<strong>Smart</strong> (the default): a rote when it hits harder than her weapon. She keeps to the weapon while her Mana is under
+a quarter, and won’t cast an Obvious rote with Sleepers watching or one that would go past her Spell Control.</li>
+</ul>
+<p>
+Drafted, a right-click on an enemy casts the rote, as a right-click fires a gun. Undrafted, she casts it wherever she
+would shoot, whatever the autocast setting.</p>
+<p>
+The cast is the power button’s own, so rolls, Paradox and witnesses work as they always do.</p>
+<h2 id="weapon-glyphs">Weapon glyphs<a class="anchor" href="#weapon-glyphs" aria-label="Link to Weapon glyphs">#</a></h2>
+<p>
+Six touch spells put a glyph on a fighter’s weapon for the spell’s Duration. The weapon glows in the Arcanum’s colour,
+and every swing and shot leaves a trail. Each comes with the rote of the spell it was worked from, and each costs one
+Reach.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Glyph, Worked from, What it does"><table class="cols-3"><thead><tr><th scope="col">Glyph</th><th scope="col">Worked from</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Glyph">Force Wave</td><td data-label="Worked from">Kinetic Blow (Forces)</td><td data-label="What it does">A melee blow carries on as a blade of force: the first enemy within Potency x2 cells behind the target takes it at half</td></tr>
+<tr><td data-label="Glyph">Long Reach</td><td data-label="Worked from">Kinetic Blow (Forces, and Space 2)</td><td data-label="What it does">Melee blows land from up to Potency cells off</td></tr>
+<tr><td data-label="Glyph">Supernal Rounds</td><td data-label="Worked from">Ephemeral Enchantment (Prime)</td><td data-label="What it does">+10% armour piercing a Potency on shots, and they hit beings in Twilight</td></tr>
+<tr><td data-label="Glyph">Grave Edge</td><td data-label="Worked from">Shadow Crafting (Death)</td><td data-label="What it does">Each wound heals 10% a Potency slower for a day</td></tr>
+<tr><td data-label="Glyph">Doom Mark</td><td data-label="Worked from">Monkey’s Paw (Fate)</td><td data-label="What it does">Each hit lays a stack of Doom</td></tr>
+<tr><td data-label="Glyph">Keen Edge</td><td data-label="Worked from">Alter Integrity (Matter)</td><td data-label="What it does">+10% damage a Potency on every blow and shot</td></tr>
+</tbody></table></div>
+<p>
+The glyph sits on the wielder, so it follows them to the next weapon they pick up.</p>
+<h2 id="lost-attack-spells">Lost attack spells<a class="anchor" href="#lost-attack-spells" aria-label="Link to Lost attack spells">#</a></h2>
+<p>
+Eighteen attack spells are lost rotes: they don’t show in Cast a Spell until a tome teaches them, and no teacher or
+grimoire hands them out. Each is worked from a spell in the book, and each names its tome in its description.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 5: Spell, Arcanum, What it does"><table class="cols-3"><thead><tr><th scope="col">Spell</th><th scope="col">Arcanum</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Spell">Mana Bolt</td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td><td data-label="What it does">Mana Darts (never miss), Mana Lance (a line), Aether Blast (a burst that throws them back)</td></tr>
+<tr><td data-label="Spell">Radiance</td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td><td data-label="What it does">A burst of light: half damage, x2 the full on beings in Twilight, and it blinds</td></tr>
+<tr><td data-label="Spell">Acid Arrows</td><td data-label="Arcanum"><a href="Spells-Matter.html">Matter</a></td><td data-label="What it does">Acid burns, and worn armour loses 10% a Potency</td></tr>
+<tr><td data-label="Spell">Frost Shards</td><td data-label="Arcanum"><a href="Spells-Matter.html">Matter</a></td><td data-label="What it does">Piercing wounds and a chill (needs Forces 1)</td></tr>
+<tr><td data-label="Spell">Shrapnel</td><td data-label="Arcanum"><a href="Spells-Matter.html">Matter</a></td><td data-label="What it does">A cone of cuts from rubble within 3 cells of the caster</td></tr>
+<tr><td data-label="Spell">Bone Shards</td><td data-label="Arcanum"><a href="Spells-Death.html">Death</a></td><td data-label="What it does">A corpse bursts, piercing every enemy round it</td></tr>
+<tr><td data-label="Spell">Grave Claws</td><td data-label="Arcanum"><a href="Spells-Death.html">Death</a></td><td data-label="What it does">Cuts, and held a second a Potency</td></tr>
+<tr><td data-label="Spell">Life Leech</td><td data-label="Arcanum"><a href="Spells-Death.html">Death</a></td><td data-label="What it does">Half the harm heals the caster (needs Life 2)</td></tr>
+<tr><td data-label="Spell">Telekinetic Throw</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="What it does">The heaviest loose thing near the caster hurled at the target</td></tr>
+<tr><td data-label="Spell">Telekinetic Choke</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="What it does">Consciousness -10% a Potency while it lasts</td></tr>
+<tr><td data-label="Spell">Fireball</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="What it does">A burst of burns, and the ground catches</td></tr>
+<tr><td data-label="Spell">Bleed</td><td data-label="Arcanum"><a href="Spells-Life.html">Life</a></td><td data-label="What it does">Gashes that bleed hard</td></tr>
+<tr><td data-label="Spell">Turncoat</td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="What it does">The target fights for the caster’s side (needs Mind 4, two Reaches)</td></tr>
+<tr><td data-label="Spell">Psychic Feedback</td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="What it does">Half the blow also hits the target’s nearest friend</td></tr>
+<tr><td data-label="Spell">Rift</td><td data-label="Arcanum"><a href="Spells-Space.html">Space</a></td><td data-label="What it does">Cuts along a line</td></tr>
+<tr><td data-label="Spell">Flurry</td><td data-label="Arcanum"><a href="Spells-Time.html">Time</a></td><td data-label="What it does">A Potency of melee blows with no pause</td></tr>
+<tr><td data-label="Spell">Rust</td><td data-label="Arcanum"><a href="Spells-Time.html">Time</a></td><td data-label="What it does">Weapon and armour lose 10% a Potency, no wound</td></tr>
+<tr><td data-label="Spell">Spirit Claws</td><td data-label="Arcanum"><a href="Spells-Spirit.html">Spirit</a></td><td data-label="What it does">Extra wounds on Garou, Fera, fomori and spirits</td></tr>
+</tbody></table></div>
+<h2 id="shadow-fighter">Shadow fighter<a class="anchor" href="#shadow-fighter" aria-label="Link to Shadow fighter">#</a></h2>
+<p>
+Shadow Sculpting has a Reach effect, “the shadow fights” (2 Reaches): instead of a figure that draws enemies, the
+caster’s shadow stands up in Twilight and fights for the Duration, going for her enemies within 12 cells. It’s weak,
+but its blows reach the living, and only harm that touches Twilight can hurt it. It fades when the spell ends.</p>
+<h2 id="bone-magic-and-bottled-mana">Bone magic and bottled Mana<a class="anchor" href="#bone-magic-and-bottled-mana" aria-label="Link to Bone magic and bottled Mana">#</a></h2>
+<ul>
+<li>
+<strong>Bone Armour</strong> (from Shadow Crafting): a corpse’s bones close round the caster as armour for the Duration, and the
+body is left a skeleton.</li>
+<li>
+<strong>Bone Thrall</strong> (from Quicken Corpse): a corpse rises at once as a fast fighter that does no work, and falls apart
+when the spell ends.</li>
+<li>
+<strong>Bottle Mana</strong> (from Channel Mana): the caster pours up to Potency of their own Mana into a stone chunk beside them,
+and it becomes that many hallow stones.</li>
+</ul>
+<h2 id="cantrips">Cantrips<a class="anchor" href="#cantrips" aria-label="Link to Cantrips">#</a></h2>
+<p>
+With the <strong>Cantrips</strong> setting on (off by default), every mage knows a cantrip for each Arcanum they have a dot in: a
+small aimed spell of one wound, with a range of Gnosis x10 cells. They’re obvious, so Paradox rolls as usual. With the
+setting off they’re hidden and can’t be cast.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 6: Cantrip, Arcanum, The wound"><table class="cols-3"><thead><tr><th scope="col">Cantrip</th><th scope="col">Arcanum</th><th scope="col">The wound</th></tr></thead><tbody>
+<tr><td data-label="Cantrip">Spark</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="The wound">Burn</td></tr>
+<tr><td data-label="Cantrip">Mote</td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td><td data-label="The wound">Bashing, and it hits beings in Twilight</td></tr>
+<tr><td data-label="Cantrip">Grave chill</td><td data-label="Arcanum"><a href="Spells-Death.html">Death</a></td><td data-label="The wound">Bashing, and a small chill</td></tr>
+<tr><td data-label="Cantrip">Jinx</td><td data-label="Arcanum"><a href="Spells-Fate.html">Fate</a></td><td data-label="The wound">Bashing, and a stack of Doom</td></tr>
+<tr><td data-label="Cantrip">Sting</td><td data-label="Arcanum"><a href="Spells-Life.html">Life</a></td><td data-label="The wound">Bashing, and +5% pain for an hour</td></tr>
+<tr><td data-label="Cantrip">Pebble</td><td data-label="Arcanum"><a href="Spells-Matter.html">Matter</a></td><td data-label="The wound">Blunt</td></tr>
+<tr><td data-label="Cantrip">Twinge</td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="The wound">Bashing to the head</td></tr>
+<tr><td data-label="Cantrip">Snag</td><td data-label="Arcanum"><a href="Spells-Space.html">Space</a></td><td data-label="The wound">Cut</td></tr>
+<tr><td data-label="Cantrip">Nip</td><td data-label="Arcanum"><a href="Spells-Spirit.html">Spirit</a></td><td data-label="The wound">Bashing, and it hits spirits</td></tr>
+<tr><td data-label="Cantrip">Tick</td><td data-label="Arcanum"><a href="Spells-Time.html">Time</a></td><td data-label="The wound">Bashing, and -10% speed for a second</td></tr>
+</tbody></table></div>
+<h2 id="doom">Doom<a class="anchor" href="#doom" aria-label="Link to Doom">#</a></h2>
+<p>
+A hex, Grave Misfortune, Pariah and Doom Mark each lay a stack of Doom: -5 aim and dodge a stack, for a day. The
+third stack goes off at once. A gun jams, or the target trips and falls, and the stacks clear.</p>
+<h2 id="combinations">Combinations<a class="anchor" href="#combinations" aria-label="Link to Combinations">#</a></h2>
+<p>
+A spell checks what’s already on its target. A word over the target says when one fires.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 7: Already on the target, Hit by, What happens, Word"><table class="cols-4"><thead><tr><th scope="col">Already on the target</th><th scope="col">Hit by</th><th scope="col">What happens</th><th scope="col">Word</th></tr></thead><tbody>
+<tr><td data-label="Already on the target">Chilled (Frost Bolt, cold, Grave Edge’s grave cold)</td><td data-label="Hit by">Lightning or a blunt blow</td><td data-label="What happens">+50% damage, and the chill ends</td><td data-label="Word">Shattered</td></tr>
+<tr><td data-label="Already on the target">Lifted, levitating or flying</td><td data-label="Hit by">Control Gravity’s heavy pull</td><td data-label="What happens">They fall: a wound a Potency, and they’re knocked down</td><td data-label="Word">Dropped</td></tr>
+<tr><td data-label="Already on the target">On Cold Snap’s ice</td><td data-label="Hit by">Telekinetic Strike, a throw or Mana Bolt’s blast</td><td data-label="What happens">They slide 3 cells further</td><td data-label="Word">Bowled</td></tr>
+<tr><td data-label="Already on the target">Burning</td><td data-label="Hit by">Frost Bolt, Frost Shards, any frostbite, or Cold Snap’s ice</td><td data-label="What happens">The fire goes out, and the steam blinds everyone beside them</td><td data-label="Word">Steam</td></tr>
+<tr><td data-label="Already on the target">Corroded (a machine)</td><td data-label="Hit by">A cut, stab, blunt or crushing spell</td><td data-label="What happens">It ignores armour</td><td data-label="Word">Rent</td></tr>
+<tr><td data-label="Already on the target">Under heavy gravity</td><td data-label="Hit by">A spell that stuns or knocks down</td><td data-label="What happens">The stun lasts twice as long</td><td data-label="Word">Pinned</td></tr>
+<tr><td data-label="Already on the target">The caster’s Doom</td><td data-label="Hit by">Dying, by any means</td><td data-label="What happens">The body rises at once as the caster’s bone thrall for an hour</td><td data-label="Word">Claimed</td></tr>
+<tr><td data-label="Already on the target">Enervated or degraded Stamina</td><td data-label="Hit by">Withering, Life Leech or Rotting Flesh</td><td data-label="What happens">+50% damage</td><td data-label="Word">Withered</td></tr>
+<tr><td data-label="Already on the target">A Dispel Magic that got through</td><td data-label="Hit by">The next spell</td><td data-label="What happens">No Withstand</td><td data-label="Word">Bare</td></tr>
+<tr><td data-label="Already on the target">A hex, and blinded, dazzled or sand-blinded</td><td data-label="Hit by">Their own shot misses</td><td data-label="What happens">It hits the nearest of their friends within 5 cells</td><td data-label="Word">Ill-starred</td></tr>
+<tr><td data-label="Already on the target">Chronos’ Curse</td><td data-label="Hit by">Any damage spell</td><td data-label="What happens">The wound lands again at half, a second later</td><td data-label="Word">Echo</td></tr>
+<tr><td data-label="Already on the target">Slowed</td><td data-label="Hit by">Telekinetic hold or Grave Claws</td><td data-label="What happens">Held twice as long</td><td data-label="Word">Frozen in time</td></tr>
+<tr><td data-label="Already on the target">Psychic Assault’s daze</td><td data-label="Hit by">Turncoat or Possession</td><td data-label="What happens">No Withstand</td><td data-label="Word">Broken will</td></tr>
+<tr><td data-label="Already on the target">Asleep (Dominate Sleep, a slumbering spirit)</td><td data-label="Hit by">Any damage spell</td><td data-label="What happens">x2 damage, no dodge. They wake</td><td data-label="Word">Ambushed</td></tr>
+<tr><td data-label="Already on the target">A gash (Bleed)</td><td data-label="Hit by">Life Leech</td><td data-label="What happens">The caster drinks twice as much</td><td data-label="Word">Into the blood</td></tr>
+<tr><td data-label="Already on the target">Wet (in water or the rain)</td><td data-label="Hit by">Lightning</td><td data-label="What happens">It jumps to the nearest enemy within 5 cells</td><td data-label="Word">Arcs</td></tr>
+<tr><td data-label="Already on the target">Burning</td><td data-label="Hit by">Aetheric Winds</td><td data-label="What happens">The fire runs a cell a Potency downwind</td><td data-label="Word">Fanned</td></tr>
+<tr><td data-label="Already on the target">Held by Telekinesis</td><td data-label="Hit by">Any aimed spell</td><td data-label="What happens">No dodge</td><td data-label="Word">Helpless</td></tr>
+<tr><td data-label="Already on the target">Two stacks of Doom</td><td data-label="Hit by">A hex</td><td data-label="What happens">The third goes off</td><td data-label="Word">Doomed</td></tr>
+</tbody></table></div>
+<h2 id="the-land">The land<a class="anchor" href="#the-land" aria-label="Link to The land">#</a></h2>
+<p>
+Matter can make and change the ground for good.</p>
+<ul>
+<li>
+Build from Nothing builds every blueprint and frame of the colony’s in its area at once, if the material is one the Potency reaches. It costs 1 Mana more for each step of Scale.</li>
+<li>
+Raise Stone puts natural rock of the map’s own stone on the empty ground in its area. A +2 Reach puts overhead mountain over it too, which can cave in and draw infestations.</li>
+<li>
+Reshape the Ground turns natural ground into soil, rich soil (Life 2 as well), sand, gravel, rough stone, marsh or shallow water. Floors and bridges are left alone, and nothing built turns to water.</li>
+<li>
+Vein of Ore turns a rock wall into a vein: compacted steel at Potency 1, silver and jade at 3, gold and plasteel at 4, uranium at 5.</li>
+<li>
+Shifting the Odds can give a lucky seam: for a day, plain rock mined on the map gives ore 5% of the time a Potency. A Reach names the ore.</li>
+<li>
+With Odyssey, State Change’s Molten ground (Forces 3 as well) turns the area to lava for the Duration. When it ends, the old ground comes back.</li>
+</ul>
+<h2 id="pocket-worlds">Pocket worlds<a class="anchor" href="#pocket-worlds" aria-label="Link to Pocket worlds">#</a></h2>
+<p>
+Pocket Dimension asks how its world looks: indoors (a roof and still air) or outdoors (open sky and soil), then natural (rock walls and rough ground) or built (smooth walls and floor). With Life 2 the ground is rich soil, and an indoor pocket gets spell lights bright enough for crops. With Forces 2 you pick its temperature: cold, cool, mild or hot.</p>
+<p>
+An Indefinite pocket gets a name and goes on the colony’s list. A later Pocket Dimension can open one of those instead of making a new one, and a pocket’s door on the map has a <strong>Leads to</strong> button to pick which pocket it opens on. Its Key still decides who passes. Each lasting pocket takes a Mana a week, from its maker first and then a Hallow on her map. After six days unpaid a letter warns that it closes the next day. When it closes, everything inside comes out beside its maker, or in the middle of the map if she has left.</p>
+<h2 id="more-tricks">More tricks<a class="anchor" href="#more-tricks" aria-label="Link to More tricks">#</a></h2>
+<ul>
+<li>
+Ex Nihilo’s A wall from nothing puts up a line of plain stone walls across the way from the mage to the spot, 3 cells and 2 more a step of Scale, for the Duration.</li>
+<li>
+Thunderbolt starts as a chain, jumping from the target to the next person near. Pick Bolt on the builder to hit one.</li>
+<li>
+Telekinetic Strike’s “throws them back” Reach sends whoever it hits a cell a Potency and knocks them down for a few seconds.</li>
+<li>
+Familiar’s “it helps round the house” Reach has the familiar clean and haul a little when it’s idle.</li>
+<li>
+Self-Repairing Machine cast along a sympathetic link at a person mends a piece of their gear, wherever they are, even with a caravan.</li>
+<li>
+Golem’s Stone giant (Matter 4) stands a natural rock wall up as a golem with an earth elemental’s body. It mines when it has no order, and goes back to rock when the spell ends.</li>
+<li>
+A servitor sends a letter every 30 days on what it did: messes swept, enemies warned of, things mended.</li>
+</ul>
+<h2 id="changing-kinds">Changing kinds<a class="anchor" href="#changing-kinds" aria-label="Link to Changing kinds">#</a></h2>
+<p>
+No spell makes anyone a vampire, a werewolf or a hunter. Two come close the other way.</p>
+<ul>
+<li>
+Cleanse the Body’s Flush the blood (Life 4 and Death 2, with Kindred) washes a vampire’s blood out of a ghoul. The ghouling ends and the years it held back catch up at once. A blood bond stays, since it’s in the mind.</li>
+<li>
+Supernal Dispellation’s Silence a nature (Prime 5) stops a vampire’s, werewolf’s or hunter’s powers for an hour a Potency: no gifts, no blood spent, no healing the way they should. The caster has to win a Clash of Wills against the subject’s Resolve plus three.</li>
+</ul>
+<h2 id="dlc-spells">DLC spells<a class="anchor" href="#dlc-spells" aria-label="Link to DLC spells">#</a></h2>
+<p>
+These show only with their DLC.</p>
+<ul>
+<li>
+Biotech: Transform Life’s Rewrite the blood (Life 5) adds a gene the colony knows from a genepack or one of its people, or takes a xenogene away. It goes back when the spell ends, unless the Duration is Indefinite. A Reach works on germline genes instead. Knit’s and Mend’s “fill the blood” Reach takes away blood loss and fills hemogen. Create Energy’s Current gives the mechanoids in its area a fifth of their energy a Potency, and Eradicate Energy’s Drain a mechanoid takes it away. Remote Control’s Mechanoid makes one fight for the caster for an hour a Potency, with no mechlink. A mechanitor’s mech is held unless the caster wins a Clash of Wills.</li>
+<li>
+Royalty: Psychic Genesis can open a psylink a level, or with Prime 3 close one a level. It stays, and it’s an Act of Hubris. See Psycasts and VPE below for the rest.</li>
+<li>
+Odyssey: Environmental Shield at Potency 5 keeps out vacuum entirely. Body Control’s “no breath needed” Reach does too. Teleportation’s To orbit (Space 5) sends someone to a gravship or platform where the colony is, inside where there’s air, or from orbit back home.</li>
+</ul>
+<h2 id="servants">Servants<a class="anchor" href="#servants" aria-label="Link to Servants">#</a></h2>
+<p>
+A golem, an Eidolon or a quickened corpse has no mind of its own. Its Order button gives it one standing order: haul, clean, mine, build, guard a spot, or follow its maker. With no order, a golem or an Eidolon works as a trained animal and cleans the home area when it’s idle. A quickened person keeps its own work and only takes Guard or Follow. Building leaves anything with a quality to the colonists.</p>
+<p>
+Create Life’s Homunculus (Life 5) makes a small pale body with nobody inside. It works like a golem: one standing order (haul, clean, mine, build, guard or follow), no food, sleep or mood, and it isn’t one of your colonists. A faint green shimmer rises off it. With Mind 5 it’s a real person instead, for two kinds of work you pick, from cleaning, hauling, growing, cutting plants, cooking, crafting, mining and construction, at 3 skill a Potency and nothing else.</p>
+<p>
+Bind Spirit’s An elemental (Spirit 4, and Forces 3 or Matter 3) raises one from its element near the spot: a fire, stone, water or open sky. Its Rank is the Potency, up to 3. Fire sets alight what it strikes and warms a room. Earth is slow, hard to hurt and mines. Water puts out fires and knocks down what it strikes. Air is fast, throws back what it strikes and blows gas away.</p>
+<p>
+A spirit made to serve by Command Spirit or Bind Spirit keeps a grudge. When the spell ends it may turn and fight, curse the caster with a bad mood, or slip away. With Spirit 1 a mage can right-click a spirit and <strong>bargain</strong> with it instead: a day’s service for Mana, its offering, or the bane it wants gone. A bargain leaves no grudge.</p>
+<p>
+Birth Spirit can make a servitor instead of a spirit: a small made spirit in Twilight over a room, with one task. A sweeper clears filth, a warden sends a letter when an enemy walks in, a hearth keeps the room at 21°C, a gardener makes plants grow a fifth faster, a mender gives damaged things back some hit points each day, and a lamp lights the room. Only Spirit sight sees it, as a small light over its spot. Cast Indefinite (Advanced Duration, slid to the end), it lasts for good.</p>
+<h2 id="chores">Chores<a class="anchor" href="#chores" aria-label="Link to Chores">#</a></h2>
+<p>
+Some spells take care of the dull work round the colony. Each one is a chore, so a mage whose Wisdom is Enlightened rolls Wisdom after it.</p>
+<ul>
+<li>
+Shaping can wash an area clean of filth, or cut its stone chunks into blocks.</li>
+<li>
+Nigredo and Albedo can take a corpse’s taint off clothes, or turn a slag chunk into steel.</li>
+<li>
+Without a Trace can hide that a corpse ever wore what the subject has on.</li>
+<li>
+Celestial Fire can bring the fuel it burns (blood, Gnosis, Conviction or Mana) to the caster as Mana, up to her Gnosis.</li>
+</ul>
+<h2 id="psycasts-and-vpe">Psycasts and VPE<a class="anchor" href="#psycasts-and-vpe" aria-label="Link to Psycasts and VPE">#</a></h2>
+<p>
+With Royalty, a mage and a psycaster notice each other. Vanilla Psycasts Expanded (VPE) adds more, and Hemosage’s and Puppeteer’s paths are read too. Awakened’s setting <strong>Psycast links</strong> (on) is one switch for all of it below. Without VPE only the vanilla parts run.</p>
+<p>
+<strong>Counters.</strong> A mage with Active Sight, not busy with a cast (and drafted, if she’s a colonist), can counter a hostile psycast cast in her sight within 30 cells. Prime 2 counters any psycast, Space 2 a skip, Mind 2 the rest. The Clash of Wills is her Gnosis + Arcanum against the caster’s psylink level + the psycast’s level. If her dots are under the psycast’s level the counter costs 1 Mana. A countered psycast still costs its psyfocus and heat. With VPE the Arcanum comes from the psycast’s path (table below), or Prime 2 for any, and the caster’s level counts at most 10.</p>
+<p>
+<strong>Sight.</strong> Prime or Mind sight marks a pawn with a psylink and shows its level; with VPE it lists its paths. A psycast flares as it’s cast.</p>
+<p>
+<strong>Shields.</strong> A pawn under Mental Shield resists a hostile psychic psycast, vanilla or VPE (Stun, Burden, Blinding Pulse, Beckon, Vertigo Pulse, Berserk, Berserk Pulse, Neuroquake, Word of Fear, Enthrall, Warlord’s orders, Puppeteer’s Puppet and Subjugation). One whose level is at or under the shield’s Potency fails; a higher one gets a Withstand roll of Resolve + Gnosis (Resolve alone for a Sleeper). The Words of vanilla Royalty aren’t hostile and pass.</p>
+<p>
+<strong>The mindless are deaf.</strong> The walking dead, Quicken Corpse zombies, bone thralls and VPE skeletons have 0% psychic sensitivity, so psychic psycasts fail on them. Vampires and ghosts keep their minds. Core’s “The mindless are deaf” setting turns this off.</p>
+<p>
+<strong>Mana and psyfocus.</strong> Channel Mana works on a pawn with a psylink: Give turns 1 Mana a Potency into 10% psyfocus each, and Take drains 20% psyfocus for each Mana it gives the caster.</p>
+<p>
+<strong>The Hallow focus.</strong> With Royalty a mage meditating at a waking Hallow draws psyfocus from the supernal focus: +8% focus strength for each dot of the Hallow’s rating. Only mages can use it.</p>
+<p>
+<strong>Path and cost.</strong> A mage with 2 or more dots in a VPE path’s Arcanum pays 10% less psyfocus for that path’s psycasts.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 8: Path, Arcanum, Path, Arcanum"><table class="cols-4"><thead><tr><th scope="col">Path</th><th scope="col">Arcanum</th><th scope="col">Path</th><th scope="col">Arcanum</th></tr></thead><tbody>
+<tr><td data-label="Path">Empath</td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="Path">Necropath</td><td data-label="Arcanum"><a href="Spells-Death.html">Death</a></td></tr>
+<tr><td data-label="Path">Skipmaster</td><td data-label="Arcanum"><a href="Spells-Space.html">Space</a></td><td data-label="Path">Staticlord</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td></tr>
+<tr><td data-label="Path">Conflagrator</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="Path">Archon</td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td></tr>
+<tr><td data-label="Path">Protector</td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td><td data-label="Path">Frostshaper</td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td></tr>
+<tr><td data-label="Path">Warlord</td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="Path">Wildspeaker</td><td data-label="Arcanum"><a href="Spells-Life.html">Life</a></td></tr>
+<tr><td data-label="Path">Chronopath</td><td data-label="Arcanum"><a href="Spells-Time.html">Time</a></td><td data-label="Path">Harmonist</td><td data-label="Arcanum"><a href="Spells-Fate.html">Fate</a></td></tr>
+<tr><td data-label="Path">Archotechist</td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td><td data-label="Path">Technomancer</td><td data-label="Arcanum"><a href="Spells-Matter.html">Matter</a></td></tr>
+<tr><td data-label="Path">Nightstalker</td><td data-label="Arcanum"><a href="Spells-Death.html">Death</a></td><td data-label="Path">Hemosage</td><td data-label="Arcanum"><a href="Spells-Life.html">Life</a></td></tr>
+<tr><td data-label="Path">Puppeteer</td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="Path"></td><td data-label="Arcanum"></td></tr>
+</tbody></table></div>
+<p>
+A path from another add-on counts as Prime. Spirit has no path. How another modder adds one is on <a href="Settings-and-FAQ.html#adding-a-psycast-path">Settings and FAQ</a>.</p>
+<p>
+<strong>Neural heat.</strong> A mage with a psylink (vanilla or VPE) has a checkbox under her Paradox policy on the Awakened tab: “Contain into neural heat”. With it on, a contained Paradox is taken as neural heat, 10 heat a wound, as long as it fits under her heat limit. Wounds that don’t fit are taken as bashing as before. It’s off by default.</p>
+<p>
+<strong>Eltex.</strong> With VPE, eltex counts as tass. Bottle Mana can fill an eltex piece (the mask, cape or psyring) with up to 3 Mana, and a mage can draw it back. Eltex gear can be made a Path tool.</p>
+<p>
+<strong>Death and Space.</strong> VPE’s summoned skeletons count as the walking dead for Death spells and Death sight, and Death or Spirit sight finds a pawn in Ghostwalk. Space sight shows a skipdoor and where it leads. Ward’s Seal Reach shuts skipdoors near the subject, and a Space 3 mage can walk through anyone’s.</p>
+<p>
+<strong>Supernal Dispellation.</strong> It ends a lasting psycast, vanilla or VPE, when its Potency is at or over the psycast’s level. Dispel Magic still works on spells only.</p>
+<h3 id="combinations-with-psycasts">Combinations with psycasts.<a class="anchor" href="#combinations-with-psycasts" aria-label="Link to Combinations with psycasts.">#</a></h3>
+<div class="table" tabindex="0" role="region" aria-label="Table 9: Already there, Hit by, What happens"><table class="cols-3"><thead><tr><th scope="col">Already there</th><th scope="col">Hit by</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><td data-label="Already there">Stunned (Stun, Vertigo Pulse)</td><td data-label="Hit by">A Forces electricity spell</td><td data-label="What happens">+50% damage</td></tr>
+<tr><td data-label="Already there">A Flashstorm on the map</td><td data-label="Hit by">Lightning Bolt and other Forces electricity</td><td data-label="What happens">+1 die, and the lightning costs no Mana</td></tr>
+<tr><td data-label="Already there">Blind smoke (Smokepop’s, or from our spells)</td><td data-label="Hit by">A Forces wind or air spell</td><td data-label="What happens">The smoke is pushed along its line</td></tr>
+<tr><td data-label="Already there">Wallraise’s rock</td><td data-label="Hit by">Shaping or Alter Integrity</td><td data-label="What happens">One Matter dot less to work it</td></tr>
+<tr><td data-label="Already there">VPE ice (an ice block, Frostshaper’s cold)</td><td data-label="Hit by">Forces or Matter</td><td data-label="What happens">+50% damage, and the ice breaks</td></tr>
+<tr><td data-label="Already there">Conflagrator’s fire</td><td data-label="Hit by">A Forces wind</td><td data-label="What happens">The fire spreads along it</td></tr>
+<tr><td data-label="Already there">VPE Liferot</td><td data-label="Hit by">A Death spell</td><td data-label="What happens">Twice the wounds</td></tr>
+</tbody></table></div>
+<p>
+In Core, Liferot, Steal Vitality, Age and Health Swap do nothing to vampires, the walking dead, ghosts or VPE skeletons: they have no life to take.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Settings-and-FAQ.html">Settings and FAQ</a></li><li><a href="Spellcasting-Details.html">Spellcasting: rules and numbers</a></li><li><a href="../core/Wounds.html">Wounds: bashing, lethal, aggravated</a> <span>The shared world</span></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Interface.html"><small>Previous</small>Menus and buttons</a><a rel="next" href="Spellcasting-Details.html"><small>Next</small>Spellcasting: rules and numbers</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#rotes-praxes-and-improvised-spells">Rotes, Praxes and improvised spells</a></li><li><a href="#the-builder">The builder</a></li><li><a href="#sensory-range">Sensory range</a></li><li><a href="#rituals">Rituals</a></li><li><a href="#choices-after-the-cast">Choices after the cast</a></li><li><a href="#lasting-spells">Lasting spells</a></li><li><a href="#paradox">Paradox</a></li><li><a href="#paradox-witnesses">Paradox witnesses</a></li><li><a href="#disbelief">Disbelief</a></li><li><a href="#dissonance">Dissonance</a></li><li><a href="#mage-armor">Mage Armor</a></li><li><a href="#shapes-and-energies">Shapes and energies</a></li><li><a href="#healing">Healing</a></li><li><a href="#attacking-with-magic">Attacking with magic</a></li><li><a href="#weapon-glyphs">Weapon glyphs</a></li><li><a href="#lost-attack-spells">Lost attack spells</a></li><li><a href="#shadow-fighter">Shadow fighter</a></li><li><a href="#bone-magic-and-bottled-mana">Bone magic and bottled Mana</a></li><li><a href="#cantrips">Cantrips</a></li><li><a href="#doom">Doom</a></li><li><a href="#combinations">Combinations</a></li><li><a href="#the-land">The land</a></li><li><a href="#pocket-worlds">Pocket worlds</a></li><li><a href="#more-tricks">More tricks</a></li><li><a href="#changing-kinds">Changing kinds</a></li><li><a href="#dlc-spells">DLC spells</a></li><li><a href="#servants">Servants</a></li><li><a href="#chores">Chores</a></li><li><a href="#psycasts-and-vpe">Psycasts and VPE</a></li></ul>
+  </nav>
+</div>
+<script type="application/json" id="moved">{"paradox-disbelief-and-dissonance": "Spellcasting-Details.html#paradox-disbelief-and-dissonance", "pools-factors-and-yantras": "Spellcasting-Details.html#pools-factors-and-yantras", "rituals-and-helpers": "Spellcasting-Details.html#rituals-and-helpers", "spellcasting-rules-and-numbers": "Spellcasting-Details.html", "why-a-spell-didnt-cast": "Spellcasting-Details.html#why-a-spell-didnt-cast"}</script><footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

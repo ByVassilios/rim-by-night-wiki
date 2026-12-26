@@ -1,0 +1,3113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestiary: Every creature and NPC · The Rim by Night</title>
+<meta name="description" content="Every creature, monster, spirit, hunter, and supernatural NPC across all The Rim by Night mods, with combat stats, armor, attacks, and DPS.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/bestiary/"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Bestiary: Every creature and NPC · The Rim by Night">
+<meta property="og:description" content="Every creature, monster, spirit, hunter, and supernatural NPC across all The Rim by Night mods, with combat stats, armor, attacks, and DPS.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/" aria-current="page">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<main id="content" class="hub">
+  <header class="hub-head">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol><li><a href="../">Home</a></li><li>Bestiary</li></ol></nav>
+    <h1>Bestiary</h1>
+    <p class="lead">Every creature, monster, spirit, hunter, and NPC kind defined across The Rim by Night. Stats, armor, and melee DPS are read directly from the game files.</p>
+  </header>
+
+  <form class="hub-sift" data-hub="bestiary" aria-label="Filter creatures">
+    <label>Search name, faction, or attack<input type="search" name="q" placeholder="Nexus crawler, shovelhead, spirit…"></label>
+    <label>Category
+      <select name="category">
+        <option value="">All categories</option>
+<option value="Creature">Creature</option><option value="Hunter">Hunter</option><option value="Monster">Monster</option><option value="Mortal &amp; NPC">Mortal &amp; NPC</option><option value="Spirit">Spirit</option><option value="Supernatural">Supernatural</option>      </select>
+    </label>
+    <label>Threat
+      <select name="threat">
+        <option value="">Any threat</option>
+<option value="Boss">Boss</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option>      </select>
+    </label>
+    <label class="toggle"><input type="checkbox" name="hide-unreleased"> Hide unreleased</label>
+    <div class="view-toggle" role="group" aria-label="View mode">
+      <button type="button" data-view="cards" class="active">Cards</button>
+      <button type="button" data-view="compact">Compact</button>
+    </div>
+    <div class="hub-chips" role="group" aria-label="Filter by mod">
+      <button type="button" class="chip active" data-mod="">All mods</button>
+<button type="button" class="chip" data-mod="kindred" style="--accent: #b3182d">Kindred</button><button type="button" class="chip" data-mod="kote" style="--accent: #2f9a72">Kuei-jin</button><button type="button" class="chip" data-mod="garou" style="--accent: #5d9440">Garou</button><button type="button" class="chip" data-mod="fera" style="--accent: #b87a35">Fera</button><button type="button" class="chip" data-mod="imbued" style="--accent: #c9992f">Imbued</button><button type="button" class="chip" data-mod="awakened" style="--accent: #6670c8">Awakened</button><button type="button" class="chip" data-mod="core" style="--accent: #8f8577">Core</button>    </div>
+    <output class="hub-count">124 creatures</output>
+  </form>
+
+  <section class="hub-grid statblocks" aria-label="Creatures">
+    <article class="statblock" id="garou-nexus-crawler-wtanexuscrawler"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Nexus crawler<a class="anchor" href="#garou-nexus-crawler-wtanexuscrawler" aria-label="Link to Nexus crawler">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-boss">Boss threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>900</dd></div><div><dt>Health scale</dt><dd>9×</dd></div><div><dt>Body size</dt><dd>3.5</dd></div><div><dt>Move speed</dt><dd>3.2 c/s</dd></div><div><dt>Armor</dt><dd>60% sharp · 40% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Mandibles</b> — 34 bite, 2.4s cd <span>(14.2 DPS)</span></li><li><b>Claw</b> — 26 cut, 2s cd <span>(13.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">One of the Wyrm&#39;s great destroyers: A heaving mass of chitin, mouths and grasping limbs the size of a house. It crawls out of the Umbra&#39;s dark places to unmake whatever it finds, and Garou who meet one alone seldom come back to say so.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> It has no ranged attack and moves at 3.2 cells a second, slower than a healthy person. Keep your distance and shoot. Its shell stops blades better than blunt blows.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#nexus-crawler">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-hellbeast-wtahellbeast"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Monster"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hellbeast<a class="anchor" href="#garou-hellbeast-wtahellbeast" aria-label="Link to Hellbeast">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Monster</span>
+<span class="meta-threat-boss">Boss threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>800</dd></div><div><dt>Health scale</dt><dd>7×</dd></div><div><dt>Body size</dt><dd>3</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Armor</dt><dd>45% sharp · 30% blunt · 80% heat</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claws</b> — 28 cut, 1.8s cd <span>(15.6 DPS)</span></li><li><b>Claws</b> — 28 cut, 1.8s cd <span>(15.6 DPS)</span></li><li><b>Teeth</b> — 30 bite, 2.2s cd <span>(13.6 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A beast bred in the Wyrm&#39;s own Realms: All muscle, horn and burning hide, with the Wyrm&#39;s hunger in its eyes. It hunts Gaia&#39;s children by scent across whole regions and does not stop.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> At 5 cells a second it outruns an ordinary person, so meet it from behind a wall or at a door. Its hide stops most fire.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#hellbeast">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-hermit-feragurahlelder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder hermit<a class="anchor" href="#fera-elder-hermit-feragurahlelder" aria-label="Link to Elder hermit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-boss">Boss threat</span><span>Hermits</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>504</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-river-dweller-feramokoleelder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder river dweller<a class="anchor" href="#fera-elder-river-dweller-feramokoleelder" aria-label="Link to Elder river dweller">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-boss">Boss threat</span><span>River folk</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>504</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-ancestor-kotecourtancestor"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Mortal &amp; NPC"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Ancestor<a class="anchor" href="#kote-ancestor-kotecourtancestor" aria-label="Link to Ancestor">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-boss">Boss threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>500</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-akuma-lord-koteakumalord"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Supernatural"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Akuma lord<a class="anchor" href="#kote-akuma-lord-koteakumalord" aria-label="Link to Akuma lord">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Supernatural</span>
+<span class="meta-threat-boss">Boss threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>450</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-sept-elder-wtaseptelder"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Supernatural"
+      data-threat="Boss"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Sept elder<a class="anchor" href="#garou-sept-elder-wtaseptelder" aria-label="Link to Sept elder">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Supernatural</span>
+<span class="meta-threat-boss">Boss threat</span><span>Settlers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>400</dd></div><div><dt>Capture</dt><dd>Will 6~8 · Resist 30~40</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-weaver-feraananasielder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder weaver<a class="anchor" href="#fera-elder-weaver-feraananasielder" aria-label="Link to Elder weaver">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Weavers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>360</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-scavenger-feraratkinelder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder scavenger<a class="anchor" href="#fera-elder-scavenger-feraratkinelder" aria-label="Link to Elder scavenger">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Scavengers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>342</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-courier-feracoraxelder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder courier<a class="anchor" href="#fera-elder-courier-feracoraxelder" aria-label="Link to Elder courier">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Couriers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>324</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-courtier-ferakitsuneelder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder courtier<a class="anchor" href="#fera-elder-courtier-ferakitsuneelder" aria-label="Link to Elder courtier">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Courtiers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>324</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-elder-drifter-feranuwishaelder"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elder drifter<a class="anchor" href="#fera-elder-drifter-feranuwishaelder" aria-label="Link to Elder drifter">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Drifters</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>324</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-mandarin-kotecourtmandarin"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Mortal &amp; NPC"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Mandarin<a class="anchor" href="#kote-mandarin-kotecourtmandarin" aria-label="Link to Mandarin">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-high">High threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>320</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-akuma-koteakumajina"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Akuma<a class="anchor" href="#kote-akuma-koteakumajina" aria-label="Link to Akuma">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>300</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> It&#39;s a Kuei-jin, so the sun works against it: it can&#39;t spend Yin Chi there, and it rots once its sun clock runs out.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-herald-of-topheth-vtmheraldkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Herald of Topheth<a class="anchor" href="#kindred-herald-of-topheth-vtmheraldkind" aria-label="Link to Herald of Topheth">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>300</dd></div><div><dt>Health scale</dt><dd>1.5×</dd></div><div><dt>Body size</dt><dd>1.5</dd></div><div><dt>Move speed</dt><dd>4.6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left infernal claw</b> — 20 vtm_claws, 1.6s cd <span>(12.5 DPS)</span></li><li><b>Right infernal claw</b> — 20 vtm_claws, 1.6s cd <span>(12.5 DPS)</span></li><li><b>Horns</b> — 22 vtm_aggravatedcut, 2.0s cd <span>(11.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A servant of the Baali&#39;s masters in a hulking body of red flesh and horn. It doesn&#39;t eat, sleep or wear clothes. It roams the colony and attacks any threat until its night is up, then turns on everyone before it goes.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#herald-of-topheth">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-howling-gulmoth-mtagulmothhowler"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Howling Gulmoth<a class="anchor" href="#awakened-howling-gulmoth-mtagulmothhowler" aria-label="Link to Howling Gulmoth">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>300</dd></div><div><dt>Health scale</dt><dd>4×</dd></div><div><dt>Body size</dt><dd>1.6</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 20% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claw</b> — 16 cut, 2.2s cd <span>(7.3 DPS)</span></li><li><b>Head</b> — 9 blunt, 2s cd <span>(4.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A thing from the Abyss, the nothing between the world and the Supernal. It has no body of its own, so it wears one made of every lie the world tells, and it looks wrong in ways the eye slides off. It hates everything real, and it feeds on fear and broken magic.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> Weapons do half damage to it, silver included. Magic does all of its damage. Every 15 seconds its howl takes a point of Willpower from each mage within 10 cells, so cast from further away.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#gulmoth">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-mangi-feramangi"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Spirit"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../fera/img/icons/Things_FERA_Pawn_GurahlBjornen_GurahlBjornen_Body.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Mangi<a class="anchor" href="#fera-mangi-feramangi" aria-label="Link to Mangi">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Spirit</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>300</dd></div><div><dt>Health scale</dt><dd>4×</dd></div><div><dt>Body size</dt><dd>2.2</dd></div><div><dt>Move speed</dt><dd>4.2 c/s</dd></div><div><dt>Armor</dt><dd>35% sharp · 35% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claws</b> — 24 scratch, 2s cd <span>(12.0 DPS)</span></li><li><b>Jaws</b> — 20 bite, 2.4s cd <span>(8.3 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">The Death Bear, Bear&#39;s grimmest face, come to keep what it has taken. Beat it and the dead one may live.</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#mangi">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-rotting-gulmoth-mtagulmothrot"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Rotting Gulmoth<a class="anchor" href="#awakened-rotting-gulmoth-mtagulmothrot" aria-label="Link to Rotting Gulmoth">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>300</dd></div><div><dt>Health scale</dt><dd>4×</dd></div><div><dt>Body size</dt><dd>1.6</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 20% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claw</b> — 16 cut, 2.2s cd <span>(7.3 DPS)</span></li><li><b>Head</b> — 9 blunt, 2s cd <span>(4.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A thing from the Abyss, the nothing between the world and the Supernal. It has no body of its own, so it wears one made of every lie the world tells, and it looks wrong in ways the eye slides off. It hates everything real, and it feeds on fear and broken magic.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> Weapons do half damage to it, silver included. Magic does all of its damage. Everyone within 10 cells gathers toxic buildup every 12 seconds or so. Fight it from range, and don&#39;t let it reach a crowded room.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#gulmoth">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-warping-gulmoth-mtagulmothwarper"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Warping Gulmoth<a class="anchor" href="#awakened-warping-gulmoth-mtagulmothwarper" aria-label="Link to Warping Gulmoth">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>300</dd></div><div><dt>Health scale</dt><dd>4×</dd></div><div><dt>Body size</dt><dd>1.6</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 20% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claw</b> — 16 cut, 2.2s cd <span>(7.3 DPS)</span></li><li><b>Head</b> — 9 blunt, 2s cd <span>(4.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A thing from the Abyss, the nothing between the world and the Supernal. It has no body of its own, so it wears one made of every lie the world tells, and it looks wrong in ways the eye slides off. It hates everything real, and it feeds on fear and broken magic.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> Weapons do half damage to it, silver included. Magic does all of its damage. Every 10 seconds it steps next to the nearest person within 10 cells and stuns them. Keep your weakest people out of that range.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#gulmoth">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-hermit-feragurahlmember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hermit<a class="anchor" href="#fera-hermit-feragurahlmember" aria-label="Link to Hermit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Hermits</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>280</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-river-dweller-feramokolemember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>River dweller<a class="anchor" href="#fera-river-dweller-feramokolemember" aria-label="Link to River dweller">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>River folk</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>280</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-black-spiral-dancer-wtablackspiraldancer"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Black Spiral Dancer<a class="anchor" href="#garou-black-spiral-dancer-wtablackspiraldancer" aria-label="Link to Black Spiral Dancer">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>260</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-garou-wtaseptgarou"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Garou<a class="anchor" href="#garou-garou-wtaseptgarou" aria-label="Link to Garou">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Settlers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>220</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-jina-kotecourtjina"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Mortal &amp; NPC"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Jina<a class="anchor" href="#kote-jina-kotecourtjina" aria-label="Link to Jina">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-high">High threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>220</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-akuma-koteakumadisciple"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Akuma<a class="anchor" href="#kote-akuma-koteakumadisciple" aria-label="Link to Akuma">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>200</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> It&#39;s a Kuei-jin, so the sun works against it: it can&#39;t spend Yin Chi there, and it rots once its sun clock runs out.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-great-beast-wtagreatbeast"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Great beast<a class="anchor" href="#garou-great-beast-wtagreatbeast" aria-label="Link to Great beast">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>200</dd></div><div><dt>Health scale</dt><dd>4×</dd></div><div><dt>Body size</dt><dd>4</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Armor</dt><dd>50% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Horn</b> — 26 scratch, 2.4s cd <span>(10.8 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">One of the great beasts of the first days, called back by a Gift. It fights for the Garou who called it until its time runs out.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#great-beast">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="imbued-hidden-htrhiddenkind"
+      style="--accent: #c9992f; --pale: #e6c36c"
+      data-mod="imbued"
+      data-category="Mortal &amp; NPC"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hidden<a class="anchor" href="#imbued-hidden-htrhiddenkind" aria-label="Link to Hidden">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Imbued</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-high">High threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>200</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee basic, gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../imbued/Reference-People.html#kinds-of-people-and-creatures">View in Imbued reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-totem-avatar-wtatotemavatar"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Totem avatar<a class="anchor" href="#garou-totem-avatar-wtatotemavatar" aria-label="Link to Totem avatar">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>200</dd></div><div><dt>Health scale</dt><dd>4×</dd></div><div><dt>Body size</dt><dd>2.5</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Armor</dt><dd>50% sharp · 50% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Horn</b> — 22 blunt, 2s cd <span>(11.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">An avatar of the sept&#39;s totem, crossed over from the Umbra to stand at its moot. It stays a few hours beside the ritemaster, and fights for the sept if it must.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#totem-avatar">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-walking-tree-vtmforestgiantkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kindred/img/icons/Things_VTM_Pawn_Elemental_ForestGiant.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Walking tree<a class="anchor" href="#kindred-walking-tree-vtmforestgiantkind" aria-label="Link to Walking tree">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>200</dd></div><div><dt>Health scale</dt><dd>5×</dd></div><div><dt>Body size</dt><dd>3</dd></div><div><dt>Move speed</dt><dd>2 c/s</dd></div><div><dt>Armor</dt><dd>50% sharp · 120% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left branch</b> — 26 blunt, 3s cd <span>(8.7 DPS)</span></li><li><b>Right branch</b> — 26 blunt, 3s cd <span>(8.7 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A tree that has pulled its roots out of the ground to fight. Slow and enormously strong, it shrugs off clubs and fists, but it burns.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#walking-tree">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-weaver-feraananasimember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Weaver<a class="anchor" href="#fera-weaver-feraananasimember" aria-label="Link to Weaver">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Weavers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>200</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-scavenger-feraratkinmember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Scavenger<a class="anchor" href="#fera-scavenger-feraratkinmember" aria-label="Link to Scavenger">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Scavengers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>190</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-courier-feracoraxmember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Courier<a class="anchor" href="#fera-courier-feracoraxmember" aria-label="Link to Courier">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Couriers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>180</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-courtier-ferakitsunemember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Courtier<a class="anchor" href="#fera-courtier-ferakitsunemember" aria-label="Link to Courtier">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Courtiers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>180</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-drifter-feranuwishamember"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Drifter<a class="anchor" href="#fera-drifter-feranuwishamember" aria-label="Link to Drifter">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span><span>Drifters</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>180</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 150~400</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-living-tree-wtatreant"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Living tree<a class="anchor" href="#garou-living-tree-wtatreant" aria-label="Link to Living tree">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>180</dd></div><div><dt>Health scale</dt><dd>3.5×</dd></div><div><dt>Body size</dt><dd>2.5</dd></div><div><dt>Move speed</dt><dd>2.6 c/s</dd></div><div><dt>Armor</dt><dd>50% sharp</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Branch</b> — 20 blunt, 2.6s cd <span>(7.7 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A tree woken by a Gift and walking on its roots. It fights for the Garou who woke it until it takes root again.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#living-tree">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-cannibal-spirit-wtacannibalspirit"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Cannibal spirit<a class="anchor" href="#garou-cannibal-spirit-wtacannibalspirit" aria-label="Link to Cannibal spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>160</dd></div><div><dt>Health scale</dt><dd>3×</dd></div><div><dt>Body size</dt><dd>2.4</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Teeth</b> — 24 bite, 2.2s cd <span>(10.9 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">Great Wendigo&#39;s hunger made flesh, called by a Gift. It hunts the Garou&#39;s foes until its time runs out.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#cannibal-spirit">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-black-bear-ferablackbear"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Black bear<a class="anchor" href="#fera-black-bear-ferablackbear" aria-label="Link to Black bear">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>150</dd></div><div><dt>Health scale</dt><dd>2×</dd></div><div><dt>Body size</dt><dd>1.6</dd></div><div><dt>Move speed</dt><dd>4.4 c/s</dd></div>      </dl>
+      <p class="sb-desc">A forest bear, smaller and shyer than the grizzly, that climbs trees and eats mostly berries, roots and fish. Werebears of the Forest Walkers count them as kin.</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#black-bear">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-disciple-kotecourtdisciple"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Mortal &amp; NPC"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Disciple<a class="anchor" href="#kote-disciple-kotecourtdisciple" aria-label="Link to Disciple">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-high">High threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>150</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee advanced · Weapon budget: 400~1200</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-flame-spirit-koteflamespirit"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Spirit"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Flame spirit<a class="anchor" href="#kote-flame-spirit-koteflamespirit" aria-label="Link to Flame spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Spirit</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>150</dd></div><div><dt>Health scale</dt><dd>1.5×</dd></div><div><dt>Body size</dt><dd>1.2</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Armor</dt><dd>40% sharp · 40% blunt · 200% heat</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Burning claws</b> — 15 vtm_flametouch, 2s cd <span>(7.5 DPS)</span></li><li><b>Burning jaws</b> — 18 vtm_flametouch, 2.4s cd <span>(7.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of ghost-flame from the spirit worlds, loyal to its caller for a while. Hard to hurt, proof against fire, and its touch burns.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#flame-spirit">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-imperial-inquisitor-rbnimperialinquisitor"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Hunter"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Imperial inquisitor<a class="anchor" href="#core-imperial-inquisitor-rbnimperialinquisitor" aria-label="Link to Imperial inquisitor">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Hunter</span>
+<span class="meta-threat-high">High threat</span><span>Travellers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>150</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: ultratech melee · Weapon budget: 2600~3100</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-vampire-vtmnpckindred"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Supernatural"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Vampire<a class="anchor" href="#kindred-vampire-vtmnpckindred" aria-label="Link to Vampire">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Supernatural</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>150</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 3~5 · Resist 25~40</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun, medieval melee decent · Weapon budget: 300~800</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#kinds-of-people-and-creatures">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-walking-statue-vtmanimatedstatuekind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="High"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kindred/img/icons/Things_VTM_Pawn_Animated_Statue.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Walking statue<a class="anchor" href="#kindred-walking-statue-vtmanimatedstatuekind" aria-label="Link to Walking statue">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-high">High threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>150</dd></div><div><dt>Health scale</dt><dd>3×</dd></div><div><dt>Body size</dt><dd>1.2</dd></div><div><dt>Move speed</dt><dd>2.6 c/s</dd></div><div><dt>Armor</dt><dd>90% sharp · 80% blunt · 100% heat</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Stone fists</b> — 20 blunt, 2.6s cd <span>(7.7 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A statue moving like a living thing, slow and heavy. Fists and clubs barely chip it.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#walking-statue">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-banisher-mtabanishermage"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Banisher<a class="anchor" href="#awakened-banisher-mtabanishermage" aria-label="Link to Banisher">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span><span>Zealots</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>140</dd></div><div><dt>Capture</dt><dd>Will 5~8 · Resist 25~35</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 300~700</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#kinds-of-people-and-creatures">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-demon-hunter-master-koteshihmaster"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Demon hunter master<a class="anchor" href="#kote-demon-hunter-master-koteshihmaster" aria-label="Link to Demon hunter master">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>140</dd></div><div><dt>Capture</dt><dd>Will 3~5 · Resist 20~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee decent, medieval melee advanced · Weapon budget: 600~1400</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-elemental-wtaelemental"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Elemental<a class="anchor" href="#garou-elemental-wtaelemental" aria-label="Link to Elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>140</dd></div><div><dt>Health scale</dt><dd>2.5×</dd></div><div><dt>Body size</dt><dd>1.6</dd></div><div><dt>Move speed</dt><dd>4.4 c/s</dd></div><div><dt>Armor</dt><dd>40% sharp · 40% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Fist</b> — 18 blunt, 2.2s cd <span>(8.2 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of raw earth, fire, air or water, called up by a Gift. It fights for the Garou who called it until its time runs out.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#elemental">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-seer-mtaseermage"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Seer<a class="anchor" href="#awakened-seer-mtaseermage" aria-label="Link to Seer">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span><span>Agents</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>140</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 300~600</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#kinds-of-people-and-creatures">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-hired-blade-kotedhampyrblade"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hired blade<a class="anchor" href="#kote-hired-blade-kotedhampyrblade" aria-label="Link to Hired blade">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>130</dd></div><div><dt>Capture</dt><dd>Will 3~5 · Resist 18~28</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee decent, medieval melee advanced · Weapon budget: 400~900</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-ghost-rbnrestless"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Creature"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Ghost<a class="anchor" href="#core-ghost-rbnrestless" aria-label="Link to Ghost">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Creature</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>120</dd></div><div><dt>Health scale</dt><dd>2×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>3 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left hand</b> — 10 blunt, 2s cd <span>(5.0 DPS)</span></li><li><b>Right hand</b> — 10 blunt, 2s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">Someone who died here and came back. It walks its old routine at night and wants one thing before it can rest.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#ghost">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-great-wolf-wtagreatwolf"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Great wolf<a class="anchor" href="#garou-great-wolf-wtagreatwolf" aria-label="Link to Great wolf">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>120</dd></div><div><dt>Health scale</dt><dd>2×</dd></div><div><dt>Body size</dt><dd>1.8</dd></div><div><dt>Move speed</dt><dd>6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Teeth</b> — 18 bite, 1.8s cd <span>(10.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A great wolf of Valhalla, called by a Gift. It fights for the Garou who called it until its time runs out.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#great-wolf">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-mage-mtaconsiliummage"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Mage<a class="anchor" href="#awakened-mage-mtaconsiliummage" aria-label="Link to Mage">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span><span>Scholars</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>120</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#kinds-of-people-and-creatures">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="imbued-revenant-htrrevenantkind"
+      style="--accent: #c9992f; --pale: #e6c36c"
+      data-mod="imbued"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Revenant<a class="anchor" href="#imbued-revenant-htrrevenantkind" aria-label="Link to Revenant">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Imbued</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>120</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee basic · Weapon budget: 60~200</p>
+      <footer class="sb-foot">
+        <a href="../imbued/Reference-People.html#kinds-of-people-and-creatures">View in Imbued reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-chih-mei-kotechihmei"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Mortal &amp; NPC"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Chih-mei<a class="anchor" href="#kote-chih-mei-kotechihmei" aria-label="Link to Chih-mei">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>110</dd></div><div><dt>Capture</dt><dd>Will 1~2 · Resist 10~18</dd></div>      </dl>
+      <p class="sb-gear">Weapon budget: 0</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> It attacks whoever is near and runs from the light before dawn, so a closed door until morning is a real defence. Down it instead of killing it and you can hold it prisoner and tame it into a Kuei-jin.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="imbued-hunter-htrcellhunter"
+      style="--accent: #c9992f; --pale: #e6c36c"
+      data-mod="imbued"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hunter<a class="anchor" href="#imbued-hunter-htrcellhunter" aria-label="Link to Hunter">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Imbued</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Settlers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>110</dd></div><div><dt>Capture</dt><dd>Will 4~6 · Resist 20~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 300~700</p>
+      <footer class="sb-foot">
+        <a href="../imbued/Reference-People.html#kinds-of-people-and-creatures">View in Imbued reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-inquisitor-vtmleopoldinquisitor"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Inquisitor<a class="anchor" href="#core-inquisitor-vtmleopoldinquisitor" aria-label="Link to Inquisitor">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>110</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun, aspergillum · Weapon budget: 500~900</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-eidolon-mtaeidolon"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../awakened/img/icons/Things_MTA_Pawn_Eidolon.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Eidolon<a class="anchor" href="#awakened-eidolon-mtaeidolon" aria-label="Link to Eidolon">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>2.5×</dd></div><div><dt>Body size</dt><dd>1.5</dd></div><div><dt>Move speed</dt><dd>2.5 c/s</dd></div><div><dt>Armor</dt><dd>50% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left fist</b> — 14 blunt, 2.6s cd <span>(5.4 DPS)</span></li><li><b>Right fist</b> — 14 blunt, 2.6s cd <span>(5.4 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A servant of pure Mana a mage has called up out of nothing. It has no mind of its own: It hauls, guards, cleans and fights as it&#39;s told, and when the spell ends it&#39;s gone.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#eidolon">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-gnome-vtmgnomekind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kindred/img/icons/Things_VTM_Pawn_Elemental_Gnome.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Gnome<a class="anchor" href="#kindred-gnome-vtmgnomekind" aria-label="Link to Gnome">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>2.5×</dd></div><div><dt>Body size</dt><dd>1.6</dd></div><div><dt>Move speed</dt><dd>3 c/s</dd></div><div><dt>Armor</dt><dd>90% sharp · 60% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left fist</b> — 18 blunt, 2.6s cd <span>(6.9 DPS)</span></li><li><b>Right fist</b> — 18 blunt, 2.6s cd <span>(6.9 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of the earth, a hunched thing of packed soil and stone. Slow, very hard to hurt, and it hits like a rockfall.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#gnome">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-golem-mtagolem"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Golem<a class="anchor" href="#awakened-golem-mtagolem" aria-label="Link to Golem">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>2.5×</dd></div><div><dt>Body size</dt><dd>1.5</dd></div><div><dt>Move speed</dt><dd>2.5 c/s</dd></div><div><dt>Armor</dt><dd>50% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left fist</b> — 14 blunt, 2.6s cd <span>(5.4 DPS)</span></li><li><b>Right fist</b> — 14 blunt, 2.6s cd <span>(5.4 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A thing of stone, wood or metal that a mage&#39;s spell has stood up and set to work. It has no mind of its own: It hauls, guards, cleans and fights as it&#39;s told, and when the spell ends it goes back to what it was.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#golem">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-hound-of-the-hunt-wtahunthound"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hound of the Hunt<a class="anchor" href="#garou-hound-of-the-hunt-wtahunthound" aria-label="Link to Hound of the Hunt">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>1.5×</dd></div><div><dt>Body size</dt><dd>1.2</dd></div><div><dt>Move speed</dt><dd>6.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Teeth</b> — 15 bite, 1.6s cd <span>(9.4 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A hound of the Wild Hunt, called by a Gift. It runs down the Garou&#39;s foes until its time runs out.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#hound-of-the-hunt">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="imbued-necromancer-htrnecromancerkind"
+      style="--accent: #c9992f; --pale: #e6c36c"
+      data-mod="imbued"
+      data-category="Mortal &amp; NPC"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Necromancer<a class="anchor" href="#imbued-necromancer-htrnecromancerkind" aria-label="Link to Necromancer">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Imbued</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee basic · Weapon budget: 60~200</p>
+      <footer class="sb-foot">
+        <a href="../imbued/Reference-People.html#kinds-of-people-and-creatures">View in Imbued reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-salamander-vtmsalamanderkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kindred/img/icons/Things_VTM_Pawn_Elemental_Salamander.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Salamander<a class="anchor" href="#kindred-salamander-vtmsalamanderkind" aria-label="Link to Salamander">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>1.2×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>4.5 c/s</dd></div><div><dt>Armor</dt><dd>200% heat</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Burning claws</b> — 11 vtm_flametouch, 2s cd <span>(5.5 DPS)</span></li><li><b>Burning jaws</b> — 14 vtm_flametouch, 2.4s cd <span>(5.8 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of fire in the shape of a long lizard of glowing coals. Its touch sets things alight, and fire can&#39;t hurt it.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#salamander">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-sylph-vtmsylphkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kindred/img/icons/Things_VTM_Pawn_Elemental_Sylph.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Sylph<a class="anchor" href="#kindred-sylph-vtmsylphkind" aria-label="Link to Sylph">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>0.8×</dd></div><div><dt>Body size</dt><dd>0.8</dd></div><div><dt>Move speed</dt><dd>7 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Talons</b> — 8 scratch, 1.5s cd <span>(5.3 DPS)</span></li><li><b>Beak</b> — 9 stab, 1.5s cd <span>(6.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of the air, a gust that holds the shape of a great bird. Fast and hard to hit, but its blows are light.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#sylph">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-undine-vtmundinekind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kindred/img/icons/Things_VTM_Pawn_Elemental_Undine.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Undine<a class="anchor" href="#kindred-undine-vtmundinekind" aria-label="Link to Undine">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>1.5×</dd></div><div><dt>Body size</dt><dd>1.2</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>150% heat</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Coils</b> — 12 blunt, 2s cd <span>(6.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of water, a coiling serpent of it, solid enough to grab and drown a man. Fire can barely touch it.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#undine">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-wayang-kotewayang"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Wayang<a class="anchor" href="#kote-wayang-kotewayang" aria-label="Link to Wayang">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>100</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claws</b> — 12 scratch, 1.8s cd <span>(6.7 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A Kuei-jin&#39;s own shadow given substance and the temper of its P&#39;o, all teeth and claws.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#wayang">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-first-team-blade-wtafirstteamblade"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>First Team blade<a class="anchor" href="#garou-first-team-blade-wtafirstteamblade" aria-label="Link to First Team blade">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>95</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee decent, medieval melee advanced · Weapon budget: 300~900</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-first-team-gunner-wtafirstteamgunner"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>First Team gunner<a class="anchor" href="#garou-first-team-gunner-wtafirstteamgunner" aria-label="Link to First Team gunner">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>95</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun, industrial gun advanced · Weapon budget: 400~800</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-demon-hunter-koteshihhunter"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Demon hunter<a class="anchor" href="#kote-demon-hunter-koteshihhunter" aria-label="Link to Demon hunter">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>90</dd></div><div><dt>Capture</dt><dd>Will 3~5 · Resist 20~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee decent, medieval melee advanced · Weapon budget: 300~600</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-fomor-wtafomor"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Mortal &amp; NPC"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Fomor<a class="anchor" href="#garou-fomor-wtafomor" aria-label="Link to Fomor">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>85</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee basic, gun · Weapon budget: 70~200</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-mendicant-soldier-vtmleopoldsoldier"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Mortal &amp; NPC"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Mendicant soldier<a class="anchor" href="#core-mendicant-soldier-vtmleopoldsoldier" aria-label="Link to Mendicant soldier">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>85</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun, incendiary shotgun, stake crossbow · Weapon budget: 400~700</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-shade-walker-kotedhampyrservant"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Shade walker<a class="anchor" href="#kote-shade-walker-kotedhampyrservant" aria-label="Link to Shade walker">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>85</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 12~20</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~600</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-traveller-rbnimperialhunter"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Hunter"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Traveller<a class="anchor" href="#core-traveller-rbnimperialhunter" aria-label="Link to Traveller">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Hunter</span>
+<span class="meta-threat-medium">Medium threat</span><span>Travellers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>85</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: industrial gun advanced, spacer gun · Weapon budget: 1100~2500</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-chimera-wtachimera"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Chimera<a class="anchor" href="#garou-chimera-wtachimera" aria-label="Link to Chimera">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>80</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claw</b> — 12 scratch, 1.6s cd <span>(7.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A creature of dream, made real for a while by a Gift. It fights for the Garou who called it until it fades.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#chimera">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-wyldling-wtawyldling"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Wyldling<a class="anchor" href="#garou-wyldling-wtawyldling" aria-label="Link to Wyldling">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>72</dd></div><div><dt>Health scale</dt><dd>0.8×</dd></div><div><dt>Body size</dt><dd>0.8</dd></div><div><dt>Move speed</dt><dd>5.2 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claw</b> — 10 scratch, 1.5s cd <span>(6.7 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of pure, mad change, loosed by a Gift. It fights for the Garou who called it until it fades.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#wyldling">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-bane-wtabane"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Bane<a class="anchor" href="#core-bane-wtabane" aria-label="Link to Bane">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Health scale</dt><dd>1.3×</dd></div><div><dt>Body size</dt><dd>1.1</dd></div><div><dt>Move speed</dt><dd>4.6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Mouth</b> — 11 bite, 2s cd <span>(5.5 DPS)</span></li><li><b>Claw</b> — 9 scratch, 1.8s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of the Wyrm, a thing of hate and corruption. It attacks anything alive in the Penumbra. Driving one off is a price other spirits will gladly take.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#bane">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-dhampyr-wanderer-kotedhampyrwanderer"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Supernatural"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Dhampyr wanderer<a class="anchor" href="#kote-dhampyr-wanderer-kotedhampyrwanderer" aria-label="Link to Dhampyr wanderer">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Supernatural</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 12~20</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 140~300</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-drattosi-wtadrattosi"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Drattosi<a class="anchor" href="#core-drattosi-wtadrattosi" aria-label="Link to Drattosi">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Health scale</dt><dd>1.3×</dd></div><div><dt>Body size</dt><dd>1.1</dd></div><div><dt>Move speed</dt><dd>4.6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Mouth</b> — 11 bite, 2s cd <span>(5.5 DPS)</span></li><li><b>Claw</b> — 9 scratch, 1.8s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A bane that feeds on other spirits, swallowing their essence whole. Left alone in the Penumbra it hunts down the spirits a Garou came to see.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> It goes for other spirits within 15 cells. Kill it before you bargain with a spirit nearby.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#drattosi">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-mendicant-firebrand-vtmleopoldfirebrand"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Mortal &amp; NPC"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Mendicant firebrand<a class="anchor" href="#core-mendicant-firebrand-vtmleopoldfirebrand" aria-label="Link to Mendicant firebrand">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-medium">Medium threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: fire lance · Weapon budget: 300~600</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-psychomachia-wtapsychomachia"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Psychomachia<a class="anchor" href="#core-psychomachia-wtapsychomachia" aria-label="Link to Psychomachia">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Health scale</dt><dd>1.3×</dd></div><div><dt>Body size</dt><dd>1.1</dd></div><div><dt>Move speed</dt><dd>4.6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Mouth</b> — 11 bite, 2s cd <span>(5.5 DPS)</span></li><li><b>Claw</b> — 9 scratch, 1.8s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A bane of hatred and murder that smells of death. Given time alone it slips through the Gauntlet and rides a beast on the other side.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> Left alone in the Penumbra, it may cross over and ride an animal at your home. Kill it before you step back.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#psychomachia">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-retainer-vtmretainer"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Mortal &amp; NPC"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Retainer<a class="anchor" href="#kindred-retainer-vtmretainer" aria-label="Link to Retainer">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Capture</dt><dd>Will 3~5 · Resist 20~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee basic, medieval melee decent, medieval melee advanced, neolithic ranged decent · Weapon budget: 150~500</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#kinds-of-people-and-creatures">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-scrag-wtascrag"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Medium"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Scrag<a class="anchor" href="#core-scrag-wtascrag" aria-label="Link to Scrag">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-medium">Medium threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>70</dd></div><div><dt>Health scale</dt><dd>1.3×</dd></div><div><dt>Body size</dt><dd>1.1</dd></div><div><dt>Move speed</dt><dd>4.6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Mouth</b> — 11 bite, 2s cd <span>(5.5 DPS)</span></li><li><b>Claw</b> — 9 scratch, 1.8s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A slouching bane of rage and violence, all claws and teeth. Its presence stirs a werewolf&#39;s Rage until it boils over into frenzy.</p>
+      <p class="sb-note"><strong>Tactics &amp; notes:</strong> It provokes a frenzy in a Garou within 8 cells, once an hour at most. Send someone who isn&#39;t a Garou, or one with little Rage left.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#scrag">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-zealot-mtabanisherfollower"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Zealot<a class="anchor" href="#awakened-zealot-mtabanisherfollower" aria-label="Link to Zealot">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Zealots</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>65</dd></div><div><dt>Capture</dt><dd>Will 3~5 · Resist 12~20</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 300~650</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#kinds-of-people-and-creatures">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-shovelhead-vtmshovelhead"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Supernatural"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Shovelhead<a class="anchor" href="#kindred-shovelhead-vtmshovelhead" aria-label="Link to Shovelhead">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Supernatural</span>
+<span class="meta-threat-low">Low threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>60</dd></div><div><dt>Anomaly study</dt><dd>Can be studied as prisoner</dd></div><div><dt>Capture</dt><dd>Will 0~2 · Resist 10~18</dd></div>      </dl>
+      <p class="sb-gear">Weapons: medieval melee basic, gun · Weapon budget: 70~250</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#kinds-of-people-and-creatures">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-thrall-mtathrall"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Thrall<a class="anchor" href="#awakened-thrall-mtathrall" aria-label="Link to Thrall">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Agents</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>60</dd></div><div><dt>Capture</dt><dd>Will 1~2 · Resist 6~12</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 250~600</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#kinds-of-people-and-creatures">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-traveller-vtmhunter"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Hunter"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Traveller<a class="anchor" href="#core-traveller-vtmhunter" aria-label="Link to Traveller">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Hunter</span>
+<span class="meta-threat-low">Low threat</span><span>Travellers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>60</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun, stake crossbow · Weapon budget: 250~450</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-traveller-vtmhunterfirebrand"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Hunter"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Traveller<a class="anchor" href="#core-traveller-vtmhunterfirebrand" aria-label="Link to Traveller">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Hunter</span>
+<span class="meta-threat-low">Low threat</span><span>Travellers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>60</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <p class="sb-gear">Weapons: fire lance · Weapon budget: 300~600</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#kinds-of-people-and-creatures">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-walking-furniture-vtmanimatedfurniturekind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Walking furniture<a class="anchor" href="#kindred-walking-furniture-vtmanimatedfurniturekind" aria-label="Link to Walking furniture">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>60</dd></div><div><dt>Health scale</dt><dd>1.2×</dd></div><div><dt>Body size</dt><dd>0.8</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Legs</b> — 10 blunt, 1.8s cd <span>(5.6 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A chair, a table or a lamp scuttling about on its own legs and battering whoever it is set on.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#walking-furniture">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="imbued-cell-member-htrcellmember"
+      style="--accent: #c9992f; --pale: #e6c36c"
+      data-mod="imbued"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Cell member<a class="anchor" href="#imbued-cell-member-htrcellmember" aria-label="Link to Cell member">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Imbued</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Settlers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 10~18</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../imbued/Reference-People.html#kinds-of-people-and-creatures">View in Imbued reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-court-servant-kotecourtservant"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Court servant<a class="anchor" href="#kote-court-servant-kotecourtservant" aria-label="Link to Court servant">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Pilgrims</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 12~20</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~600</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#kinds-of-people-and-creatures">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-courtier-ferakitsunekin"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Courtier<a class="anchor" href="#fera-courtier-ferakitsunekin" aria-label="Link to Courtier">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-low">Low threat</span><span>Courtiers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-hermit-feragurahlkin"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Hermit<a class="anchor" href="#fera-hermit-feragurahlkin" aria-label="Link to Hermit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-low">Low threat</span><span>Hermits</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-kinfolk-wtaseptkinfolk"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Kinfolk<a class="anchor" href="#garou-kinfolk-wtaseptkinfolk" aria-label="Link to Kinfolk">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Settlers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 10~18</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#kinds-of-people-and-creatures">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-retainer-mtaconsiliumretainer"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Retainer<a class="anchor" href="#awakened-retainer-mtaconsiliumretainer" aria-label="Link to Retainer">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Scholars</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 10~18</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#kinds-of-people-and-creatures">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-river-dweller-feramokolekin"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>River dweller<a class="anchor" href="#fera-river-dweller-feramokolekin" aria-label="Link to River dweller">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-low">Low threat</span><span>River folk</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="fera-scavenger-feraratkinkin"
+      style="--accent: #b87a35; --pale: #dfae74"
+      data-mod="fera"
+      data-category="Supernatural"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Scavenger<a class="anchor" href="#fera-scavenger-feraratkinkin" aria-label="Link to Scavenger">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Fera</span>
+            <span>Supernatural</span>
+<span class="meta-threat-low">Low threat</span><span>Scavengers</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 3~6 · Resist 15~30</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun · Weapon budget: 200~500</p>
+      <footer class="sb-foot">
+        <a href="../fera/Reference-People.html#kinds-of-people-and-creatures">View in Fera reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-thug-vtmroguethug"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Thug<a class="anchor" href="#kindred-thug-vtmroguethug" aria-label="Link to Thug">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>55</dd></div><div><dt>Capture</dt><dd>Will 1~3 · Resist 12~20</dd></div>      </dl>
+      <p class="sb-gear">Weapons: gun, medieval melee basic, stake · Weapon budget: 200~400</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#kinds-of-people-and-creatures">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-dancing-blade-vtmanimatedbladekind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Dancing blade<a class="anchor" href="#kindred-dancing-blade-vtmanimatedbladekind" aria-label="Link to Dancing blade">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>50</dd></div><div><dt>Health scale</dt><dd>0.6×</dd></div><div><dt>Body size</dt><dd>0.4</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Armor</dt><dd>40% sharp · 50% heat</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Edge</b> — 14 cut, 1.6s cd <span>(8.8 DPS)</span></li><li><b>Point</b> — 13 stab, 1.6s cd <span>(8.1 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A weapon hanging in the air with no hand on it, cutting at whoever comes near.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#dancing-blade">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-yang-spirit-koteyangspirit"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Yang spirit<a class="anchor" href="#kote-yang-spirit-koteyangspirit" aria-label="Link to Yang spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>50</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Strike</b> — 9 blunt, 1.8s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A hot, restless thing of the Yang World, drawn through a tear in the Wall by spilled Chi. It burns to be moving and lashes out at whatever is near.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#yang-spirit">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-yin-spirit-koteyinspirit"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Yin spirit<a class="anchor" href="#kote-yin-spirit-koteyinspirit" aria-label="Link to Yin spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>50</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>4.4 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Grasp</b> — 9 scratch, 2s cd <span>(4.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A cold thing of the Yin World, drawn through a tear in the Wall by spilled Chi. It hungers for warmth and goes for the living.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#yin-spirit">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="garou-shadow-wtashadowwolf"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Shadow<a class="anchor" href="#garou-shadow-wtashadowwolf" aria-label="Link to Shadow">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Garou</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>46</dd></div><div><dt>Health scale</dt><dd>0.15×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claw</b> — 16 scratch, 1.6s cd <span>(10.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A shadow of the Garou who called it, given claws. One blow puts it out.</p>
+      <footer class="sb-foot">
+        <a href="../garou/Reference-People.html#shadow">View in Garou reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="imbued-shambler-htrshamblerkind"
+      style="--accent: #c9992f; --pale: #e6c36c"
+      data-mod="imbued"
+      data-category="Mortal &amp; NPC"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Shambler<a class="anchor" href="#imbued-shambler-htrshamblerkind" aria-label="Link to Shambler">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Imbued</span>
+            <span>Mortal &amp; NPC</span>
+<span class="meta-threat-low">Low threat</span><span>Raiders</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>45</dd></div><div><dt>Capture</dt><dd>Will 2~4 · Resist 15~24</dd></div>      </dl>
+      <footer class="sb-foot">
+        <a href="../imbued/Reference-People.html#kinds-of-people-and-creatures">View in Imbued reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-air-elemental-rbnairelemental"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Air elemental<a class="anchor" href="#core-air-elemental-rbnairelemental" aria-label="Link to Air elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1.8×</dd></div><div><dt>Body size</dt><dd>1.4</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A quick, cold spirit of the open sky, a gust that learned to hold its shape. It never stays still for long.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#air-elemental">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-animal-spirit-wtaanimalspiritwolf"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Animal spirit<a class="anchor" href="#core-animal-spirit-wtaanimalspiritwolf" aria-label="Link to Animal spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">The spirit of a kind of beast that lives on the land beyond the Gauntlet. It teaches the Gifts of beasts, and serves the totems.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#animal-spirit">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-animal-spirit-wtaanimalspiritstag"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Animal spirit<a class="anchor" href="#core-animal-spirit-wtaanimalspiritstag" aria-label="Link to Animal spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">The spirit of a kind of beast that lives on the land beyond the Gauntlet. It teaches the Gifts of beasts, and serves the totems.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#animal-spirit">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-blood-servant-vtmsanguineservantkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Blood servant<a class="anchor" href="#kindred-blood-servant-vtmsanguineservantkind" aria-label="Link to Blood servant">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Capture</dt><dd>Will 0~1 · Resist 10~17</dd></div>      </dl>
+      <p class="sb-gear">Weapon budget: 0</p>
+      <p class="sb-desc">Someone who died, called back by Necromancy as a ghost or a walking corpse.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#risen-dead">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-curiosus-wtacuriosus"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Curiosus<a class="anchor" href="#core-curiosus-wtacuriosus" aria-label="Link to Curiosus">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>0.4</dd></div><div><dt>Move speed</dt><dd>3 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A small spirit of curiosity: Spheres within spinning spheres, each one a puzzle. A Garou who keeps it near long enough to solve it comes away with Gnosis and Willpower.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#curiosus">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-demon-swarm-kotedemonswarm"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Demon swarm<a class="anchor" href="#kote-demon-swarm-kotedemonswarm" aria-label="Link to Demon swarm">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>0.5×</dd></div><div><dt>Body size</dt><dd>0.5</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Bites</b> — 6 scratch, 1.5s cd <span>(4.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A knot of snakes, spiders, bees and bats that crawled out of a demon&#39;s skin and fights beside it.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#demon-swarm">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-earth-elemental-wtaearthelemental"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Earth elemental<a class="anchor" href="#core-earth-elemental-wtaearthelemental" aria-label="Link to Earth elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1.8×</dd></div><div><dt>Body size</dt><dd>1.4</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A slow, heavy spirit of the living rock, woken where the land rises in stone.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#earth-elemental">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-electricity-elemental-wtapowerelemental"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Electricity elemental<a class="anchor" href="#core-electricity-elemental-wtapowerelemental" aria-label="Link to Electricity elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1.8×</dd></div><div><dt>Body size</dt><dd>1.4</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A crackling spirit that hums in the colony&#39;s generators and wires. It is fast, bright and very hard to pin down.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#electricity-elemental">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-engling-wtaengling"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Engling<a class="anchor" href="#core-engling-wtaengling" aria-label="Link to Engling">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>0.9</dd></div><div><dt>Move speed</dt><dd>5.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit made of pure Gnosis, called to be the prey of the Sacred Hunt. Every Garou in at its end has their Gnosis back.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#engling">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-fire-elemental-wtafireelemental"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Fire elemental<a class="anchor" href="#core-fire-elemental-wtafireelemental" aria-label="Link to Fire elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1.8×</dd></div><div><dt>Body size</dt><dd>1.4</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A restless spirit of flame, drawn to a steam vent or a fire burning on the land. It is quick to anger and quicker to bore.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#fire-elemental">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-ghost-mtaghost"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Ghost<a class="anchor" href="#awakened-ghost-mtaghost" aria-label="Link to Ghost">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left hand</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li><li><b>Right hand</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">What is left of someone who died badly: A shade bound to its body, its grave or something it owned. It can&#39;t leave the place, and the living can&#39;t see it, but it can make itself felt.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#ghost">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-glass-elemental-wtaglasselemental"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Glass elemental<a class="anchor" href="#core-glass-elemental-wtaglasselemental" aria-label="Link to Glass elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1.8×</dd></div><div><dt>Body size</dt><dd>1.4</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A brittle, glittering spirit that gathers around the colony&#39;s lamps and lights. The Weaver made it.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#glass-elemental">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-goetia-mtagoetia"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../awakened/img/icons/Things_MTA_Pawn_Goetia.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Goetia<a class="anchor" href="#awakened-goetia-mtagoetia" aria-label="Link to Goetia">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left hand</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li><li><b>Right hand</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A feeling grown so strong it walks on its own: Rage, grief or fear given a body of Twilight. It pushes its feeling on everyone near it.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#goetia">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="awakened-homunculus-mtamadehomunculus"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Homunculus<a class="anchor" href="#awakened-homunculus-mtamadehomunculus" aria-label="Link to Homunculus">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Awakened</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>0.8×</dd></div><div><dt>Body size</dt><dd>0.8</dd></div><div><dt>Move speed</dt><dd>4.2 c/s</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Left fist</b> — 7 blunt, 2s cd <span>(3.5 DPS)</span></li><li><b>Right fist</b> — 7 blunt, 2s cd <span>(3.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A small body a mage has grown out of nothing and set to work. There is nobody inside it: It hauls, cleans, builds, guards and fights as it&#39;s told, and when the spell ends it comes apart.</p>
+      <footer class="sb-foot">
+        <a href="../awakened/Reference-People.html#homunculus">View in Awakened reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-lune-wtalune"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Lune<a class="anchor" href="#core-lune-wtalune" aria-label="Link to Lune">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>0.6</dd></div><div><dt>Move speed</dt><dd>6 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A servant of Luna, quick and changeable as moonlight. Lunes know the rites and will teach one for the right gift.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#lune">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-nature-spirit-wtanaturespirit"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Nature spirit<a class="anchor" href="#core-nature-spirit-wtanaturespirit" aria-label="Link to Nature spirit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1.2</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A small spirit of the wild: The soul of a tree, a stone, a gust of wind or a running beast. It teaches the Gifts of its kind to Garou who pay it respect.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#nature-spirit">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-pattern-spider-wtapatternspider"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Pattern spider<a class="anchor" href="#core-pattern-spider-wtapatternspider" aria-label="Link to Pattern spider">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>1</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of the Weaver that spins webs of order over everything people build. Wary of Garou, but it will trade what it knows of machines and cities.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#pattern-spider">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-shade-vtmshadekind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Shade<a class="anchor" href="#kindred-shade-vtmshadekind" aria-label="Link to Shade">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Capture</dt><dd>Will 0~1 · Resist 10~17</dd></div>      </dl>
+      <p class="sb-gear">Weapon budget: 0</p>
+      <p class="sb-desc">Someone who died, called back by Necromancy as a ghost or a walking corpse.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#risen-dead">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-shadow-twin-vtmshadowtwinkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Shadow twin<a class="anchor" href="#kindred-shadow-twin-vtmshadowtwinkind" aria-label="Link to Shadow twin">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Capture</dt><dd>Will 0~1 · Resist 10~17</dd></div>      </dl>
+      <p class="sb-gear">Weapon budget: 0</p>
+      <p class="sb-desc">Someone who died, called back by Necromancy as a ghost or a walking corpse.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#risen-dead">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kindred-walking-corpse-vtmraiseddeadkind"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Walking corpse<a class="anchor" href="#kindred-walking-corpse-vtmraiseddeadkind" aria-label="Link to Walking corpse">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kindred</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Capture</dt><dd>Will 0~1 · Resist 10~17</dd></div>      </dl>
+      <p class="sb-gear">Weapon budget: 0</p>
+      <p class="sb-desc">Someone who died, called back by Necromancy as a ghost or a walking corpse.</p>
+      <footer class="sb-foot">
+        <a href="../kindred/Reference-People.html#risen-dead">View in Kindred reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="core-water-elemental-wtawaterelemental"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Water elemental<a class="anchor" href="#core-water-elemental-wtawaterelemental" aria-label="Link to Water elemental">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Core</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>40</dd></div><div><dt>Health scale</dt><dd>1.8×</dd></div><div><dt>Body size</dt><dd>1.4</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Armor</dt><dd>30% sharp · 30% blunt</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A spirit of deep water, gathered where a lake or a river runs through the land. It is changeable and hard to hold.</p>
+      <footer class="sb-foot">
+        <a href="../core/Reference-People.html#water-elemental">View in Core reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-detached-hand-kotedetachedhand"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+<div class="sb-icon"><img alt="" loading="lazy" src="../kote/img/icons/Things_KOTE_Pawn_DetachedHand_DetachedHand.png" width="44" height="44"></div>        <div class="sb-title">
+          <h2>Detached hand<a class="anchor" href="#kote-detached-hand-kotedetachedhand" aria-label="Link to Detached hand">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>20</dd></div><div><dt>Health scale</dt><dd>0.4×</dd></div><div><dt>Body size</dt><dd>0.25</dd></div><div><dt>Move speed</dt><dd>4 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Fingers</b> — 7 scratch, 1.5s cd <span>(4.7 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A Kuei-jin&#39;s hand, off on its own, scuttling on its fingers.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#detached-hand">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-detached-head-kotedetachedhead"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Detached head<a class="anchor" href="#kote-detached-head-kotedetachedhead" aria-label="Link to Detached head">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>20</dd></div><div><dt>Health scale</dt><dd>0.5×</dd></div><div><dt>Body size</dt><dd>0.3</dd></div><div><dt>Move speed</dt><dd>4.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Teeth</b> — 8 bite, 1.6s cd <span>(5.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A Kuei-jin&#39;s head, off on its own, biting.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#detached-head">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-pelesit-kotepelesit"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Creature"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Pelesit<a class="anchor" href="#kote-pelesit-kotepelesit" aria-label="Link to Pelesit">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Creature</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>20</dd></div><div><dt>Health scale</dt><dd>0.3×</dd></div><div><dt>Body size</dt><dd>0.2</dd></div><div><dt>Move speed</dt><dd>5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Claws</b> — 3 scratch, 2s cd <span>(1.5 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">A small spy budded from a Kuei-jin&#39;s own flesh. It scuttles where it is sent and is back by dawn, or dead.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#pelesit">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+    <article class="statblock" id="kote-lost-soul-kotelostsoul"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-category="Spirit"
+      data-threat="Low"
+      data-unreleased="false">
+      <header class="sb-top">
+        <div class="sb-title">
+          <h2>Lost soul<a class="anchor" href="#kote-lost-soul-kotelostsoul" aria-label="Link to Lost soul">#</a></h2>
+          <div class="meta-line">
+            <span class="meta-mod">Kuei-jin</span>
+            <span>Spirit</span>
+<span class="meta-threat-low">Low threat</span>          </div>
+        </div>
+      </header>
+      <dl class="sb-stats">
+<div><dt>Combat power</dt><dd>10</dd></div><div><dt>Health scale</dt><dd>1×</dd></div><div><dt>Body size</dt><dd>0.8</dd></div><div><dt>Move speed</dt><dd>3.5 c/s</dd></div><div><dt>Resistance</dt><dd>100% toxic · 100% vacuum</dd></div>      </dl>
+      <div class="sb-attacks">
+        <h3>Attacks</h3>
+        <ul>
+<li><b>Touch</b> — 6 blunt, 2s cd <span>(3.0 DPS)</span></li>        </ul>
+      </div>
+      <p class="sb-desc">The soul of a Kuei-jin whose body lies in the Little Death. It drifts through the Yin World without purpose, and will follow anyone who leads it back to its body.</p>
+      <footer class="sb-foot">
+        <a href="../kote/Reference-People.html#lost-soul">View in Kuei-jin reference</a>
+      </footer>
+    </article>
+  </section>
+</main>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edges: rules and numbers · Imbued · The Rim by Night</title>
+<meta name="description" content="Exact Edge roll rules, autocast thresholds, Conviction recovery, Exposure and why an Edge fails.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/imbued/Edges-Details.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Edges: rules and numbers · Imbued · The Rim by Night">
+<meta property="og:description" content="Exact Edge roll rules, autocast thresholds, Conviction recovery, Exposure and why an Edge fails.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/imbued-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="imbued" style="--accent: #c9992f; --pale: #e6c36c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Imbued: pages</button>
+  <nav class="side" id="menu" aria-label="Imbued pages">
+  <a class="side-home" href="./">Imbued</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Imbued.html">Being imbued</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Your hunter</summary>
+    <ul>
+      <li><a href="Creeds-and-Virtues.html">Creeds and Virtues</a>
+</li>
+      <li><a href="Edges.html">Edges</a>
+        <ul><li><a href="Edges-Details.html" aria-current="page">Edges: rules and numbers</a></li></ul>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The hunt</summary>
+    <ul>
+      <li><a href="The-Walking-Dead.html">The afflicted</a>
+</li>
+      <li><a href="Investigation-and-Lairs.html">Investigation and lairs</a>
+</li>
+      <li><a href="Captured-Monsters-and-the-Board.html">Captured monsters and the board</a>
+</li>
+      <li><a href="Hunter-Net.html">The other cells</a>
+</li>
+      <li><a href="The-Sworn-Cell.html">The sworn cell</a>
+</li>
+      <li><a href="Living-with-Monsters.html">Living with monsters</a>
+</li>
+      <li><a href="Hunter-Tools.html">The table, the horror and the last stand</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Imbued</a></li>
+<li><a href="Edges.html">Edges</a></li>    </ol></nav>
+    <h1>Edges: rules and numbers</h1>
+    <aside class="slip" aria-label="Edges: rules and numbers at a glance">
+      <h2>Edges: rules and numbers</h2>
+      <dl><div><dt>Max Virtue and Conviction</dt><dd>10</dd></div><div><dt>Conviction left after raising a Virtue</dt><dd>3</dd></div><div><dt>Risked Conviction dice</dt><dd>2</dd></div><div><dt>Desperate health threshold</dt><dd>Below 60%</dd></div><div><dt>Desperate outnumber range</dt><dd>12 cells</dd></div><div><dt>Second sight duration</dt><dd>3 h</dd></div><div><dt>Second sight warning range</dt><dd>10 cells</dd></div></dl>
+    </aside>
+<p>
+Exact numbers, roll modifiers and failure conditions for Imbued Edges. Numbers on this page are pulled
+directly from the mod’s rules at build time.</p>
+<h2 id="how-edge-rolls-work">How Edge rolls work<a class="anchor" href="#how-edge-rolls-work" aria-label="Link to How Edge rolls work">#</a></h2>
+<ol>
+<li>
+The Conviction cost (if any) is paid first, before the dice are rolled.</li>
+<li>
+The pool is the Edge’s Attribute plus its Virtue. If the hunter risked Conviction, those
+2 points are added as extra dice.</li>
+<li>
+If the hunter spends Willpower freely, 1 point is spent for 1 guaranteed success.</li>
+<li>
+Target wounds can raise the difficulty (capped at the mod’s maximum difficulty).</li>
+<li>
+On a botch, a hunter with the <strong>Destiny</strong> background automatically rerolls once a day per dot.</li>
+</ol>
+<h2 id="why-didnt-my-edge-work">Why didn’t my Edge work?<a class="anchor" href="#why-didnt-my-edge-work" aria-label="Link to Why didn&#x27;t my Edge work?">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: What you see, Why it happened, What to do"><table class="cols-3"><thead><tr><th scope="col">What you see</th><th scope="col">Why it happened</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><td data-label="What you see">Greyed out: “Needs X Conviction”</td><td data-label="Why it happened">The hunter has less Conviction than the Edge costs, or is at 0 Conviction</td><td data-label="What to do">Finish a threat, complete a Creed deed (+1), or sweep a town for tracks in a caravan (3 hours, +1 each)</td></tr>
+<tr><td data-label="What you see">Greyed out: “Has no wound to close”</td><td data-label="Why it happened">Lay on Hands was aimed at someone with no treatable wound</td><td data-label="What to do">Target an injured ally</td></tr>
+<tr><td data-label="What you see">Edge casts, then shows “… failed”</td><td data-label="Why it happened">The roll got 0 successes, or the target resisted</td><td data-label="What to do">Risk Conviction, spend Willpower for 1 guaranteed success, or raise the Edge’s Attribute/Virtue</td></tr>
+<tr><td data-label="What you see">Hunter won’t autocast in a fight</td><td data-label="Why it happened">Autocast only targets monsters (except healing), skips Edges under 30% success odds unless desperate, and skips Blaze without enough light</td><td data-label="What to do">Draft and cast manually, turn on <strong>Risking Conviction</strong>, or move near a bright light for Blaze</td></tr>
+<tr><td data-label="What you see">Weapon broke while using Cleave</td><td data-label="Why it happened">Cleave wears down real weapons while active for 4 hours</td><td data-label="What to do">Use a sturdy weapon or keep a spare</td></tr>
+</tbody></table></div>
+<h2 id="how-edges-connect-to-other-systems">How Edges connect to other systems<a class="anchor" href="#how-edges-connect-to-other-systems" aria-label="Link to How Edges connect to other systems">#</a></h2>
+<ul>
+<li>
+<strong>Exposure:</strong> Casting any Edge where an outsider can see it adds to the colony’s Exposure. Adjust
+how fast this builds with <strong>Exposure gain</strong> (default 100%, range 0% to 300%) in Imbued settings.</li>
+<li>
+<strong>Investigation:</strong> Discern and Witness reveal what kind of monster a creature is; Witness also
+shows past meetings; Pierce checks whether a suspect or board note is truthful; Delve reads every
+clue nearby at once.</li>
+<li>
+<strong>Autopsy and combat stacking:</strong> Pinpoint’s +25% damage bonus against a kind shares the same
+25% ceiling as autopsy files, clan/tribe lineage notes and sworn
+foe bonuses.</li>
+<li>
+<strong>Cross-mod interactions:</strong> With Kindred loaded, Expose breaks the Masquerade for every witness.
+With Garou loaded, Expose breaches the Veil, Becalm can end a frenzy, and Suspend blocks stepping
+sideways and spirit summoning on the map for an hour.</li>
+<li>
+<strong>Visual settings:</strong> <strong>Camera shake from Edges</strong> (default 100%) and <strong>Sky flashes from Edges</strong>
+(default On) control the visual effects of big Edges like Smite without changing their rules.</li>
+</ul>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Edges.html">Edges</a></li><li><a href="Being-Imbued.html">Being imbued</a></li><li><a href="Character-Sheet.html">Character sheet</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Edges.html"><small>Previous</small>Edges</a><a rel="next" href="Character-Sheet.html"><small>Next</small>Character sheet</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#how-edge-rolls-work">How Edge rolls work</a></li><li><a href="#why-didnt-my-edge-work">Why didn&#39;t my Edge work?</a></li><li><a href="#how-edges-connect-to-other-systems">How Edges connect to other systems</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

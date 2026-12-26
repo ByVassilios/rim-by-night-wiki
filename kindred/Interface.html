@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menus and buttons · Kindred · The Rim by Night</title>
+<meta name="description" content="The Kindred, Mortal and Ghoul tabs, the gizmo bar, the right-click menu, the main tab, the court window, alerts.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/kindred/Interface.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Menus and buttons · Kindred · The Rim by Night">
+<meta property="og:description" content="The Kindred, Mortal and Ghoul tabs, the gizmo bar, the right-click menu, the main tab, the court window, alerts.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/kindred-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="kindred" style="--accent: #b3182d; --pale: #ec8a96">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Kindred: pages</button>
+  <nav class="side" id="menu" aria-label="Kindred pages">
+  <a class="side-home" href="./">Kindred</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Kindred.html">Being Kindred</a>
+</li>
+      <li><a href="Feeding.html">Feeding</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Your vampires</summary>
+    <ul>
+      <li><a href="Clans.html">Clans</a>
+</li>
+      <li><a href="Disciplines.html">Disciplines</a>
+</li>
+      <li><a href="Blood-Sorcery.html">Blood sorcery</a>
+</li>
+      <li><a href="Humanity-and-Frenzy.html">Humanity and frenzy</a>
+</li>
+      <li><a href="Paths-of-Enlightenment.html">Humanity and the Paths</a>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+      <li><a href="Experience.html">Experience</a>
+</li>
+      <li><a href="Embrace-Bonds-and-Ghouls.html">Embrace, bonds and ghouls</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="Sects-and-Courts.html">Sects and courts</a>
+</li>
+      <li><a href="The-Sworn-Court.html">The sworn court</a>
+</li>
+      <li><a href="Masquerade-and-Hunters.html">The Masquerade and hunters</a>
+</li>
+      <li><a href="Events.html">Events</a>
+</li>
+      <li><a href="Relics-and-Lore.html">Relics and lore</a>
+</li>
+      <li><a href="Items-and-Buildings.html">Items and buildings</a>
+</li>
+      <li><a href="Tavern.html">The tavern</a>
+</li>
+      <li><a href="Werewolves.html">Werewolves</a>
+</li>
+      <li><a href="Abominations.html">Abominations</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html" aria-current="page">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+<li><a href="../kote/">Kindred of the East, an add-on</a></li>    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Kindred</a></li>
+<li>Help</li>    </ol></nav>
+    <h1>Menus and buttons</h1>
+<p>
+Where everything is on screen, and what each tab, button and menu option does. Almost every line
+in the mod’s windows has a tooltip; hover over it for the details.</p>
+<h2 id="the-kindred-tab">The Kindred tab<a class="anchor" href="#the-kindred-tab" aria-label="Link to The Kindred tab">#</a></h2>
+<p>
+Select a vampire and open the <strong>Kindred</strong> tab next to Health and Needs. The heading gives the
+vampire’s clan, age and generation, its sire or sect, its blood and its experience. Unknown
+outsiders show as plain “Kindred” until you learn more about them. Once the Masquerade is no
+longer intact, a red line under the blood gives the breach score on every page.</p>
+<p>
+The pages are down the left side. A gold number beside a page counts what you can do there now: free
+Discipline dots to spend, or Ambitions waiting to be picked. Click a heading’s name to fold
+the section under it; the page remembers that until you quit the game.</p>
+<p>
+Along the bottom:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Button, What it opens"><table class="cols-2"><thead><tr><th scope="col">Button</th><th scope="col">What it opens</th></tr></thead><tbody>
+<tr><td data-label="Button">Lineage</td><td data-label="What it opens">The family tree: sire, childer and every known ancestor. See <a href="#the-lineage-window">The lineage window</a></td></tr>
+<tr><td data-label="Button">Recent rolls</td><td data-label="What it opens">The roll log. See <a href="#the-roll-log">The roll log</a></td></tr>
+<tr><td data-label="Button">Combination powers</td><td data-label="What it opens">On the Disciplines page: every combination power and what it needs</td></tr>
+<tr><td data-label="Button">Choose clan and Disciplines</td><td data-label="What it opens">The making menu, for a starting vampire you haven’t set up yet. See <a href="Getting-Started.html#the-making-menu">Getting started</a></td></tr>
+</tbody></table></div>
+<p>
+Click a Discipline, morality, merit or derangement to read its page in the
+<a href="#the-grimoire">grimoire</a>, and the <strong>?</strong> at the end of a heading opens the guide on that subject.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Page, What&#x27;s on it"><table class="cols-2"><thead><tr><th scope="col">Page</th><th scope="col">What&#x27;s on it</th></tr></thead><tbody>
+<tr><td data-label="Page">Sheet</td><td data-label="What&#x27;s on it">Morality, Virtues, Willpower, Merits and Flaws, derangements, active effects</td></tr>
+<tr><td data-label="Page">Attributes</td><td data-label="What&#x27;s on it">The nine Attributes</td></tr>
+<tr><td data-label="Page">Disciplines</td><td data-label="What&#x27;s on it">Blood powers, Disciplines, combination powers, paths not open yet</td></tr>
+<tr><td data-label="Page">Occult</td><td data-label="What&#x27;s on it">The Occult rating, rituals and lore books</td></tr>
+<tr><td data-label="Page">The Wolf</td><td data-label="What&#x27;s on it">An Abomination’s wolf half: Rage, Gnosis, Gifts and rites</td></tr>
+<tr><td data-label="Page">Growth</td><td data-label="What&#x27;s on it">The Ambition, lessons and lore books. Your own vampires only</td></tr>
+<tr><td data-label="Page">Court</td><td data-label="What&#x27;s on it">Its rank in its clan and at each court that knows it, the seat it holds, and its familiar</td></tr>
+<tr><td data-label="Page">Backgrounds</td><td data-label="What&#x27;s on it">Allies, Contacts, Herd, Resources and the rest. See <a href="The-Sworn-Court.html">The sworn court</a></td></tr>
+<tr><td data-label="Page">Conduct</td><td data-label="What&#x27;s on it">Habits, how it fights, how it covers up, and Enter torpor. Your own vampires only</td></tr>
+<tr><td data-label="Page">Secrets</td><td data-label="What&#x27;s on it">Secrets this vampire knows or holds. Your own vampires only</td></tr>
+</tbody></table></div>
+<h3 id="sheet">Sheet<a class="anchor" href="#sheet" aria-label="Link to Sheet">#</a></h3>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Section, What&#x27;s there"><table class="cols-2"><thead><tr><th scope="col">Section</th><th scope="col">What&#x27;s there</th></tr></thead><tbody>
+<tr><td data-label="Section">Morality</td><td data-label="What&#x27;s there">Humanity or the vampire’s Path, with its rating and the Virtues: Conscience or Conviction, Self-Control or Instinct, and Courage. Willpower sits under them. Hover the next dot for its cost and click it to buy</td></tr>
+<tr><td data-label="Section">Abomination</td><td data-label="What&#x27;s there">Only on an Abomination: what the wolf half costs it</td></tr>
+<tr><td data-label="Section">Merits and Flaws</td><td data-label="What&#x27;s there">Picked or rolled at the Embrace</td></tr>
+<tr><td data-label="Section">Feeding limits</td><td data-label="What&#x27;s there">A Ventrue’s one kind of prey, or the kind a Prey Exclusion flaw won’t touch. A Ravnos’s vice</td></tr>
+<tr><td data-label="Section">Derangements</td><td data-label="What&#x27;s there">Lasting madness. See <a href="Humanity-and-Frenzy.html#derangements">Humanity and frenzy</a></td></tr>
+<tr><td data-label="Section">Active effects</td><td data-label="What&#x27;s there">Buffs and switched-on powers, kept off the health tab (setting “Effects on the Kindred tab”)</td></tr>
+</tbody></table></div>
+<h3 id="attributes">Attributes<a class="anchor" href="#attributes" aria-label="Link to Attributes">#</a></h3>
+<p>
+The nine Attributes in three columns, Physical, Social and Mental, as on the printed sheet. They
+come from the pawn’s skills, health and traits, and experience raises them a dot at a time on top of
+that: hover the next dot for its cost and click it to buy. Each tooltip lists the vampire’s own
+powers that roll it. See <a href="Character-Sheet.html#attributes">Character sheet</a>.</p>
+<h3 id="disciplines">Disciplines<a class="anchor" href="#disciplines" aria-label="Link to Disciplines">#</a></h3>
+<p>
+Every Discipline the vampire has, and the ones it could learn, with its dots.
+A new vampire’s free starting dots show in gold under the heading.
+Each Discipline shows its powers as icons:</p>
+<ul>
+<li>
+Hover a power to see what it does and which dot unlocks it.</li>
+<li>
+Click a learned power to take it off the gizmo bar, and click again to put it back. Hidden
+powers still work and still autocast.</li>
+<li>
+A Discipline at its limit says why: the generation’s dot cap, or (for a sorcery path) the
+dots another path needs first.</li>
+</ul>
+<p>
+Out-of-clan Disciplines cost more, and most need three <a href="Experience.html#lessons">lessons</a> before
+the first dot. The <strong>Blood powers</strong> row holds the powers every vampire has (blood buff, Steel the Will,
+Look Alive).</p>
+<h3 id="occult">Occult<a class="anchor" href="#occult" aria-label="Link to Occult">#</a></h3>
+<p>
+The Occult rating, then every ritual the vampire knows. Click a ritual to open a card with
+its sorcery, level, difficulty, casting time, blood cost, ingredients, and whether it needs a
+circle and a target. <strong>Study a ritual</strong> starts learning one from a teacher in the colony; the
+progress shows here, in hours, and the work happens at a ritual circle or ossuary altar under
+Research.</p>
+<p>
+Research and treatises are in the library’s window: select a bookcase in a closed room and press
+<strong>Library</strong>. The lore books the vampire can read are on the Growth page.</p>
+<h3 id="growth">Growth<a class="anchor" href="#growth" aria-label="Link to Growth">#</a></h3>
+<p>
+The vampire’s <strong>Ambition</strong> and how far along it is, with a <strong>Drop</strong> button. See
+<a href="Experience.html#ambitions">ambitions</a>.</p>
+<p>
+Under <strong>Study</strong>:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Button, What it does"><table class="cols-2"><thead><tr><th scope="col">Button</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Button">Take lessons</td><td data-label="What it does">Picks a Discipline and a teacher among the colony’s vampires. See <a href="Experience.html#lessons">lessons</a></td></tr>
+</tbody></table></div>
+<p>
+<a href="Experience.html#treatises">Treatises</a> and <a href="Relics-and-Lore.html#research">research</a> start on the <strong>Projects</strong> page of the
+library’s window.</p>
+<p>
+Lessons are Occult work. A card shows the Discipline with a dot for each lesson taken, whether tonight’s is done, and links to change or stop it. If the vampire
+isn’t assigned to Occult work, a red line says so and nothing moves.</p>
+<h3 id="court">Court<a class="anchor" href="#court" aria-label="Link to Court">#</a></h3>
+<p>
+The vampire’s rank in its clan and at each court that knows it, each as a ladder with the current rank lit. Hover the clan’s
+ladder for what the next rank needs. Under them, the seat the vampire holds at the court the colony is sworn to, and its familiar, if it has one:
+how far away the animal is and which Discipline it has lent.</p>
+<h3 id="conduct">Conduct<a class="anchor" href="#conduct" aria-label="Link to Conduct">#</a></h3>
+<p>
+<strong>Habits</strong> are four choices per vampire.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 5: Habit, Choices"><table class="cols-2"><thead><tr><th scope="col">Habit</th><th scope="col">Choices</th></tr></thead><tbody>
+<tr><td data-label="Habit">Blood healing</td><td data-label="Choices"><strong>Never</strong>. <strong>When safe</strong>: waits until nobody has hit the vampire or been hit by it for a few seconds, and stops before it gets hungry. <strong>Always</strong>: heals in the middle of a fight, keeping a couple of points back</td></tr>
+<tr><td data-label="Habit">Willpower</td><td data-label="Choices"><strong>Never</strong>. <strong>To resist frenzy</strong>, the default: saved for holding the Beast back. <strong>Freely</strong>: also buys a sure success on important rolls</td></tr>
+<tr><td data-label="Habit">Feeding</td><td data-label="Choices">A list of what the vampire drinks when hungry: blood vials, willing colonists, prisoners kept as vessels, people it has entranced, tavern guests asleep or drunk, animals and any colonist. It tries the top first. Click a row to allow or forbid it, and use the arrows to move it. Copy and Paste at the bottom give another vampire the same list. Any colonist starts out forbidden. A starving vampire drinks from whoever it can reach</td></tr>
+<tr><td data-label="Habit">Powers</td><td data-label="Choices"><strong>Only when ordered</strong>. <strong>In a fight</strong>: Disciplines against enemies nearby, but only when the vampire is set to attack or has just been hurt. <strong>Whenever useful</strong>: also outside fights</td></tr>
+</tbody></table></div>
+<p>
+<strong>In a fight</strong> picks the vampire’s fighting style. <strong>The Masquerade</strong> has the cover-up switch, each
+witness on the map with the surest way to deal with them, and the colony’s breach score with how
+much of it this vampire caused. Too much and the Sheriff opens an inquiry.</p>
+<p>
+Under <strong>Orders</strong>, <strong>Enter torpor</strong> sinks the vampire into torpor on purpose. No blood is used while
+it sleeps, and wounds heal when it wakes. How long depends on Humanity.</p>
+<h2 id="the-mortal-tab">The Mortal tab<a class="anchor" href="#the-mortal-tab" aria-label="Link to The Mortal tab">#</a></h2>
+<p>
+On every living mortal. It shows what the person is to the Kindred:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 6: Line, What it means"><table class="cols-2"><thead><tr><th scope="col">Line</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><td data-label="Line">Regard for the Kindred</td><td data-label="What it means">A bar from hateful to devoted. See <a href="Feeding.html#how-mortals-feel-about-it">Feeding</a></td></tr>
+<tr><td data-label="Line">Blood bonds</td><td data-label="What it means">One dot for each night they drank from a vampire. The third is a full bond. Click to select the regnant</td></tr>
+<tr><td data-label="Line">Thrall</td><td data-label="What it means">They’re under the hold of a vampire from outside the colony</td></tr>
+<tr><td data-label="Line">The Kiss</td><td data-label="What it means">They’ve felt the Kiss and want it again, and how badly</td></tr>
+<tr><td data-label="Line">Faith</td><td data-label="What it means">True Faith, as dots</td></tr>
+<tr><td data-label="Line">Vitae user</td><td data-label="What it means">Shown if the mortal has dosed on Kindred vitae: time left on the current dose, tolerance, donor (if known) and any Discipline it lent</td></tr>
+</tbody></table></div>
+<h2 id="the-ghoul-tab">The Ghoul tab<a class="anchor" href="#the-ghoul-tab" aria-label="Link to The Ghoul tab">#</a></h2>
+<p>
+On every ghoul, in place of the Mortal tab. Its Disciplines show five dots like a vampire’s; the
+dots past the ghoul’s cap are faint. With the setting for the ghoul’s full sheet on, its pages (Sheet, Attributes,
+Disciplines and Conduct) are icons down the left side; hover one for its name.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 7: Line, What it means"><table class="cols-2"><thead><tr><th scope="col">Line</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><td data-label="Line">Ghoul of…</td><td data-label="What it means">The domitor, and its clan. A revenant names its family instead</td></tr>
+<tr><td data-label="Line">Vitae</td><td data-label="What it means">Borrowed blood. A point of it closes a wound, and a drink from the domitor tops it up</td></tr>
+<tr><td data-label="Line">Next drink needed</td><td data-label="What it means">Days until withdrawal starts, or a warning that it already has. Revenants make their own vitae</td></tr>
+<tr><td data-label="Line">A ghoul for…</td><td data-label="What it means">Years of service. The blood holds back ageing</td></tr>
+<tr><td data-label="Line">Experience and Disciplines</td><td data-label="What it means">A ghoul learns only what its domitor’s blood carries. Blood of a lower generation lets it go higher</td></tr>
+<tr><td data-label="Line">The clan’s curse</td><td data-label="What it means">A share of the domitor’s clan weakness, from drinking too much of that blood</td></tr>
+<tr><td data-label="Line">Blood bonds</td><td data-label="What it means">As on the Mortal tab</td></tr>
+</tbody></table></div>
+<h2 id="the-gizmo-bar">The gizmo bar<a class="anchor" href="#the-gizmo-bar" aria-label="Link to The gizmo bar">#</a></h2>
+<p>
+A vampire’s buttons, besides vanilla’s.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 8: Button, What it does"><table class="cols-2"><thead><tr><th scope="col">Button</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Button">Blood pool target</td><td data-label="What it does">Draggable bar on the blood pool gizmo, snapping to whole blood points, setting how full the vampire hunts to</td></tr>
+<tr><td data-label="Button">Discipline tiles</td><td data-label="What it does">One tile per Discipline, its powers as small icons in two rows. Click an icon to cast, right-click it to read the power in the grimoire, and click the tile’s name for the Discipline’s page. A tick marks a power that is switched on, and a green bar fills over an icon while it cools down (hover for how long). Turn the setting “Power tiles” off for vanilla’s one-button-per-power layout</td></tr>
+<tr><td data-label="Button">A relic’s tile</td><td data-label="What it does">Powers lent by a relic get a tile of their own, named for the relic</td></tr>
+<tr><td data-label="Button">Rituals</td><td data-label="What it does">Work a known ritual. The vampire fetches the ingredients first, and from level 3 it has to stand in a ritual circle (or an ossuary altar for Necromancy)</td></tr>
+<tr><td data-label="Button">Undergo the Suspire</td><td data-label="What it does">The last test on the road to Golconda. Only at night, and only once. See <a href="Humanity-and-Frenzy.html#golconda">Humanity and frenzy</a></td></tr>
+<tr><td data-label="Button">Swindle a trader</td><td data-label="What it does">Ravnos only. Far better prices for two hours, with a chance of being caught. Every three days at most</td></tr>
+<tr><td data-label="Button">Resume own shape</td><td data-label="What it does">Ends a shapeshift</td></tr>
+<tr><td data-label="Button">Return to the body</td><td data-label="What it does">For a vampire riding someone else’s body, and on the sleeping body it left</td></tr>
+<tr><td data-label="Button">Astral journey</td><td data-label="What it does">Psychic Projection’s mind, looking in on far places</td></tr>
+<tr><td data-label="Button">Rise, Drift</td><td data-label="What it does">On a vampire sunk into the earth (Earth Meld and its cousins)</td></tr>
+<tr><td data-label="Button">Step through</td><td data-label="What it does">Incorporeal Passage, through a wall</td></tr>
+<tr><td data-label="Button">Restore…</td><td data-label="What it does">Brings back a limb shrivelled by Thaumaturgy, for blood</td></tr>
+<tr><td data-label="Button">Draw from the hilt</td><td data-label="What it does">The Sword of Dracula’s stored blood</td></tr>
+<tr><td data-label="Button">Dispel</td><td data-label="What it does">On an illusion, to make it go</td></tr>
+<tr><td data-label="Button">Feed false news</td><td data-label="What it does">On a colonist caught reporting to a court</td></tr>
+<tr><td data-label="Button">Unleash</td><td data-label="What it does">On a drafted colonist, beside Fire at will. It goes after the nearest enemy anywhere on the map and fights as an enemy of its kind would: powers first, closing in unseen, pulling back to heal when badly hurt. Anyone with a gun backs away from melee fighters and looks for cover. A pawn scared by a power stays on the map and goes back to the fight when the panic ends. Your orders come first, and once one is done it goes back to the hunt. Undrafting ends it. While it’s on, a <strong>Pick target</strong> button chooses the enemy it goes after. Once that enemy is down or gone it picks the nearest one again, and clicking the button clears the target early. A power aimed out of range or out of sight walks the pawn closer, then casts.</td></tr>
+</tbody></table></div>
+<p>
+<strong>Power menus.</strong> Some powers ask what to do once they’ve been paid for: which Attribute the blood
+buff raises, which order Dominate gives, what Fleshcraft makes. The menu stays open until you pick
+something. When the vampire casts by itself, it picks at random among the options that don’t need
+you to click on the map.</p>
+<p>
+<strong>Unleashed by day.</strong> An unleashed vampire caught by daylight stays where it is and only uses its
+powers.</p>
+<p>
+<strong>Drafted orders.</strong> A job you give a drafted vampire (feeding, a ritual, a power with a walk to
+it) carries on after you undraft it.</p>
+<p>
+<strong>Power timers.</strong> With the setting on, the bottom-left inspect pane lists the vampire’s running
+powers and the time each has left.</p>
+<h2 id="the-right-click-menu">The right-click menu<a class="anchor" href="#the-right-click-menu" aria-label="Link to The right-click menu">#</a></h2>
+<p>
+Select a vampire and right-click someone or something. The mod’s orders sit under one <strong>Kindred</strong>
+entry. When they fall in more than one category (Feed, Blood and bonds, Talk, Captives and so on), the
+entry lists the categories, and hovering one opens its orders in a menu to its right. The other mods do
+the same under their own entry, and the orders every mod shares (talking, teaching, ropes and nets,
+trade in town) sit under <strong>Rim by Night</strong>. Turn the setting “Right-click submenus” off to list them all
+with vanilla’s.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 9: Option, On, What it does"><table class="cols-3"><thead><tr><th scope="col">Option</th><th scope="col">On</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Option">Feed on…</td><td data-label="On">A mortal, animal or vampire who holds still</td><td data-label="What it does">A careful feeding. On Kindred, each night’s drink is a step of the blood bond</td></tr>
+<tr><td data-label="Option">Drain… dry</td><td data-label="On">A mortal</td><td data-label="What it does">Takes every drop. The vessel dies, it counts as a sin, and outsiders who find the body know what killed it</td></tr>
+<tr><td data-label="Option">Give a blood vial to…</td><td data-label="On">Another vampire</td><td data-label="What it does">Carries a vial over to them</td></tr>
+<tr><td data-label="Option">Drink blood vial</td><td data-label="On">A vial</td><td data-label="What it does">Drinks it. A Ventrue refuses the wrong prey</td></tr>
+<tr><td data-label="Option">Eat… for show</td><td data-label="On">A meal</td><td data-label="What it does">Eats for the Masquerade, for a Willpower point unless a Merit makes it free. It comes back up later</td></tr>
+<tr><td data-label="Option">Embrace…</td><td data-label="On">A mortal, alive or freshly dead</td><td data-label="What it does">Drains them to death to rise as a childe in a few hours. A Camarilla court wants its Prince asked first</td></tr>
+<tr><td data-label="Option">Ask… for the Embrace</td><td data-label="On">A Kindred prisoner, by a mortal colonist</td><td data-label="What it does">Offers freedom for the Embrace. Shows the chance they agree, which rises as they run out of blood</td></tr>
+<tr><td data-label="Option">Make… a ghoul, Give… a drink of vitae</td><td data-label="On">A mortal or animal, or another vampire</td><td data-label="What it does">A point of the vampire’s blood. Ghouls need a drink every fifteen days or so</td></tr>
+<tr><td data-label="Option">Overfeed…</td><td data-label="On">A ghoul</td><td data-label="What it does">Gives the ghoul extra vitae beyond its normal top-up</td></tr>
+<tr><td data-label="Option">Bottle own vitae, Bottle vitae from…</td><td data-label="On">Self, or a staked, torpid or beaten vampire</td><td data-label="What it does">Bleeds a point of blood into a vial of Kindred vitae</td></tr>
+<tr><td data-label="Option">Steal vitae from…</td><td data-label="On">A staked, torpid or beaten vampire, by a ghoul</td><td data-label="What it does">The ghoul drinks directly from the helpless vampire</td></tr>
+<tr><td data-label="Option">Offer wrist to…</td><td data-label="On">A vampire in bed, by a willing colonist</td><td data-label="What it does">Lets the resting vampire drink safely</td></tr>
+<tr><td data-label="Option">Carry… to bed</td><td data-label="On">A vampire daysleeping out of bed</td><td data-label="What it does">Carries the sleeper to a coffin or bed safely, even in sunlight</td></tr>
+<tr><td data-label="Option">Sleep in coffin</td><td data-label="On">A coffin, by day</td><td data-label="What it does">Sends a woken vampire back to sleep until night</td></tr>
+<tr><td data-label="Option">Drive a stake through…'s heart</td><td data-label="On">A downed vampire</td><td data-label="What it does">Needs a wooden stake in reach. Quick on a vampire in torpor</td></tr>
+<tr><td data-label="Option">Stake… with a Nail of Dismus</td><td data-label="On">A helpless vampire</td><td data-label="What it does">The relic’s stake. Drains its Willpower every day</td></tr>
+<tr><td data-label="Option">Commit diablerie on…</td><td data-label="On">A helpless vampire</td><td data-label="What it does">Drinks the soul. Can lower the diablerist’s generation, at a heavy cost</td></tr>
+<tr><td data-label="Option">Face the flame of…</td><td data-label="On">A lit torch or campfire</td><td data-label="What it does">Sits by it and tests its Courage for experience. See <a href="Experience.html#facing-the-flame">Experience</a></td></tr>
+<tr><td data-label="Option">Talk… round</td><td data-label="On">A runaway childe on an investigation site</td><td data-label="What it does">Charisma + Social to bring it home quietly</td></tr>
+<tr><td data-label="Option">Send… home as a string</td><td data-label="On">A ghoul, thrall or Dominated outsider</td><td data-label="What it does">Lets them go home to work for the coterie. See <a href="../core/Factions-and-People.html#hidden-homes">Factions and people</a></td></tr>
+</tbody></table></div>
+<p>
+An animal under <strong>Subsume the Spirit</strong> takes two right-click orders of its own: go somewhere, and
+attack someone.</p>
+<h2 id="the-kindred-main-tab">The Kindred main tab<a class="anchor" href="#the-kindred-main-tab" aria-label="Link to The Kindred main tab">#</a></h2>
+<p>
+A page of the Splats window, opened with the <strong>Splats</strong> button on the bottom bar. Along the top of the window are the Overview, with everyone of every kind and who needs you, and a tab for each kind your colony has. With the Core setting <strong>One bottom-bar button</strong> off, each kind also has a button of its own. Anything you open from the page (a court, an office pick) opens inside the same window, with a path at the top: each step in it is a link back, and <strong>&lt; Back</strong> goes up one step. The window widens while something wider than the page is open.</p>
+<p>
+On the Kindred page: the court you’re sworn to or the nearest one, along the top, with a button to leave your sect. The Masquerade score. Your sect and your standing with each sect (-100 to 100), permissions to Embrace, anyone blood hunted. Buttons to declare for a sect or defect. Once you’re a domain, its offices as a ring of faces round a table (click a seat to fill it) and the gathering you can host. A Sabbat colony’s pack offices and the Vaulderie.</p>
+<p>
+The courts and the boons are in the Factions window:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 10: Page, What&#x27;s on it"><table class="cols-2"><thead><tr><th scope="col">Page</th><th scope="col">What&#x27;s on it</th></tr></thead><tbody>
+<tr><td data-label="Page">Societies</td><td data-label="What&#x27;s on it">Every court you know of, by sect, with its opinion of you and how far away it is. Click one to see its Prince and the faction that owns the place, and click again to open it: in person while your Kindred are there, else by letter</td></tr>
+<tr><td data-label="Page">Favours, Kindred: ledger</td><td data-label="What&#x27;s on it">The favours owed to your coterie and the favours you owe, as faces in a row for each court, with the totals each way on top. A gold frame owes you, a red one is owed by you, and the dots are the size. Click a face to see their seat, where they are and why the boon is owed. <strong>Call it in</strong> lets you pick a favour from the debtor, up to the boon’s size. Anything it can’t do is greyed, with the reason</td></tr>
+<tr><td data-label="Page">Favours, Kindred: ask the courts</td><td data-label="What&#x27;s on it">What the courts you know can do for you now. A list down the left picks the price (trivial, minor, major, life). Its services sit under headers that fold open and shut: Secrets, Teaching, Blood and the Embrace, The Masquerade, Force and The Prince’s favour. Each row names the vampire who would do it: a Tremere teaches the rituals it knows, an ancilla or elder teaches a Discipline it has, the Prince grants permits and pardons, the Sheriff deals with hunters. A row says when it comes free from your own Prince or when a boon you hold pays for it. <strong>Ask...</strong> opens a window with a row for each vampire who can do it and a button for each way to pay: <strong>Free</strong> from your own Prince, <strong>Settle</strong> a boon that vampire owes you, <strong>Pay with a boon...</strong> someone else owes you if it is the price or bigger (no change comes back), or <strong>On credit</strong>. A way you can’t use is greyed; hover it for the reason. Hover a row for what it does</td></tr>
+</tbody></table></div>
+<p>
+The world’s news is on the <strong>Chronicle</strong> tab of the History window, and the colony’s own story is under its Colony chip. It holds the lines of every mod you have loaded; click a mod on its left for only that mod’s lines, or a name under it for one colonist or home. Kindred write Embraces, torpor, diablerie and offices won there, and the courts’ news tells of plots and showdowns, cities changing hands and blood hunts.</p>
+<h2 id="the-court-window">The court window<a class="anchor" href="#the-court-window" aria-label="Link to The court window">#</a></h2>
+<p>
+Opened from Societies in the Factions window. With a vampire of yours at the court, walking its town or in a
+caravan on its tile, it is in person. Otherwise it is a letter: you can take missions, buy
+services and cast rituals for the court, and everything else needs your Kindred there.</p>
+<p>
+The ring on the left is the court’s people. Each has a piece of it, pieces of one color are one
+coterie, and the more power a coterie has the wider it is. A line runs from each piece to the name
+and title. Click a piece or a name to see that person, and the middle to come back.
+The boons you are owed and owe are on Favours in the Factions window.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 11: Page, What you can do"><table class="cols-2"><thead><tr><th scope="col">Page</th><th scope="col">What you can do</th></tr></thead><tbody>
+<tr><td data-label="Page">Top bar</td><td data-label="What you can do">The court’s opinion of you (hover for exactly what raises and lowers it), <strong>Swear</strong>, <strong>Find on map</strong></td></tr>
+<tr><td data-label="Page">Court</td><td data-label="What you can do"><strong>Present yourself</strong> (each vampire, before missions; walking into the town does it for you). Rank and missions done. <strong>Claim the clan’s seat</strong> when your opinion is high enough. <strong>Attend Elysium</strong> on the nights it’s held</td></tr>
+<tr><td data-label="Page">Court</td><td data-label="What you can do"><strong>Listen for rumours</strong> (once a night: Golconda, another court, or where an old one sleeps). <strong>Offer a favour</strong> (once a season: a gift, a ritual, a Discipline taught). <strong>Sell a secret</strong> (Nosferatu). <strong>Give your art</strong> (Toreador)</td></tr>
+<tr><td data-label="Page">Court</td><td data-label="What you can do">The coteries with their power. Click one for what it wants and pays, its missions with <strong>Take</strong>, your record with it, its members, and during a plot the odds and <strong>Back the Prince</strong>, <strong>Back the plotters</strong>, <strong>Stay out</strong></td></tr>
+<tr><td data-label="Page">A person</td><td data-label="What you can do">Clan, generation, where they are, their coterie, and <strong>Buy a favour</strong> while a party is there</td></tr>
+<tr><td data-label="Page">Missions</td><td data-label="What you can do">Offers with their reward and standing, and which coterie offers each (lit on the ring). <strong>Take</strong> one; it becomes a quest. Under them, your missions for this court or ending here, with their hand-overs</td></tr>
+<tr><td data-label="Page">Trade</td><td data-label="What you can do">The blood market, the court’s captives you hold and its couriers, when there are any</td></tr>
+<tr><td data-label="Page">Your domain</td><td data-label="What you can do">While one of yours is Prince: tribute, free services, the blood hunt</td></tr>
+<tr><td data-label="Page">People, Council, War</td><td data-label="What you can do">While you’re sworn here</td></tr>
+</tbody></table></div>
+<h2 id="the-lineage-window">The lineage window<a class="anchor" href="#the-lineage-window" aria-label="Link to The lineage window">#</a></h2>
+<p>
+A tree of faces, each vampire under its sire. Each clan has its own area, and each row is a generation.
+The dashed line from the clan’s name stands for ancestors nobody knows.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 12: On the tree, What it means"><table class="cols-2"><thead><tr><th scope="col">On the tree</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><td data-label="On the tree">Gold name and border</td><td data-label="What it means">One of the colony’s own</td></tr>
+<tr><td data-label="On the tree">Struck-out name</td><td data-label="What it means">Destroyed</td></tr>
+<tr><td data-label="On the tree">“now 8th” in gold</td><td data-label="What it means">Diablerie raised its generation. It stays under its sire</td></tr>
+<tr><td data-label="On the tree">A red number on a face</td><td data-label="What it means">How many it devoured. The panel names them</td></tr>
+<tr><td data-label="On the tree">A purple frame</td><td data-label="What it means">You clicked someone bound by blood: both ends of the bond</td></tr>
+</tbody></table></div>
+<p>
+<strong>Whole colony</strong> shows everyone’s line at once. There, childer who have none of their own fold into a
+list under their sire: <strong>Show all childer</strong> in the panel opens it. Click anyone to read about them on
+the right, and double-click one of yours on the map to jump there. Someone you haven’t met shows as a
+grey head; once met, their face is kept. See <a href="Embrace-Bonds-and-Ghouls.html#lineage">Embrace, bonds and ghouls</a>.</p>
+<h2 id="the-roll-log">The roll log<a class="anchor" href="#the-roll-log" aria-label="Link to The roll log">#</a></h2>
+<p>
+The colony’s last 50 rolls, and its last 50 combat rolls: who, what for, the dice and difficulty, and how
+each came out. A long fight doesn’t push out the others. Runs of the same roll are folded into one line (“3 of 5 passed”). Under each line a
+grey line says what the pool was made of and what set the difficulty (“Manipulation 3 + Social 2 +
+aura read 2, difficulty 7 (Mara’s Willpower)”). Click a line to jump to the vampire. Colony rolls
+and big events also show in vanilla’s Log tab.</p>
+<p>
+<strong>Dice pools.</strong> Hover a power on a vampire’s Discipline tile to see the roll it makes: each part with
+its dice, the total and the difficulty. Before the power is aimed, a difficulty set by the target
+reads as a rule (“against the target’s Willpower”). While a mental power is aimed, the odds under
+the cursor list the same parts. A power’s grimoire page has the formula in a box at the top
+(“Manipulation + Social”, then the difficulty).</p>
+<h2 id="letters-with-choices">Letters with choices<a class="anchor" href="#letters-with-choices" aria-label="Link to Letters with choices">#</a></h2>
+<p>
+Some events ask you to decide.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 13: Letter, Choices"><table class="cols-2"><thead><tr><th scope="col">Letter</th><th scope="col">Choices</th></tr></thead><tbody>
+<tr><td data-label="Letter">Asks for the blood</td><td data-label="Choices">Grant it, make them a ghoul instead, promise it for later, or refuse (right-clicking the letter away refuses). A promise not kept within a year turns them against you. Each pawn has one letter open at a time, and a dying wish comes at most once a day, and goes away by itself with no refusal if they’re healed in time</td></tr>
+<tr><td data-label="Letter">A sire’s demand</td><td data-label="Choices">Pay what the sire asks, or refuse. Refusing too often brings the sire in person</td></tr>
+<tr><td data-label="Letter">The Pyramid’s tithe</td><td data-label="Choices">Tremere only: pay silver or blood, or refuse</td></tr>
+<tr><td data-label="Letter">Inquiry</td><td data-label="Choices">The Sheriff wants a vampire who caused too much breach: hand them over, lie for them, owe a boon, or refuse</td></tr>
+<tr><td data-label="Letter">Dissent in the domain</td><td data-label="Choices">Give the Anarchs a say, or put it down</td></tr>
+<tr><td data-label="Letter">The sleeper</td><td data-label="Choices">Talk to the old thing from the casket, let it go, or fight</td></tr>
+<tr><td data-label="Letter">A debt called in</td><td data-label="Choices">Do what the creditor asks before the deadline, or refuse and take the scandal</td></tr>
+</tbody></table></div>
+<p>
+Some offers go to the Quests tab instead, where you accept them or let them run out: someone at the
+door (two days), a follower of a Path offering to teach (five days), an empty domain to claim (ten
+days) and survivors of a fallen home asking to join (two days).</p>
+<h2 id="choice-lists">Choice lists<a class="anchor" href="#choice-lists" aria-label="Link to Choice lists">#</a></h2>
+<p>
+Most menus open a list beside the window you clicked in, or above the gizmo. A long list has filters down the left with a count beside each, and <strong>Can pick only</strong> hides what can’t be had yet. Click a row to read about it on the right, then press <strong>Choose</strong>, double-click it, or press Enter. A greyed row says under it what’s missing. A list with nothing to read takes the row on one click.</p>
+<h2 id="the-grimoire">The grimoire<a class="anchor" href="#the-grimoire" aria-label="Link to The grimoire">#</a></h2>
+<p>
+The book button in the bottom-right corner, beside vanilla’s play settings, opens the grimoire: a
+panel on the right edge that leaves the game running. It covers the alerts and letters while it’s
+open, and its X closes it. It holds every clan, Discipline, power, ritual, merit, item and creature the mod adds, made from the game’s own data, with this guide in the Kindred chapter. The setting “Grimoire”, under The Rim by Night: Core in the mod settings, hides it.</p>
+<ul>
+<li>
+<strong>Selected</strong> shows what to do about whoever or whatever you have selected, and links to read
+more. It changes as you select something else. A vampire or Garou hiding among your prisoners
+shows nothing of what it is.</li>
+<li>
+<strong>Ask</strong> looks through every chapter. A question works (“how do I heal”): each answer shows the sentence it
+found, and clicking one opens that part of the page.</li>
+<li>
+<strong>Browse</strong> lists every chapter, with a “what to do” section at the top of each mod’s.</li>
+<li>
+Gold, underlined words open their own page. <strong>Back</strong> returns to the page before.</li>
+<li>
+The info button beside a page’s title opens the game’s own card, with every stat.</li>
+<li>
+From the game: click a row on the Kindred tab, right-click a power’s icon, or press the <strong>?</strong>
+beside a tab heading.</li>
+<li>
+The book opens where you left it until you restart the game.</li>
+</ul>
+<h2 id="sacred-grounds">Sacred grounds<a class="anchor" href="#sacred-grounds" aria-label="Link to Sacred grounds">#</a></h2>
+<p>
+The star at the bottom right of the map shows every ward you know of, with its name and outline, and the
+caerns, Hallows, ley nodes and dragon nests of the other Rim by Night mods you run. Point at one to see what
+it does. Right-click the star to choose which kinds to show. More on
+<a href="../core/Interface.html#sacred-grounds">Core’s page</a>.</p>
+<h2 id="alerts">Alerts<a class="anchor" href="#alerts" aria-label="Link to Alerts">#</a></h2>
+
+<div class="entries plain" data-count="6">
+<article class="entry" id="frenzy-risk">
+  
+  <h3>Frenzy risk<a class="anchor" href="#frenzy-risk" aria-label="Link to Frenzy risk">#</a></h3>
+  <div class="text"><p>These Kindred are hungry or have no Willpower left, and the Beast is close to the surface. A provocation is more likely to set off a frenzy.  Feed them, and let their mood recover to win back Willpower.</p></div>
+</article>
+<article class="entry" id="ghoul-needs-vitae">
+  
+  <h3>Ghoul needs vitae<a class="anchor" href="#ghoul-needs-vitae" aria-label="Link to Ghoul needs vitae">#</a></h3>
+  <div class="text"><p>These ghouls are close to withdrawal, or already in it.  Without another drink they suffer, and a week into withdrawal the blood’s gifts are gone and the years it held back catch up with them. A domitor with blood to spare gives a drink on its own once the night comes. If it can’t, select a vampire and right-click the ghoul to give a drink of vitae.</p></div>
+</article>
+<article class="entry" id="kindred-in-torpor">
+  
+  <h3>Kindred in torpor<a class="anchor" href="#kindred-in-torpor" aria-label="Link to Kindred in torpor">#</a></h3>
+  <div class="text"><p>These Kindred lie in the deathlike sleep of torpor.  Most wake on their own after some days, sooner with high Humanity. One that starved into torpor stays down until it holds enough blood: Carry it blood vials or give it vitae. Keep them under a roof and away from enemies.</p></div>
+</article>
+<article class="entry" id="kindred-outside-near-dawn">
+  
+  <h3>Kindred outside near dawn<a class="anchor" href="#kindred-outside-near-dawn" aria-label="Link to Kindred outside near dawn">#</a></h3>
+  <div class="text"><p>The sun will be up within two hours, and these vampires are under open sky. Get them under a roof before it rises, or they will burn.</p></div>
+</article>
+<article class="entry" id="kindred-starving">
+  
+  <h3>Kindred starving<a class="anchor" href="#kindred-starving" aria-label="Link to Kindred starving">#</a></h3>
+  <div class="text"><p>These Kindred are nearly out of vitae. When the next night’s blood comes due they fall into torpor if they can’t pay it, and before then the sight of a vessel may hand them over to the Beast in a hunger frenzy.  Feed them, or give them blood vials.</p></div>
+</article>
+<article class="entry" id="outsiders-present">
+  
+  <h3>Outsiders present<a class="anchor" href="#outsiders-present" aria-label="Link to Outsiders present">#</a></h3>
+  <div class="text"><p>Mortals from outside the colony are here, and they don’t know what your Kindred are.  Anything they see could break the Masquerade: Feeding, obvious powers, frenzy, a wound that closes too fast. Keep it out of their sight until they leave.</p></div>
+</article>
+</div>
+
+<p>
+With other Rim by Night mods loaded, the warnings about sunlight, frenzy and empty pools are one alert each for every
+kind. Hover over it to see who is in which trouble. <a href="../core/Interface.html#alerts">Which alert gathers what</a>.</p>
+<p>
+The Masquerade alert (<strong>Masquerade: …</strong>) shows from Suspected on, red from Exposed. It is Core’s
+cover alert now, which also lists the Veil, a cell’s exposure or a mage’s Disbelief when those
+mods are loaded.</p>
+<h2 id="mod-settings">Mod settings<a class="anchor" href="#mod-settings" aria-label="Link to Mod settings">#</a></h2>
+<p>
+Open <strong>Options</strong>, <strong>Mod settings</strong>, <strong>The Rim by Night</strong>. All loaded Rim by Night mods share this
+window, with a rail down the left listing each mod and its pages. Kindred has five pages: <strong>Rules</strong>,
+<strong>Learning</strong>, <strong>World</strong>, <strong>Display</strong> and <strong>Event chances</strong>.</p>
+<p>
+Use the search box at the top to find any setting by name or description, or toggle <strong>Changed only</strong>
+to view modified values (which turn gold with a reset arrow). <strong>Reset section</strong> restores one
+section, <strong>Reset Kindred</strong> restores the whole mod, and while a save is loaded <strong>Remove Kindred from
+this game</strong> cleanly strips the mod before you disable it. Every setting is listed on
+<a href="Settings-and-FAQ.html#mod-settings">Settings and FAQ</a>.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Embrace-Bonds-and-Ghouls.html">Embrace, bonds and ghouls</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Settings-and-FAQ.html">Settings and FAQ</a></li><li><a href="Character-Sheet.html">Character sheet</a></li><li><a href="Experience.html">Experience</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Abominations.html"><small>Previous</small>Abominations</a><a rel="next" href="Settings-and-FAQ.html"><small>Next</small>Settings and FAQ</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#the-kindred-tab">The Kindred tab</a></li><li><a href="#the-mortal-tab">The Mortal tab</a></li><li><a href="#the-ghoul-tab">The Ghoul tab</a></li><li><a href="#the-gizmo-bar">The gizmo bar</a></li><li><a href="#the-right-click-menu">The right-click menu</a></li><li><a href="#the-kindred-main-tab">The Kindred main tab</a></li><li><a href="#the-court-window">The court window</a></li><li><a href="#the-lineage-window">The lineage window</a></li><li><a href="#the-roll-log">The roll log</a></li><li><a href="#letters-with-choices">Letters with choices</a></li><li><a href="#choice-lists">Choice lists</a></li><li><a href="#the-grimoire">The grimoire</a></li><li><a href="#sacred-grounds">Sacred grounds</a></li><li><a href="#alerts">Alerts</a></li><li><a href="#mod-settings">Mod settings</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime · Awakened · The Rim by Night</title>
+<meta name="description" content="Dispel Magic 1 Compelling Potency Sensory Intellectual, Social Mote 1 Compelling Aimed Yes Shooting Pierce Deception 1 Unveiling Duration Sensory">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/awakened/Spells-Prime.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Prime · Awakened · The Rim by Night">
+<meta property="og:description" content="Dispel Magic 1 Compelling Potency Sensory Intellectual, Social Mote 1 Compelling Aimed Yes Shooting Pierce Deception 1 Unveiling Duration Sensory">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/awakened-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="awakened" style="--accent: #6670c8; --pale: #a9b1f3">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Awakened: pages</button>
+  <nav class="side" id="menu" aria-label="Awakened pages">
+  <a class="side-home" href="./">Awakened</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Awakened.html">Being Awakened</a>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Magic</summary>
+    <ul>
+      <li><a href="Spellcasting.html">Spellcasting</a>
+</li>
+      <li><a href="Hedge-Magic.html">Hedge magic</a>
+</li>
+      <li><a href="Places-and-Items.html">Places and items</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="The-Consilium.html">The Consilium</a>
+</li>
+      <li><a href="The-Sworn-Consilium.html">The sworn Consilium</a>
+</li>
+      <li><a href="Enemies.html">Enemies</a>
+</li>
+      <li><a href="Living-with-Others.html">Living with others</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Spells.html">Every spell</a>
+        <ul><li><a href="Spells-Death.html">Death</a></li><li><a href="Spells-Fate.html">Fate</a></li><li><a href="Spells-Forces.html">Forces</a></li><li><a href="Spells-Life.html">Life</a></li><li><a href="Spells-Matter.html">Matter</a></li><li><a href="Spells-Mind.html">Mind</a></li><li><a href="Spells-Prime.html" aria-current="page">Prime</a></li><li><a href="Spells-Space.html">Space</a></li><li><a href="Spells-Spirit.html">Spirit</a></li><li><a href="Spells-Time.html">Time</a></li></ul>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page reference">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Awakened</a></li>
+<li><a href="Reference-Spells.html">Every spell</a></li>    </ol></nav>
+    <h1>Prime</h1>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Spell, Dots, Practice, Primary factor, Range, Obvious, Rote skills, Reach upgrades"><table class="cols-8"><thead><tr><th scope="col">Spell</th><th scope="col">Dots</th><th scope="col">Practice</th><th scope="col">Primary factor</th><th scope="col">Range</th><th scope="col">Obvious</th><th scope="col">Rote skills</th><th scope="col">Reach upgrades</th></tr></thead><tbody>
+<tr><td data-label="Spell"><a href="#dispel-magic">Dispel Magic</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Compelling</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Social</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#mote">Mote</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Compelling</td><td data-label="Primary factor"></td><td data-label="Range">Aimed</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Shooting</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#pierce-deception">Pierce Deception</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Unveiling</td><td data-label="Primary factor">Duration</td><td data-label="Range">Sensory</td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Social</td><td data-label="Reach upgrades">A hint of what lies under it</td></tr>
+<tr><td data-label="Spell"><a href="#sacred-geometry">Sacred Geometry</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Unveiling</td><td data-label="Primary factor">Duration</td><td data-label="Range"></td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Construction</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#scribe-grimoire">Scribe Grimoire</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Compelling</td><td data-label="Primary factor">Potency</td><td data-label="Range"></td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual</td><td data-label="Reach upgrades">The writing never fades</td></tr>
+<tr><td data-label="Spell"><a href="#supernal-vision">Supernal Vision</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Unveiling</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual</td><td data-label="Reach upgrades">Other supernatural kinds show too</td></tr>
+<tr><td data-label="Spell"><a href="#word-of-command">Word of Command</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Practice">Compelling</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious"></td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#as-above-so-below">As Above, So Below</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Practice">Ruling</td><td data-label="Primary factor">Duration</td><td data-label="Range"></td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Artistic</td><td data-label="Reach upgrades">8-Again</td></tr>
+<tr><td data-label="Spell"><a href="#cloak-nimbus">Cloak Nimbus</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Practice">Veiling</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills">Social, Intellectual</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#invisible-runes">Invisible Runes</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Practice">Ruling</td><td data-label="Primary factor">Duration</td><td data-label="Range">Sensory</td><td data-label="Obvious"></td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#supernal-veil">Supernal Veil</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Practice">Veiling</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills">Social, Intellectual</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#wards-and-signs">Wards and Signs</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Practice">Shielding</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Melee</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#words-of-truth">Words of Truth</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Practice">Ruling</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Social</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#aetheric-winds">Aetheric Winds</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Intellectual, Shooting</td><td data-label="Reach upgrades">Burns a point of Mana, vitae, Gnosis or Rage for each wound, before the skin<br>The burned fuel comes to the caster</td></tr>
+<tr><td data-label="Spell"><a href="#bottle-mana">Bottle Mana</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Potency</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Crafting</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#channel-mana">Channel Mana</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Potency</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills">Intellectual, Medicine</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#cleanse-pattern">Cleanse Pattern</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Fraying</td><td data-label="Primary factor">Potency</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#display-of-power">Display of Power</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Duration</td><td data-label="Range"></td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#ephemeral-enchantment">Ephemeral Enchantment</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Duration</td><td data-label="Range"></td><td data-label="Obvious"></td><td data-label="Rote skills">Melee, Intellectual</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#geomancy">Geomancy</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Duration</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#mana-bolt">Mana Bolt</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Potency</td><td data-label="Range">Aimed</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Intellectual</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#platonic-form">Platonic Form</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Potency</td><td data-label="Range"></td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#stealing-fire">Stealing Fire</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Perfecting</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#supernal-rounds">Supernal Rounds</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Practice">Weaving</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills">Shooting, Intellectual</td><td data-label="Reach upgrades">The glyph</td></tr>
+<tr><td data-label="Spell"><a href="#apocalypse">Apocalypse</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Patterning</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#celestial-fire">Celestial Fire</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Patterning</td><td data-label="Primary factor">Potency</td><td data-label="Range">Aimed</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Shooting, Intellectual</td><td data-label="Reach upgrades">Sets the ground around them alight<br>Burns a point of Mana, vitae, Gnosis or Rage for each wound, before the skin<br>Aggravated wounds</td></tr>
+<tr><td data-label="Spell"><a href="#destroy-tass">Destroy Tass</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Unraveling</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#hallow-dance">Hallow Dance</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Patterning</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades">The Hallow stays damped</td></tr>
+<tr><td data-label="Spell"><a href="#radiance">Radiance</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Patterning</td><td data-label="Primary factor">Potency</td><td data-label="Range">Aimed</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Intellectual</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#supernal-dispellation">Supernal Dispellation</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Unraveling</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills">Intellectual, Social</td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#blasphemy">Blasphemy</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Unmaking</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#create-truth">Create Truth</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Making</td><td data-label="Primary factor">Duration</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#eidolon">Eidolon</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Making</td><td data-label="Primary factor">Potency</td><td data-label="Range"></td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#forge-purpose">Forge Purpose</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Making</td><td data-label="Primary factor">Duration</td><td data-label="Range">Touch</td><td data-label="Obvious"></td><td data-label="Rote skills"></td><td data-label="Reach upgrades"></td></tr>
+<tr><td data-label="Spell"><a href="#word-of-unmaking">Word of Unmaking</a></td><td data-label="Dots"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Practice">Unmaking</td><td data-label="Primary factor">Potency</td><td data-label="Range">Sensory</td><td data-label="Obvious">Yes</td><td data-label="Rote skills"></td><td data-label="Reach upgrades">It explodes</td></tr>
+</tbody></table></div>
+<h2 id="dispel-magic">Dispel Magic<a class="anchor" href="#dispel-magic" aria-label="Link to Dispel Magic">#</a></h2>
+<p>
+<em>The mage finds the loose thread in another’s spell and pulls.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One lasting spell on a person in sight</li>
+<li>
+<strong>Effect:</strong> It’s suppressed for the Duration, then comes back with the time it had left. An Indefinite Dispel ends it for good</li>
+<li>
+<strong>Needs:</strong> A dot in the spell’s Arcanum</li>
+<li>
+<strong>Other kinds:</strong> Mind, Life or Death reaches a vampire’s lasting power; Spirit or Fate a werewolf’s or a fetish’s. Those end</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Resisted by:</strong> Its caster’s dots in its Arcanum, and 2 more if it was cast with Advanced Potency. Each takes 1 off the Potency</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Switches off another mage’s lasting spell on someone. A timed Dispel only pauses it: it comes back afterwards with the time it had left. Cast it Indefinite to end it for good. You need at least a dot in that spell’s Arcanum. With the right Arcanum it also ends a vampire’s or werewolf’s lasting power.</p>
+<h2 id="mote">Mote<a class="anchor" href="#mote" aria-label="Link to Mote">#</a></h2>
+<p>
+<em>A cantrip of Prime. A mote of raw Mana flicked at a foe.</em></p>
+<p>
+<strong>Range:</strong> Aimed · <strong>Obvious:</strong> Yes</p>
+<ul>
+<li>
+<strong>Target:</strong> One target in range (Gnosis x10 cells), with an attack roll</li>
+<li>
+<strong>Effect:</strong> A mote of raw Mana: One bashing wound, and it hits ghosts, spirits and anyone in Twilight</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Nothing, but it can miss</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> A cantrip, only with the Cantrips setting on: one wound from range, for a mage with a single dot of Prime.</p>
+<h2 id="pierce-deception">Pierce Deception<a class="anchor" href="#pierce-deception" aria-label="Link to Pierce Deception">#</a></h2>
+<p>
+<em>Lies and masks look thin and wrong to the mage’s eyes.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One person in sight</li>
+<li>
+<strong>Effect:</strong> You learn whether they are what they seem: One of another kind the colony doesn’t know, or someone under a magical disguise</li>
+<li>
+<strong>Afterwards:</strong> For the Duration, any colonist who talks to them sees their lies</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> A magical disguise needs a Clash of Wills (a contest of the two casters’ power)</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+A hint of what lies under it</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Unmasks someone: a vampire or werewolf the colony doesn’t know about yet, or someone in a magical disguise. Duration is the primary factor, and for that whole time your people see through their lies when talking to them. The Reach gives a hint of what’s underneath.</p>
+<h2 id="sacred-geometry">Sacred Geometry<a class="anchor" href="#sacred-geometry" aria-label="Link to Sacred Geometry">#</a></h2>
+<p>
+<em>The lines of power under the world show to the mage like chalk on a floor.</em></p>
+<p>
+<strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> The caster</li>
+<li>
+<strong>Effect:</strong> The map’s ley lines and nodes show, and a spell cast on a node gets 1 more die. Avernian Gates and Garou caerns on the map are pointed out too</li>
+<li>
+<strong>No lines here:</strong> The lines point toward the nearest place that has them</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Shows the map’s ley lines and nodes. Stand on a node to cast for 1 more die, and use Geomancy to move one somewhere useful. It also points out Avernian Gates and caerns. On a map with no lines, it points toward the nearest place that has some.</p>
+<h2 id="scribe-grimoire">Scribe Grimoire<a class="anchor" href="#scribe-grimoire" aria-label="Link to Scribe Grimoire">#</a></h2>
+<p>
+<em>The mage writes a rote into a book so other mages can learn it.</em></p>
+<p>
+<strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> A grimoire within reach</li>
+<li>
+<strong>Effect:</strong> One of the caster’s rotes is written into it. A grimoire holds ten</li>
+<li>
+<strong>Lasts:</strong> The Duration. With a set Duration, the writing fades when it ends</li>
+<li>
+<strong>Watch out:</strong> Costs 1 Mana</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+The writing never fades (+1 Mana)</li>
+</ul>
+<p>
+<strong>How to use it:</strong> How your mages teach each other rotes. Write a rote into a grimoire (ten per book), and another mage can learn it from the book. The writing fades when the spell ends unless you take the “never fades” Reach or cast it Lasting.</p>
+<h2 id="supernal-vision">Supernal Vision<a class="anchor" href="#supernal-vision" aria-label="Link to Supernal Vision">#</a></h2>
+<p>
+<em>The mage looks for the light of the Supernal in someone’s soul.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Primary factor:</strong> Potency</p>
+<p>
+<strong>Supernal Vision</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One person in sight</li>
+<li>
+<strong>Effect:</strong> You learn whether they are Awakened. If so, 1 answers (one per Potency), in this order: Their Mana, their Path, their best two Arcana, how many Arcana, their Gnosis</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Cloak Nimbus or Supernal Veil on them needs a Clash of Wills (a contest of the two casters’ power)</li>
+</ul>
+<p>
+<strong>Supernal Vision: Place or item</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> A spot or an item in sight</li>
+<li>
+<strong>Effect:</strong> 1 answers and one more (one per Potency): Whether a Hallow is there, which lasting spells hold it and whose, and whether the things there are Artifacts, tass, fetishes or other magic items</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Supernal Veil on the place needs a Clash of Wills (a contest of the two casters’ power)</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+Other supernatural kinds show too</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Tells you if someone is a mage, and how strong. Each Potency gives one more answer, in a set order: Mana first, Gnosis last. The Place version checks a spot or an item for a Hallow, spells, Artifacts, tass and fetishes. The Reach shows other supernatural kinds too.</p>
+<h2 id="word-of-command">Word of Command<a class="anchor" href="#word-of-command" aria-label="Link to Word of Command">#</a></h2>
+<p>
+<em>One word, and the power sleeping in an object wakes.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> A werewolf’s fetish, an Artifact or a vampire’s relic in sight</li>
+<li>
+<strong>Effect:</strong> A fetish answers the caster at once, paid for in Mana instead of Gnosis. An Artifact fills with the caster’s own Mana. A relic works on the caster, worn or not</li>
+<li>
+<strong>Lasts:</strong> Instant. The relic for the Duration</li>
+<li>
+<strong>Watch out:</strong> A fetish needs a dot of Spirit, a relic a dot of Death</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Wakes up a magic object. A fetish works for the mage paid in Mana, an Artifact fills with the mage’s Mana, and a vampire’s relic works on the mage without being worn. Fetishes need a dot of Spirit, relics a dot of Death.</p>
+<h2 id="as-above-so-below">As Above, So Below<a class="anchor" href="#as-above-so-below" aria-label="Link to As Above, So Below">#</a></h2>
+<p>
+<em>The mage’s gestures line up with the Supernal and the magic answers more readily.</em></p>
+<p>
+<strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> The caster</li>
+<li>
+<strong>Effect:</strong> Their rotes roll 9-Again (a 9 or 10 rolls another die)</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+8-Again</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Makes the mage’s rotes more reliable: 9s and 10s roll again. With the Reach, 8s do too. Cast it with a long Duration at the start of a busy day.</p>
+<h2 id="cloak-nimbus">Cloak Nimbus<a class="anchor" href="#cloak-nimbus" aria-label="Link to Cloak Nimbus">#</a></h2>
+<p>
+<em>The mage’s aura dims until they look like any Sleeper.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> Supernal Vision sees a Sleeper unless its caster wins a Clash of Wills (a contest of the two casters’ power). Their spells count one fewer outsider witness for Paradox</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Hides a mage from other mages’ Supernal Vision, and makes their spells a little safer: one fewer outsider witness counts for Paradox.</p>
+<h2 id="invisible-runes">Invisible Runes<a class="anchor" href="#invisible-runes" aria-label="Link to Invisible Runes">#</a></h2>
+<p>
+<em>Words in light only the Awakened can read.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> A spot in sight</li>
+<li>
+<strong>Effect:</strong> Write a message on the ground: Pick one of four, or type your own. Only mages see it: Select one of your mages to read it</li>
+<li>
+<strong>Alarm:</strong> An enemy within 3 cells sends you a warning letter, at most once every 2 hours</li>
+<li>
+<strong>Other mages:</strong> A mage from another faction who walks past reads it too</li>
+<li>
+<strong>Lasts:</strong> The Duration. The writing fades when the spell ends</li>
+</ul>
+<p>
+<strong>How to use it:</strong> It works best as a tripwire. Put it at the map edge raiders use or by a back door. It holds one of the mage’s active spells for as long as it lasts.</p>
+<h2 id="supernal-veil">Supernal Veil<a class="anchor" href="#supernal-veil" aria-label="Link to Supernal Veil">#</a></h2>
+<p>
+<em>A veil of nothing hangs over someone, and Supernal sight slides off it.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Duration</p>
+<p>
+<strong>Supernal Veil</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> Supernal Vision sees a Sleeper unless its caster wins a Clash of Wills (a contest of the two casters’ power)</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>Supernal Veil: Place</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> A spot by the caster, and everything within 2 cells of it</li>
+<li>
+<strong>Effect:</strong> The lasting spells and magic items there hide from Supernal Vision unless its caster wins a Clash of Wills (a contest of the two casters’ power)</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Like Cloak Nimbus but for anyone, or for a place. The Place version hides lasting spells and magic items within 2 cells of a spot from Supernal Vision: good for hiding your tass stockpile.</p>
+<h2 id="wards-and-signs">Wards and Signs<a class="anchor" href="#wards-and-signs" aria-label="Link to Wards and Signs">#</a></h2>
+<p>
+<em>Sigils of Prime hang around someone and turn spells aside.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> Every other mage’s spell aimed at them loses 1 Potency (the ward’s Potency)</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>How to use it:</strong> A general shield against enemy mages: every hostile spell on the person loses Potency equal to the ward’s. Cast it on your mages before facing another cabal.</p>
+<h2 id="words-of-truth">Words of Truth<a class="anchor" href="#words-of-truth" aria-label="Link to Words of Truth">#</a></h2>
+<p>
+<em>The mage speaks, and everyone who hears knows it’s true.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One person in sight</li>
+<li>
+<strong>Effect:</strong> Weakens a prisoner’s resistance, or makes an enemy run</li>
+<li>
+<strong>Prisoner:</strong> Resistance and will drop by 2 (2 per Potency)</li>
+<li>
+<strong>Enemy:</strong> They hear the call to surrender and live, and run</li>
+<li>
+<strong>Afterwards:</strong> Anyone who heard believes the caster for a day: +1 dice to her Social rolls with them</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Composure, each dot takes 1 off the Potency. The caster’s own people don’t resist</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> On a prisoner it’s a fast way to break resistance. On an enemy in a fight it makes them run. Either way, for a day the caster gets dice on Social rolls with whoever heard. It’s obvious.</p>
+<h2 id="aetheric-winds">Aetheric Winds<a class="anchor" href="#aetheric-winds" aria-label="Link to Aetheric Winds">#</a></h2>
+<p>
+<em>A howling wind of raw magic tears at someone.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One person in sight</li>
+<li>
+<strong>Effect:</strong> 8 blunt damage (8 per Potency). A point of the target’s own fuel burns too: A vampire’s blood, a Garou’s Gnosis, a hunter’s Conviction, a mage’s Mana</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+Burns a point of Mana, vitae, Gnosis or Rage for each wound, before the skin</li>
+<li>
+The burned fuel comes to the caster: Each point of blood, Gnosis, Conviction or Mana the fire burns comes to the caster as a Mana, no more than her Gnosis in one cast. Sleepers have no fuel to burn.</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Damage that can’t miss, and it burns a point of the target’s power fuel: blood, Gnosis, Conviction or Mana. Good against other supernaturals. The Reaches burn fuel for every wound, and give it to the caster.</p>
+<h2 id="bottle-mana">Bottle Mana<a class="anchor" href="#bottle-mana" aria-label="Link to Bottle Mana">#</a></h2>
+<p>
+<em>Worked from Channel Mana, Prime Weaving. The mage pours their own Mana into a plain stone until it sets as tass. No new Mana is made.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One stone chunk, by touch</li>
+<li>
+<strong>Effect:</strong> The caster pours up to 1 of their own Mana into it (one per Potency), and it becomes that many hallow stones</li>
+<li>
+<strong>Lasts:</strong> For good</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Turns the caster’s own Mana into hallow stones they can carry, one a Potency, from a stone chunk beside them. A way to store Mana past the pool’s cap. Comes with Channel Mana’s rote. With VPE it can also pour up to 3 Mana into a piece of eltex (the mask, cape or psyring), which counts as tass, and a mage can draw it back.</p>
+<h2 id="channel-mana">Channel Mana<a class="anchor" href="#channel-mana" aria-label="Link to Channel Mana">#</a></h2>
+<p>
+<em>Mana runs from one vessel to another through the mage’s hands.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Potency</p>
+<p>
+<strong>Channel Mana: Give</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> Another mage, by touch</li>
+<li>
+<strong>Effect:</strong> Up to 1 of the caster’s Mana (one per Potency) goes to them</li>
+<li>
+<strong>Psylink (Royalty):</strong> On a psycaster who is no mage, or on the caster away from a waking Hallow, each Mana instead fills 10% psyfocus</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+</ul>
+<p>
+<strong>Channel Mana: Take</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> Another mage, by touch</li>
+<li>
+<strong>Effect:</strong> Up to 1 of their Mana (one per Potency) comes to the caster</li>
+<li>
+<strong>Psylink (Royalty):</strong> From a psycaster who is no mage, or from the caster away from a waking Hallow, every 20% psyfocus becomes 1 Mana for the caster</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Composure if they’re unwilling, each dot takes 1 off the Potency</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Moves Mana between mages by touch. Give tops up a mage who’s about to cast something big; Take drains an enemy mage you’ve captured (they resist if unwilling). Cast on a pawn with a psylink it moves psyfocus instead: Give turns 1 Mana a Potency into 10% psyfocus, and Take drains 20% psyfocus a Mana back to the caster.</p>
+<h2 id="cleanse-pattern">Cleanse Pattern<a class="anchor" href="#cleanse-pattern" aria-label="Link to Cleanse Pattern">#</a></h2>
+<p>
+<em>The mage wipes away the marks their magic leaves.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> Every trace of whose magic touched them is wiped, and Focused Mage Sight finds no Signature there. A Paradox Condition of strength 1 or less lifts</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Wipes the magical fingerprints off someone so nobody can trace whose magic touched them, and lifts a weak Paradox Condition. Good after a spell went wrong.</p>
+<h2 id="display-of-power">Display of Power<a class="anchor" href="#display-of-power" aria-label="Link to Display of Power">#</a></h2>
+<p>
+<em>Every spell in the area stands out in the air like a diagram.</em></p>
+<p>
+<strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> The caster’s area</li>
+<li>
+<strong>Effect:</strong> A mentor’s lessons there take two thirds of the usual time</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Speeds up teaching. A mentor’s lessons in the area take two thirds of the time while it lasts. Cast it where your mentor teaches.</p>
+<h2 id="ephemeral-enchantment">Ephemeral Enchantment<a class="anchor" href="#ephemeral-enchantment" aria-label="Link to Ephemeral Enchantment">#</a></h2>
+<p>
+<em>A weapon or a fist that can touch what lives in Twilight.</em></p>
+<p>
+<strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> Their weapon or fists strike ghosts, spirits, Goetia and anyone in Twilight. Their blows on banes and fomori do half again as much</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Lets a fighter hit what normally can’t be hit: ghosts, spirits, Goetia and anything in Twilight. It also does extra damage to Wyrm creatures. Cast it before you fight the restless dead.</p>
+<h2 id="geomancy">Geomancy<a class="anchor" href="#geomancy" aria-label="Link to Geomancy">#</a></h2>
+<p>
+<em>The mage bends the lines of power under the land to where they want them.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> A spot in sight</li>
+<li>
+<strong>Effect:</strong> The map’s ley lines bend to it and make a node there</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> The map needs ley lines. Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Moves a ley node to where you want it, so your casting spot (or your workshop) gets the node’s extra die. The map has to have ley lines (Sacred Geometry shows them).</p>
+<h2 id="mana-bolt">Mana Bolt<a class="anchor" href="#mana-bolt" aria-label="Link to Mana Bolt">#</a></h2>
+<p>
+<em>Worked from Aetheric Winds, Prime Weaving. Raw Mana thrown as darts, a lance or a blast. A lost rote from the Lantern Scrolls.</em></p>
+<p>
+<strong>Range:</strong> Aimed · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<p>
+<strong>Mana Darts</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One target in range</li>
+<li>
+<strong>Effect:</strong> 1 darts of Mana (one per Potency), a bashing wound each, that curve to the target: No attack roll, no dodge</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Mana Lance</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One target in range, with an attack roll</li>
+<li>
+<strong>Effect:</strong> A lance of Mana through everyone on a line: 1 bashing wounds each (one per Potency)</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Nothing: No one inside dodges it</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Aether Blast</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One target in range, with an attack roll</li>
+<li>
+<strong>Effect:</strong> A burst of Mana round the target: 1 bashing wounds to each (one per Potency), and everyone hit is thrown 1 cells and knocked down</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Nothing: No one inside dodges it</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Three buttons of raw Mana: Mana Darts never miss, Mana Lance runs through a line, Aether Blast throws a crowd back. A lost rote, taught only by the Lantern Scrolls.</p>
+<h2 id="platonic-form">Platonic Form<a class="anchor" href="#platonic-form" aria-label="Link to Platonic Form">#</a></h2>
+<p>
+<em>The mage pulls an ideal object out of raw Mana.</em></p>
+<p>
+<strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<p>
+<strong>Platonic Form</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> The caster</li>
+<li>
+<strong>Effect:</strong> A blade of pure Mana appears beside them, 1 quality steps better (one per Potency). Each blow costs its wielder a Mana, and with none left it fades</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> Costs 1 Mana. Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Platonic Form: Gems</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> The caster</li>
+<li>
+<strong>Effect:</strong> 1 gems of pure Mana appear beside them (one per Potency). A mage draws a Mana from each, as from tass</li>
+<li>
+<strong>Lasts:</strong> The Duration, then any left fade</li>
+<li>
+<strong>Watch out:</strong> Costs 1 Mana. Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Platonic Form: Tool</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> The caster</li>
+<li>
+<strong>Effect:</strong> An ideal tool of pure Mana appears beside them, 1 quality steps better (one per Potency). Whoever holds it works 15% faster</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> Costs 1 Mana. Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Makes an ideal object out of Mana. The blade is a strong weapon but each blow costs a Mana. The gems are portable Mana, like tass, until the spell ends. The tool makes all work 15% faster while held. Each version costs 1 Mana to cast.</p>
+<h2 id="stealing-fire">Stealing Fire<a class="anchor" href="#stealing-fire" aria-label="Link to Stealing Fire">#</a></h2>
+<p>
+<em>For a while a Sleeper can stand beside magic without flinching.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One Sleeper, by touch</li>
+<li>
+<strong>Effect:</strong> They aren’t an outsider witness to magic. When it ends, all they saw hits them at once</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Resisted by:</strong> Resolve if they’re unwilling, each dot takes 1 off the Potency</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Lets a Sleeper colonist stand next to magic without being a Paradox witness. Cast it on the non-mages who live with your mages. When it ends they see everything at once, which can shake them.</p>
+<h2 id="supernal-rounds">Supernal Rounds<a class="anchor" href="#supernal-rounds" aria-label="Link to Supernal Rounds">#</a></h2>
+<p>
+<em>Worked from Ephemeral Enchantment, Prime Weaving. Glyphs on a gun turn its bullets to Supernal light.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> Shots fly as light: +10% armour piercing, and they hit ghosts, spirits and anyone in Twilight. Their weapon glows and every swing and shot leaves a trail</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+The glyph</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Glyphs on a gun: its bullets fly as light, pierce more armour and hit ghosts and spirits. Comes with Ephemeral Enchantment’s rote.</p>
+<h2 id="apocalypse">Apocalypse<a class="anchor" href="#apocalypse" aria-label="Link to Apocalypse">#</a></h2>
+<p>
+<em>The mage tears the blindfold off a Sleeper’s eyes.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One Sleeper, by touch</li>
+<li>
+<strong>Effect:</strong> They see magic and can’t stop. Each hour is a shock, and once the hours pass their Resolve + Composure they go blind until it ends</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Resisted by:</strong> Resolve, each dot takes 1 off the Potency. The caster’s own people don’t resist</li>
+<li>
+<strong>Watch out:</strong> On anyone not on the caster’s side, an Act of Hubris (a Wisdom roll if the caster’s Wisdom is Understanding or higher). Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Forces a Sleeper to see magic. Each hour shakes them, and if it lasts too long they go blind until it ends. It’s an Act of Hubris on anyone not on your side. Mostly a story spell, or a cruel weapon.</p>
+<h2 id="celestial-fire">Celestial Fire<a class="anchor" href="#celestial-fire" aria-label="Link to Celestial Fire">#</a></h2>
+<p>
+<em>A bolt of the Supernal’s own fire.</em></p>
+<p>
+<strong>Range:</strong> Aimed · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One target in range, with an attack roll</li>
+<li>
+<strong>Effect:</strong> 8 burn damage (8 per Potency). A point of the target’s own fuel burns too: A vampire’s blood, a Garou’s Gnosis, a hunter’s Conviction, a mage’s Mana. A Reach brings the burned fuel to the caster as Mana, up to her Gnosis</li>
+<li>
+<strong>Shape:</strong> The builder can give it a line, cone, burst, ring or chain, sized by Scale. Everyone in it is hit, friends too unless a Reach spares them</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Nothing, but it can miss, and a miss lands within a few cells on whoever is there</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+Sets the ground around them alight</li>
+<li>
+Burns a point of Mana, vitae, Gnosis or Rage for each wound, before the skin</li>
+<li>
+Aggravated wounds (+1 Mana)</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Prime’s big attack. It rolls to hit, burns the target’s power fuel, and can take a shape (a line, a cone, a burst, a ring or a chain) that hits everyone in it, your people too unless a Reach spares them. The Reaches add fire on the ground, more fuel burned, or aggravated wounds.</p>
+<h2 id="destroy-tass">Destroy Tass<a class="anchor" href="#destroy-tass" aria-label="Link to Destroy Tass">#</a></h2>
+<p>
+<em>Solid Mana comes apart and drifts away.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> Tass in sight</li>
+<li>
+<strong>Effect:</strong> Up to 1 tass (one per Potency) comes apart, and its Mana drifts back to the nearest Hallow on the map</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Breaks tass apart and sends its Mana back to the nearest Hallow on the map. Useful to deny an enemy cabal their stock, or to feed your own Hallow.</p>
+<h2 id="hallow-dance">Hallow Dance<a class="anchor" href="#hallow-dance" aria-label="Link to Hallow Dance">#</a></h2>
+<p>
+<em>The mage wakes a sleeping Hallow, or damps a waking one.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One Hallow in sight</li>
+<li>
+<strong>Effect:</strong> A sleeping Hallow wakes if 1 is at least its rating. An awake one counts 1 dots lower, and falls asleep at 0</li>
+<li>
+<strong>Lasts:</strong> The Duration for the damping. Waking is for good</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+The Hallow stays damped (+2 Reach, +1 Mana)</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Wakes a sleeping Hallow for good, if your Potency is at least its rating. On an awake Hallow it damps it for the Duration, lowering its rating (to sleep at 0). The Reach keeps it damped.</p>
+<h2 id="radiance">Radiance<a class="anchor" href="#radiance" aria-label="Link to Radiance">#</a></h2>
+<p>
+<em>Worked from Celestial Fire, Prime Patterning. A burst of the Supernal’s own light, cruel to whatever lives in Twilight. A lost rote from the Lantern Scrolls.</em></p>
+<p>
+<strong>Range:</strong> Aimed · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One target in range, with an attack roll</li>
+<li>
+<strong>Effect:</strong> A burst of Supernal light: Half its Potency in burn wounds, double the full Potency on ghosts, spirits and anyone in Twilight, and it blinds everyone hit for a few seconds</li>
+<li>
+<strong>Lasts:</strong> Instant</li>
+<li>
+<strong>Resisted by:</strong> Nothing: No one inside dodges it</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Weak on the living, brutal on ghosts and spirits, and it half blinds everyone in the burst. A lost rote, taught only by the Lantern Scrolls.</p>
+<h2 id="supernal-dispellation">Supernal Dispellation<a class="anchor" href="#supernal-dispellation" aria-label="Link to Supernal Dispellation">#</a></h2>
+<p>
+<em>The mage unwrites another’s spell whatever it’s made of.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<p>
+<strong>Supernal Dispellation</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One lasting spell on a person in sight</li>
+<li>
+<strong>Effect:</strong> As Dispel Magic, but the caster doesn’t need the spell’s Arcanum</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Resisted by:</strong> Its caster’s dots in its Arcanum, and 2 more if it was cast with Advanced Potency. Each takes 1 off the Potency</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Supernal Dispellation: Silence a nature</strong></p>
+<ul>
+<li>
+<strong>Target:</strong> One vampire, werewolf or hunter in sight (needs Prime 5)</li>
+<li>
+<strong>Effect:</strong> Their powers stop: No Gifts, no blood spent, no healing the way they should</li>
+<li>
+<strong>Lasts:</strong> 1 hours (an hour per Potency)</li>
+<li>
+<strong>Resisted by:</strong> A Clash of Wills against the subject’s Resolve plus three</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Dispel Magic that works on any spell, even one in an Arcanum you don’t know. It also ends a lasting psycast, vanilla or VPE (a Skipshield, Invisibility, Painblock, Focus, a Word’s buff, VPE’s Overshield, Guardian Skip Barrier, fire and ice shields, Ghostwalk, the time sphere, Shrine Shield), when its Potency is at or over the psycast’s level. Dispel Magic stays for spells only. With Prime 5, “Silence a nature” switches off a vampire’s, werewolf’s or hunter’s powers for a few hours.</p>
+<h2 id="blasphemy">Blasphemy<a class="anchor" href="#blasphemy" aria-label="Link to Blasphemy">#</a></h2>
+<p>
+<em>The mage kills the magic in a place, and it stays dead.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> An area in sight, the Scale</li>
+<li>
+<strong>Effect:</strong> Its ley nodes are dead, and Sleepers who spend a day there are left drained</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> An Act of Hubris (a Wisdom roll if the caster’s Wisdom is Understanding or higher). Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Kills the magic in an area: its ley nodes stop working, and Sleepers who spend a day there are drained. Use it to ruin an enemy cabal’s ground. It’s an Act of Hubris.</p>
+<h2 id="create-truth">Create Truth<a class="anchor" href="#create-truth" aria-label="Link to Create Truth">#</a></h2>
+<p>
+<em>The mage makes a new Hallow out of nothing.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> A spot in sight</li>
+<li>
+<strong>Effect:</strong> A Hallow of rating 1 (at most 5) wells up there, and a ley node runs to it</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> Costs 5 Mana for each dot of Potency. Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Makes a Hallow where there was none, with a ley node. It’s expensive: 5 Mana for each dot of Potency. Cast it Indefinite at home and it pays for itself in Mana and tass.</p>
+<h2 id="eidolon">Eidolon<a class="anchor" href="#eidolon" aria-label="Link to Eidolon">#</a></h2>
+<p>
+<em>A servant of pure Mana stands up beside the mage.</em></p>
+<p>
+<strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> The caster</li>
+<li>
+<strong>Effect:</strong> A servant of Mana works and fights for them, and cleans the home area when there’s nothing else to do. Its blows and what it carries are 60% to 150% of the usual, and it takes 140% to 70% of the harm</li>
+<li>
+<strong>Orders:</strong> Its Order button gives it one standing order: Haul, clean, mine, build, guard a spot or follow its maker</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Watch out:</strong> Costs 1 Mana. Making it is magic for a chore (a Wisdom roll if the caster’s Wisdom is Enlightened). Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>How to use it:</strong> A servant made of Mana that works and fights for the mage, and cleans when idle. Potency makes it stronger and tougher: at Potency 1 it’s weaker than a person, at 5 much stronger. Give it a standing order from its button. Making it is magic for a chore.</p>
+<h2 id="forge-purpose">Forge Purpose<a class="anchor" href="#forge-purpose" aria-label="Link to Forge Purpose">#</a></h2>
+<p>
+<em>The mage gives someone one of their own obsessions.</em></p>
+<p>
+<strong>Range:</strong> Touch · <strong>Primary factor:</strong> Duration</p>
+<ul>
+<li>
+<strong>Target:</strong> One person, by touch</li>
+<li>
+<strong>Effect:</strong> One of the caster’s Obsessions becomes theirs</li>
+<li>
+<strong>On a mage:</strong> She keeps it for good, and her newest gives way if she has too many</li>
+<li>
+<strong>On a Sleeper:</strong> They carry it for the Duration: They break more easily and Awaken more readily. If they Awaken they keep it, with an Arcane Beat for each week it was carried</li>
+<li>
+<strong>Lasts:</strong> The Duration</li>
+<li>
+<strong>Resisted by:</strong> Resolve if they’re unwilling, each dot takes 1 off the Potency</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Gives someone one of the caster’s Obsessions. On a Sleeper it’s a way to push them toward Awakening: they break more easily but Awaken more readily, and keep the Obsession with Arcane Beats if they do. On a mage it’s for good.</p>
+<h2 id="word-of-unmaking">Word of Unmaking<a class="anchor" href="#word-of-unmaking" aria-label="Link to Word of Unmaking">#</a></h2>
+<p>
+<em>One word, and a magic object falls apart.</em></p>
+<p>
+<strong>Range:</strong> Sensory · <strong>Obvious:</strong> Yes · <strong>Primary factor:</strong> Potency</p>
+<ul>
+<li>
+<strong>Target:</strong> One fetish or Imbued Item in sight</li>
+<li>
+<strong>Effect:</strong> The magic item falls apart, and nothing is left of it</li>
+<li>
+<strong>Lasts:</strong> For good</li>
+<li>
+<strong>Resisted by:</strong> Its Durability and the spirit in it, each dot takes 1 off the Potency</li>
+<li>
+<strong>Watch out:</strong> Obvious: Each outsider who sees it adds a Paradox die</li>
+</ul>
+<p>
+<strong>Reach upgrades:</strong></p>
+<ul>
+<li>
+It explodes (+2 Reach)</li>
+</ul>
+<p>
+<strong>How to use it:</strong> Destroys a fetish outright: the answer to a werewolf’s best weapon. Strong fetishes resist. With the Reach it explodes.</p>
+
+    <footer class="end">
+      <p class="source">Read from the game files of Awakened 1.18.0.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Spells-Mind.html"><small>Previous</small>Mind</a><a rel="next" href="Spells-Space.html"><small>Next</small>Space</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#dispel-magic">Dispel Magic</a></li><li><a href="#mote">Mote</a></li><li><a href="#pierce-deception">Pierce Deception</a></li><li><a href="#sacred-geometry">Sacred Geometry</a></li><li><a href="#scribe-grimoire">Scribe Grimoire</a></li><li><a href="#supernal-vision">Supernal Vision</a></li><li><a href="#word-of-command">Word of Command</a></li><li><a href="#as-above-so-below">As Above, So Below</a></li><li><a href="#cloak-nimbus">Cloak Nimbus</a></li><li><a href="#invisible-runes">Invisible Runes</a></li><li><a href="#supernal-veil">Supernal Veil</a></li><li><a href="#wards-and-signs">Wards and Signs</a></li><li><a href="#words-of-truth">Words of Truth</a></li><li><a href="#aetheric-winds">Aetheric Winds</a></li><li><a href="#bottle-mana">Bottle Mana</a></li><li><a href="#channel-mana">Channel Mana</a></li><li><a href="#cleanse-pattern">Cleanse Pattern</a></li><li><a href="#display-of-power">Display of Power</a></li><li><a href="#ephemeral-enchantment">Ephemeral Enchantment</a></li><li><a href="#geomancy">Geomancy</a></li><li><a href="#mana-bolt">Mana Bolt</a></li><li><a href="#platonic-form">Platonic Form</a></li><li><a href="#stealing-fire">Stealing Fire</a></li><li><a href="#supernal-rounds">Supernal Rounds</a></li><li><a href="#apocalypse">Apocalypse</a></li><li><a href="#celestial-fire">Celestial Fire</a></li><li><a href="#destroy-tass">Destroy Tass</a></li><li><a href="#hallow-dance">Hallow Dance</a></li><li><a href="#radiance">Radiance</a></li><li><a href="#supernal-dispellation">Supernal Dispellation</a></li><li><a href="#blasphemy">Blasphemy</a></li><li><a href="#create-truth">Create Truth</a></li><li><a href="#eidolon">Eidolon</a></li><li><a href="#forge-purpose">Forge Purpose</a></li><li><a href="#word-of-unmaking">Word of Unmaking</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

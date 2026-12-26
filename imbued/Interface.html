@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menus and buttons · Imbued · The Rim by Night</title>
+<meta name="description" content="The Imbued tab, Edge tiles, alerts and letters.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/imbued/Interface.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Menus and buttons · Imbued · The Rim by Night">
+<meta property="og:description" content="The Imbued tab, Edge tiles, alerts and letters.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/imbued-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="imbued" style="--accent: #c9992f; --pale: #e6c36c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Imbued: pages</button>
+  <nav class="side" id="menu" aria-label="Imbued pages">
+  <a class="side-home" href="./">Imbued</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Imbued.html">Being imbued</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Your hunter</summary>
+    <ul>
+      <li><a href="Creeds-and-Virtues.html">Creeds and Virtues</a>
+</li>
+      <li><a href="Edges.html">Edges</a>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The hunt</summary>
+    <ul>
+      <li><a href="The-Walking-Dead.html">The afflicted</a>
+</li>
+      <li><a href="Investigation-and-Lairs.html">Investigation and lairs</a>
+</li>
+      <li><a href="Captured-Monsters-and-the-Board.html">Captured monsters and the board</a>
+</li>
+      <li><a href="Hunter-Net.html">The other cells</a>
+</li>
+      <li><a href="The-Sworn-Cell.html">The sworn cell</a>
+</li>
+      <li><a href="Living-with-Monsters.html">Living with monsters</a>
+</li>
+      <li><a href="Hunter-Tools.html">The table, the horror and the last stand</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html" aria-current="page">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Imbued</a></li>
+<li>Help</li>    </ol></nav>
+    <h1>Menus and buttons</h1>
+<h2 id="the-imbued-tab">The Imbued tab<a class="anchor" href="#the-imbued-tab" aria-label="Link to The Imbued tab">#</a></h2>
+<p>
+Select a hunter and open <strong>Imbued</strong>. At the top are the Creed and primary Virtue, then Conviction and
+Willpower as bars. The pages are down the left side. A gold number beside a page counts what you can do there now: a Virtue
+to raise, Virtue points for an Edge, or Ambitions to pick from. Click a heading’s name to fold the
+section under it; the page remembers that until you quit the game.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Page, What it shows"><table class="cols-2"><thead><tr><th scope="col">Page</th><th scope="col">What it shows</th></tr></thead><tbody>
+<tr><td data-label="Page">Sheet</td><td data-label="What it shows">Mercy, Vision and Zeal as dots, the primary marked, with Virtue points not yet spent on an Edge ringed in gold; Willpower; the Creed, its deeds and its betrayals (hover for more)</td></tr>
+<tr><td data-label="Page">Attributes</td><td data-label="What it shows">The nine Attributes in three columns, Physical, Social and Mental. Hover the next dot for its cost in experience (the header shows how much there is) and click it to buy</td></tr>
+<tr><td data-label="Page">Edges</td><td data-label="What it shows">Every Edge the hunter has, and <strong>Learn an Edge...</strong> when points are waiting</td></tr>
+<tr><td data-label="Page">Growth</td><td data-label="What it shows">The hunter’s Ambition. Your own hunters only</td></tr>
+<tr><td data-label="Page">The hunt</td><td data-label="What it shows">The seat the hunter holds at the cell the colony is sworn to, their <strong>Sworn foe</strong> pick, every monster this hunter knows for what it is, and the colony’s open files</td></tr>
+<tr><td data-label="Page">Backgrounds</td><td data-label="What it shows">The Backgrounds every kind shares, then Awareness and Destiny</td></tr>
+<tr><td data-label="Page">Conduct</td><td data-label="What it shows">The habits: risking Conviction, autocast, Willpower and the fighting style. Every choice is in view; click one to pick it. Your own hunters only</td></tr>
+</tbody></table></div>
+<p>
+At the foot: <strong>Roll log</strong>, the colony’s last rolls and how each came out, and <strong>Cases</strong>, which opens
+the Hunters tab on its cases.</p>
+<h2 id="the-hunters-tab">The Hunters tab<a class="anchor" href="#the-hunters-tab" aria-label="Link to The Hunters tab">#</a></h2>
+<p>
+A page of the Splats window once the colony has a hunter, opened with the <strong>Splats</strong> button on the bottom bar. Along the top of the window are the Overview, with everyone of every kind and who needs you, and a tab for each kind your colony has. With the Core setting <strong>One bottom-bar button</strong> off, each kind also has a button of its own.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Page, What it shows"><table class="cols-2"><thead><tr><th scope="col">Page</th><th scope="col">What it shows</th></tr></thead><tbody>
+<tr><td data-label="Page">Overview</td><td data-label="What it shows">The cell you’re sworn to or the nearest one, along the top. The colony’s hunters, the Hunter-Net’s goodwill toward the colony, Exposure, then the hunt: how many cases are open, a captive you hold for a cell, and how long the dead stay quiet</td></tr>
+<tr><td data-label="Page">Cases</td><td data-label="What it shows">The <a href="Investigation-and-Lairs.html#the-case-window">case window</a></td></tr>
+<tr><td data-label="Page">Hunters’ Board</td><td data-label="What it shows">The notes and clippings on the colony’s <a href="Captured-Monsters-and-the-Board.html#the-hunters-board">Hunters’ Board</a>, once one is built. The board’s own button opens this page</td></tr>
+</tbody></table></div>
+<p>
+The cells you know are on <strong>Societies</strong> in the Factions window with their standing and how far away they are. Click one to see who leads it, with buttons to open it, swear to it or find it on the map. The debts they owe you are on <strong>Favours</strong> beside it.</p>
+<p>
+The world’s news is on the <strong>Chronicle</strong> tab of the History window, and the colony’s own story is under its Colony chip. It holds the lines of every mod you have loaded; click a mod on its left for only that mod’s lines, or a name under it for one colonist or home. Hunters write who was imbued, last stands, monsters put down and dissections there, and the cells’ news tells of battles won and lost, new hunters called, hunters gone missing and monsters put down.</p>
+<h2 id="edge-tiles">Edge tiles<a class="anchor" href="#edge-tiles" aria-label="Link to Edge tiles">#</a></h2>
+<p>
+One tile on the gizmo bar for each path the hunter has an Edge on. Click it for the path’s Edges,
+pick one, then pick the target. An Edge that can’t be used now is greyed, with the reason.</p>
+<p>
+Hover an Edge to see its roll: the Attribute and Virtue with their dice, the total and the
+difficulty, or the rule for it before a target is picked (“the target’s Stamina + 2”). Conviction
+risked shows up only in the roll itself. The roll log puts each roll’s parts in a grey line under it,
+and an Edge’s grimoire page has the formula in a box at the top.</p>
+<h2 id="marks">Marks<a class="anchor" href="#marks" aria-label="Link to Marks">#</a></h2>
+<p>
+While a hunter’s second sight is up, every monster in sight has a mark over it. With Discern,
+Witness or Illuminate the mark names what kind it is.</p>
+<h2 id="unleash">Unleash<a class="anchor" href="#unleash" aria-label="Link to Unleash">#</a></h2>
+<p>
+A drafted colonist has an <strong>Unleash</strong> button beside Fire at will. It goes after the nearest enemy
+anywhere on the map and fights as an enemy of its kind would, Edges first. Anyone with a gun backs away from melee fighters and looks for cover. A pawn scared by a power stays on the map and goes back to the fight when the panic ends. Your orders come first, and once one is done it goes back to the hunt. Undrafting ends it. While it’s on, a <strong>Pick target</strong> button chooses the enemy it goes after. Once that enemy is down or gone it picks the nearest one again, and clicking the button clears the target early.</p>
+<p>
+An Edge aimed out of range or out of sight walks the hunter closer, then fires.</p>
+<h2 id="choice-lists">Choice lists<a class="anchor" href="#choice-lists" aria-label="Link to Choice lists">#</a></h2>
+<p>
+Most menus open a list beside the window you clicked in, or above the gizmo. A long list has filters down the left with a count beside each, and <strong>Can pick only</strong> hides what can’t be had yet. Click a row to read about it on the right, then press <strong>Choose</strong>, double-click it, or press Enter. A greyed row says under it what’s missing. A list with nothing to read takes the row on one click.</p>
+<h2 id="alerts">Alerts<a class="anchor" href="#alerts" aria-label="Link to Alerts">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Alert, When, What to do"><table class="cols-3"><thead><tr><th scope="col">Alert</th><th scope="col">When</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><td data-label="Alert">Hunter can raise a Virtue</td><td data-label="When">A hunter has 10 Conviction</td><td data-label="What to do">Imbued tab, <strong>Choose a Virtue</strong>. Waiting keeps the Conviction</td></tr>
+<tr><td data-label="Alert">Hunter can learn an Edge</td><td data-label="When">A hunter has Virtue to spare on an Edge</td><td data-label="What to do">Imbued tab, <strong>Learn an Edge</strong></td></tr>
+<tr><td data-label="Alert">Hunter out of Conviction</td><td data-label="When">A hunter is at 0 Conviction (no sight or Conviction Edges)</td><td data-label="What to do">Finish a threat, complete a Creed deed, or sweep a town for tracks in a caravan</td></tr>
+<tr><td data-label="Alert">Clue to examine</td><td data-label="When">An unread clue lies on a map where a hunter or Bystander can read it</td><td data-label="What to do">Let a hunter or Bystander examine it as research work before it fades in 15 days</td></tr>
+<tr><td data-label="Alert">Suspect can be named</td><td data-label="When">A suspect has the kind shown and 2 sources, or is already known</td><td data-label="What to do">Open <strong>Cases</strong> and decide whether to name them</td></tr>
+<tr><td data-label="Alert">The dead may rise</td><td data-label="When">A haunted colony map has unburied corpses lying in the open</td><td data-label="What to do">Bury or burn the corpses before nightfall</td></tr>
+<tr><td data-label="Alert">Righteous fury risk</td><td data-label="When">A hunter whose Creed can break into fury shares a map with a known monster colonist</td><td data-label="What to do">Keep their mood up, or keep them apart</td></tr>
+</tbody></table></div>
+<h2 id="letters">Letters<a class="anchor" href="#letters" aria-label="Link to Letters">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Letter, When, What to do"><table class="cols-3"><thead><tr><th scope="col">Letter</th><th scope="col">When</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><td data-label="Letter">The Imbuing</td><td data-label="When">A colonist is imbued</td><td data-label="What to do">Read it; the Messengers name the Creed</td></tr>
+<tr><td data-label="Letter">Warning, call for help, mentor</td><td data-label="When">From <a href="Hunter-Net.html">the other cells</a></td><td data-label="What to do">Get ready, send a caravan, or follow the lead</td></tr>
+</tbody></table></div>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Being-Imbued.html">Being imbued</a></li><li><a href="Edges.html">Edges</a></li><li><a href="Investigation-and-Lairs.html">Investigation and lairs</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Hunter-Tools-Details.html"><small>Previous</small>The table, the horror and the last stand: rules and numbers</a><a rel="next" href="Settings-and-FAQ.html"><small>Next</small>Settings and FAQ</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#the-imbued-tab">The Imbued tab</a></li><li><a href="#the-hunters-tab">The Hunters tab</a></li><li><a href="#edge-tiles">Edge tiles</a></li><li><a href="#marks">Marks</a></li><li><a href="#unleash">Unleash</a></li><li><a href="#choice-lists">Choice lists</a></li><li><a href="#alerts">Alerts</a></li><li><a href="#letters">Letters</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character sheet · Garou · The Rim by Night</title>
+<meta name="description" content="Attributes, Merits and Flaws, the Totem and Ancestors Backgrounds.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/garou/Character-Sheet.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Character sheet · Garou · The Rim by Night">
+<meta property="og:description" content="Attributes, Merits and Flaws, the Totem and Ancestors Backgrounds.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/garou-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="garou" style="--accent: #5d9440; --pale: #a5cf89">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Garou: pages</button>
+  <nav class="side" id="menu" aria-label="Garou pages">
+  <a class="side-home" href="./">Garou</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Garou.html">Being Garou</a>
+</li>
+      <li><a href="Forms-and-Shifting.html">Forms and shifting</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Your Garou</summary>
+    <ul>
+      <li><a href="Tribes-Breeds-and-Auspices.html">Tribes, breeds and auspices</a>
+</li>
+      <li><a href="Gifts.html">Gifts</a>
+</li>
+      <li><a href="Rites-and-the-Caern.html">Rites and the caern</a>
+</li>
+      <li><a href="Frenzy-and-the-Litany.html">Frenzy, the Litany and Harano</a>
+</li>
+      <li><a href="Renown-and-Rank.html">Renown, rank and experience</a>
+</li>
+      <li><a href="Character-Sheet.html" aria-current="page">Character sheet</a>
+</li>
+      <li><a href="Packs-and-Kinfolk.html">Packs and kinfolk</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="Fetishes-and-Talens.html">Fetishes and talens</a>
+</li>
+      <li><a href="The-Umbra-and-Spirits.html">The Umbra and spirits</a>
+</li>
+      <li><a href="The-Wyrm.html">The Wyrm</a>
+</li>
+      <li><a href="The-Veil-and-Septs.html">The Veil, septs and hunters</a>
+</li>
+      <li><a href="The-Sworn-Sept.html">The sworn sept</a>
+</li>
+      <li><a href="Kindred-and-Garou.html">Kindred and Garou</a>
+</li>
+      <li><a href="Abominations.html">Abominations</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+<li><a href="../fera/">Fera, an add-on</a></li>    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Garou</a></li>
+<li>Your Garou</li>    </ol></nav>
+    <h1>Character sheet</h1>
+<p>
+What’s on a Garou besides their tribe, breed and auspice: Attributes, Merits and Flaws, and two
+Backgrounds, Totem and Ancestors.</p>
+<h2 id="attributes">Attributes<a class="anchor" href="#attributes" aria-label="Link to Attributes">#</a></h2>
+<p>
+The nine Attributes of the tabletop game, on the Garou tab’s Attributes page: Strength,
+Dexterity, Stamina, Charisma, Manipulation, Appearance, Perception, Intelligence and Wits.</p>
+<p>
+They’re read from the colonist as they are: skills, health and traits. Becoming a Garou doesn’t
+change them. Experience raises them a dot at a time, at the current rating times four, as in W20:
+hover the next dot for its cost and click it to buy. The forms add their own dots on top while the
+Garou is in them; see <a href="Forms-and-Shifting.html#the-five-forms">Forms and shifting</a>. Crinos can take
+Strength to nine.</p>
+<p>
+Each rank past Cliath adds a tenth to what an Attribute dot gives, Stamina aside. Gifts and rites
+roll Attributes too: Seek Gnosis rolls Wits, shifting rolls Stamina.</p>
+<h2 id="merits-and-flaws">Merits and Flaws<a class="anchor" href="#merits-and-flaws" aria-label="Link to Merits and Flaws">#</a></h2>
+<p>
+A starting Garou picks a Merit and a Flaw in the making menu, or none. Core’s <strong>Merits at making</strong>
+setting allows up to five Merits, each one past the first with a Flaw of its own. A Garou made any other
+way, at the First Change or as an outsider, rolls: usually nothing, sometimes a Merit or a Flaw,
+now and then one of each. They’re never bought. They show on the Sheet page; click one to
+read it here.</p>
+<p>
+Some pairs can’t go together: Calm Heart and Short Fuse, Iron Will and Weak-Willed, Acute Sense
+and Bad Sight, Long-Distance Runner and Lame, Immune to Wyrm Emanations and Taint of Corruption.</p>
+<h3 id="merits">Merits<a class="anchor" href="#merits" aria-label="Link to Merits">#</a></h3>
+
+<div class="entries plain" data-count="16">
+<article class="entry" id="acute-sense">
+  
+  <h4>Acute Sense<a class="anchor" href="#acute-sense" aria-label="Link to Acute Sense">#</a></h4>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Bad sight</dd></div><div><dt>Effects</dt><dd>Sight +20%</dd></div>  </dl>
+  <div class="text"><p>Sharp-eyed even for a Garou. Sees better than anyone around them.</p></div>
+</article>
+<article class="entry" id="calm-heart">
+  
+  <h4>Calm Heart<a class="anchor" href="#calm-heart" aria-label="Link to Calm Heart">#</a></h4>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Short Fuse</dd></div>  </dl>
+  <div class="text"><p>Stays calm when others wouldn’t. Frenzy is two harder to fall into.</p></div>
+</article>
+<article class="entry" id="feral-appearance">
+  
+  <h4>Feral Appearance<a class="anchor" href="#feral-appearance" aria-label="Link to Feral Appearance">#</a></h4>
+  <div class="text"><p>Something of the wolf shows in the face. Garou and kin find them easy to look at, and they sway them a little more.</p></div>
+</article>
+<article class="entry" id="fetish">
+  
+  <h4>Fetish<a class="anchor" href="#fetish" aria-label="Link to Fetish">#</a></h4>
+  <div class="text"><p>A spirit-bound trinket of the first three levels came down in the family. They start with it, attuned.</p></div>
+</article>
+<article class="entry" id="gall">
+  
+  <h4>Gall<a class="anchor" href="#gall" aria-label="Link to Gall">#</a></h4>
+  <div class="text"><p>Doesn’t back down. Has one more die on a Social roll that stands up to someone who isn’t a friend.</p></div>
+</article>
+<article class="entry" id="gnosis">
+  
+  <h4>Gnosis<a class="anchor" href="#gnosis" aria-label="Link to Gnosis">#</a></h4>
+  <div class="text"><p>The spirits’ world touches them. They have 1 to 3 points of Gnosis, which they win back by meditating.</p></div>
+</article>
+<article class="entry" id="good-old-boy">
+  
+  <h4>Good Old Boy<a class="anchor" href="#good-old-boy" aria-label="Link to Good Old Boy">#</a></h4>
+  <div class="text"><p>One of the family. Has one more die on Social rolls with Garou and with other kin.</p></div>
+</article>
+<article class="entry" id="huge-size">
+  
+  <h4>Huge Size<a class="anchor" href="#huge-size" aria-label="Link to Huge Size">#</a></h4>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Incoming damage x0.85</dd></div>  </dl>
+  <div class="text"><p>Close to seven feet tall in human form, and huge in the others. Takes a beating better than most.</p></div>
+</article>
+<article class="entry" id="immune-to-wyrm-emanations">
+  
+  <h4>Immune to Wyrm Emanations<a class="anchor" href="#immune-to-wyrm-emanations" aria-label="Link to Immune to Wyrm Emanations">#</a></h4>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Taint of Corruption</dd></div><div><dt>Effects</dt><dd>Toxic resistance +50%, Toxic environment resistance +50%</dd></div>  </dl>
+  <div class="text"><p>Gaia guards this one against the Wyrm’s poisons. Toxins and toxic air do far less.</p></div>
+</article>
+<article class="entry" id="iron-will">
+  
+  <h4>Iron Will<a class="anchor" href="#iron-will" aria-label="Link to Iron Will">#</a></h4>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Weak-Willed</dd></div>  </dl>
+  <div class="text"><p>Hard to get inside. Three more dice against Gifts and powers that work on the mind.</p></div>
+</article>
+<article class="entry" id="long-distance-runner">
+  
+  <h4>Long-Distance Runner<a class="anchor" href="#long-distance-runner" aria-label="Link to Long-Distance Runner">#</a></h4>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Lame</dd></div><div><dt>Effects</dt><dd>Move speed +0.4 c/s</dd></div>  </dl>
+  <div class="text"><p>Can run fast and keep running. Moves quicker than others, in every form.</p></div>
+</article>
+<article class="entry" id="metamorph">
+  
+  <h4>Metamorph<a class="anchor" href="#metamorph" aria-label="Link to Metamorph">#</a></h4>
+  <div class="text"><p>Changes shape as easily as breathing. Every shift works, with no roll.</p></div>
+</article>
+<article class="entry" id="natural-channel">
+  
+  <h4>Natural Channel<a class="anchor" href="#natural-channel" aria-label="Link to Natural Channel">#</a></h4>
+  <div class="text"><p>Slips through the Gauntlet more easily than most. Stepping sideways is one easier.</p></div>
+</article>
+<article class="entry" id="recognize-garou">
+  
+  <h4>Recognize Garou<a class="anchor" href="#recognize-garou" aria-label="Link to Recognize Garou">#</a></h4>
+  <div class="text"><p>Knows the look of a Garou passing for human, and spots one two steps more easily than anyone else would.</p></div>
+</article>
+<article class="entry" id="silver-tolerance">
+  
+  <h4>Silver Tolerance<a class="anchor" href="#silver-tolerance" aria-label="Link to Silver Tolerance">#</a></h4>
+  <div class="text"><p>Silver still leaves wounds that heal slowly, but it hits no harder than steel.</p></div>
+</article>
+<article class="entry" id="wolf-sense">
+  
+  <h4>Wolf-sense<a class="anchor" href="#wolf-sense" aria-label="Link to Wolf-sense">#</a></h4>
+  <div class="text"><p>A feeling in the gut about what the Garou would frown on. They get a warning just before they do it.</p></div>
+</article>
+</div>
+
+<h3 id="flaws">Flaws<a class="anchor" href="#flaws" aria-label="Link to Flaws">#</a></h3>
+
+<div class="entries plain" data-count="12">
+<article class="entry" id="bad-sight">
+  
+  <h4>Bad Sight<a class="anchor" href="#bad-sight" aria-label="Link to Bad Sight">#</a></h4>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sight -30%</dd></div>  </dl>
+  <div class="text"><p>Poor eyesight that nothing fixes, and regeneration doesn’t touch it.</p></div>
+</article>
+<article class="entry" id="barren">
+  
+  <h4>Barren<a class="anchor" href="#barren" aria-label="Link to Barren">#</a></h4>
+  <div class="text"><p>Can have no children. The blood stops here, and Garou think less of them for it.</p></div>
+</article>
+<article class="entry" id="harano-prone">
+  
+  <h4>Harano Prone<a class="anchor" href="#harano-prone" aria-label="Link to Harano Prone">#</a></h4>
+  <div class="text"><p>Falls into dark moods easily. Every loss sinks twice as deep into Harano.</p></div>
+</article>
+<article class="entry" id="hard-of-hearing">
+  
+  <h4>Hard of Hearing<a class="anchor" href="#hard-of-hearing" aria-label="Link to Hard of Hearing">#</a></h4>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Hearing -30%</dd></div>  </dl>
+  <div class="text"><p>Misses sounds others catch.</p></div>
+</article>
+<article class="entry" id="inferiority-complex">
+  
+  <h4>Inferiority Complex<a class="anchor" href="#inferiority-complex" aria-label="Link to Inferiority Complex">#</a></h4>
+  <div class="text"><p>Never sure they deserve the seat. Rolls with a die less while they lead a pack or hold an office.</p></div>
+</article>
+<article class="entry" id="lame">
+  
+  <h4>Lame<a class="anchor" href="#lame" aria-label="Link to Lame">#</a></h4>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Moving -35%</dd></div>  </dl>
+  <div class="text"><p>Old damage to the legs that never healed right. Walks slowly, with a heavy limp.</p></div>
+</article>
+<article class="entry" id="outsider">
+  
+  <h4>Outsider<a class="anchor" href="#outsider" aria-label="Link to Outsider">#</a></h4>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Good Old Boy</dd></div>  </dl>
+  <div class="text"><p>Never quite fit in. Social rolls with Garou and with other kin have two dice fewer.</p></div>
+</article>
+<article class="entry" id="pierced-veil">
+  
+  <h4>Pierced Veil<a class="anchor" href="#pierced-veil" aria-label="Link to Pierced Veil">#</a></h4>
+  <div class="text"><p>Mortals see this Crinos for what it is and remember it. No Delirium, so every witness costs the Veil.</p></div>
+</article>
+<article class="entry" id="short-fuse">
+  
+  <h4>Short Fuse<a class="anchor" href="#short-fuse" aria-label="Link to Short Fuse">#</a></h4>
+  <div class="text"><p>Rage burns hotter in this one. Frenzy is two easier to fall into, and the Thrall of the Wyrm can take them at any time.</p></div>
+</article>
+<article class="entry" id="taint-of-corruption">
+  
+  <h4>Taint of Corruption<a class="anchor" href="#taint-of-corruption" aria-label="Link to Taint of Corruption">#</a></h4>
+  <div class="text"><p>The Wyrm touched this one long ago, and the mark stays. Sense Wyrm finds them, and no rite washes it off.</p></div>
+</article>
+<article class="entry" id="veiled">
+  
+  <h4>Veiled<a class="anchor" href="#veiled" aria-label="Link to Veiled">#</a></h4>
+  <div class="text"><p>The Delirium takes them as it takes anyone, but they remember what they saw.</p></div>
+</article>
+<article class="entry" id="weak-willed">
+  
+  <h4>Weak-Willed<a class="anchor" href="#weak-willed" aria-label="Link to Weak-Willed">#</a></h4>
+  <div class="text"><p>Easily pushed around. Never resists a Gift that works on the mind, and Willpower never goes above 4.</p></div>
+</article>
+</div>
+
+<h2 id="totem">Totem<a class="anchor" href="#totem" aria-label="Link to Totem">#</a></h2>
+<p>
+Each Garou’s standing with the totem spirits, from 0 to 5. A pack pools its members’ dots to win
+a totem’s favor: the dots together must reach the totem’s cost. A Garou starts with
+1 or 2 dots and buys more on the Pack
+page at 2 experience a dot. See <a href="Packs-and-Kinfolk.html">Packs and kinfolk</a>.</p>
+<h2 id="ancestors">Ancestors<a class="anchor" href="#ancestors" aria-label="Link to Ancestors">#</a></h2>
+<p>
+How readily the Garou’s ancestor spirits answer, from 0 to 5. A Garou starts with 0 to
+2 dots and buys more on the Sheet page at 2 experience a dot.</p>
+<p>
+Once a season (15 days), <strong>Call the ancestors</strong> rolls these dots at
+difficulty 8. Pick a skill: each success lends
+4 levels of it for four hours. With no dots, the button
+doesn’t show.</p>
+<h2 id="other-backgrounds">Other Backgrounds<a class="anchor" href="#other-backgrounds" aria-label="Link to Other Backgrounds">#</a></h2>
+<p>
+Allies, Contacts, Fetish, Kinfolk, Rites and the rest sit on the <strong>Backgrounds</strong> page of the Garou
+tab once the colony is sworn to a sept. Each dot of the colony’s Kinfolk Background makes Kinfolk
+join 25% more often and lets a Garou call kin to the colony. See <a href="The-Sworn-Sept.html">The sworn sept</a>.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Forms-and-Shifting.html">Forms and shifting</a></li><li><a href="Packs-and-Kinfolk.html">Packs and kinfolk</a></li><li><a href="The-Sworn-Sept.html">The sworn sept</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Renown-and-Rank.html"><small>Previous</small>Renown, rank and experience</a><a rel="next" href="Packs-and-Kinfolk.html"><small>Next</small>Packs and kinfolk</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#attributes">Attributes</a></li><li><a href="#merits-and-flaws">Merits and Flaws</a></li><li><a href="#totem">Totem</a></li><li><a href="#ancestors">Ancestors</a></li><li><a href="#other-backgrounds">Other Backgrounds</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edges · Imbued · The Rim by Night</title>
+<meta name="description" content="Buying Edges, risking Conviction, autocast, exposure and every Edge.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/imbued/Edges.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Edges · Imbued · The Rim by Night">
+<meta property="og:description" content="Buying Edges, risking Conviction, autocast, exposure and every Edge.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/imbued-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="imbued" style="--accent: #c9992f; --pale: #e6c36c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Imbued: pages</button>
+  <nav class="side" id="menu" aria-label="Imbued pages">
+  <a class="side-home" href="./">Imbued</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Imbued.html">Being imbued</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Your hunter</summary>
+    <ul>
+      <li><a href="Creeds-and-Virtues.html">Creeds and Virtues</a>
+</li>
+      <li><a href="Edges.html" aria-current="page">Edges</a>
+        <ul><li><a href="Edges-Details.html">Edges: rules and numbers</a></li></ul>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The hunt</summary>
+    <ul>
+      <li><a href="The-Walking-Dead.html">The afflicted</a>
+</li>
+      <li><a href="Investigation-and-Lairs.html">Investigation and lairs</a>
+</li>
+      <li><a href="Captured-Monsters-and-the-Board.html">Captured monsters and the board</a>
+</li>
+      <li><a href="Hunter-Net.html">The other cells</a>
+</li>
+      <li><a href="The-Sworn-Cell.html">The sworn cell</a>
+</li>
+      <li><a href="Living-with-Monsters.html">Living with monsters</a>
+</li>
+      <li><a href="Hunter-Tools.html">The table, the horror and the last stand</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Imbued</a></li>
+<li>Your hunter</li>    </ol></nav>
+    <h1>Edges</h1>
+<p>
+Edges are the powers the Messengers give. Each Creed has a path of five, from level 1 to 5, and each
+Edge belongs to the path’s Virtue. For exact autocast rules, dice modifiers and why an Edge can fail,
+see <a href="Edges-Details.html">Edges: rules and numbers</a>.</p>
+<h2 id="buying-edges">Buying Edges<a class="anchor" href="#buying-edges" aria-label="Link to Buying Edges">#</a></h2>
+<ul>
+<li>
+A level costs its number in points of its Virtue: level 1 costs 1, level 3 costs 3.</li>
+<li>
+Edges go in order on a path. The next one on the hunter’s own path comes first.</li>
+<li>
+Other paths open too, for any Virtue the hunter has points in, but never past the best Edge on
+their own path.</li>
+<li>
+Level 5 opens only at 10 in the primary Virtue, and only on the hunter’s own path (unless you turn off <strong>Fifth Edges from the hunter’s own Creed</strong> in Imbued settings).</li>
+<li>
+When a new Virtue point makes an Edge affordable, the alert <strong>Hunter can learn an Edge</strong> shows on the
+right. Click it to jump to the hunter, then press <strong>Learn an Edge</strong> on the Imbued tab. Unspent points
+keep, and a new Edge is ready at once.</li>
+</ul>
+<p>
+Unspent points show under each Virtue on the Imbued tab, with a link to pick an Edge.</p>
+<h2 id="using-them">Using them<a class="anchor" href="#using-them" aria-label="Link to Using them">#</a></h2>
+<p>
+Each path gets one tile on the gizmo bar. Click it, pick the Edge, then the target. Most Edges roll
+an Attribute plus the Virtue against a difficulty, usually 6, and the successes set how strong or how
+long it is. Some cost Conviction to start, shown in the tables below.</p>
+<ul>
+<li>
+Edges that work on monsters do nothing to ordinary people or to other hunters.</li>
+<li>
+Spending a point of Willpower adds one automatic success to the roll.</li>
+<li>
+A hunter with the <strong>Destiny</strong> background can reroll a botched Edge roll once a day for each dot.</li>
+<li>
+At 0 Conviction a hunter cannot use any Edge that costs Conviction and cannot open second sight.
+Conviction comes back after the next threat ends, from Creed deeds (+1 each), or by sweeping a town
+for tracks in a caravan.</li>
+<li>
+<strong>Exposure:</strong> Any outsider who sees a hunter use an Edge raises the colony’s Exposure (scaled by
+the <strong>Exposure gain</strong> setting, default 100%).</li>
+</ul>
+<h2 id="risking-conviction">Risking Conviction<a class="anchor" href="#risking-conviction" aria-label="Link to Risking Conviction">#</a></h2>
+<p>
+The tab’s <strong>Risking Conviction</strong> row sets the hunter’s habit:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Setting, What happens"><table class="cols-2"><thead><tr><th scope="col">Setting</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><td data-label="Setting">Never</td><td data-label="What happens">No risk</td></tr>
+<tr><td data-label="Setting">When desperate</td><td data-label="What happens">Risk 2 when hurt below 60% health, or when foes outnumber friends by two within 12 cells</td></tr>
+<tr><td data-label="Setting">Always risk 2</td><td data-label="What happens">Risk 2 whenever possible</td></tr>
+</tbody></table></div>
+<p>
+Once an hour the next Edge roll takes the risked points as extra dice. A success keeps them and adds
+one more. A failure loses them; a botch loses all the hunter’s Conviction.</p>
+<p>
+<strong>Autocast</strong> sets whether a hunter uses Edges on their own in a fight. On their own, hunters only cast
+against monsters (except healing Edges), skip Edges below 30% odds unless desperate, and skip Blaze
+when there is not enough light nearby.</p>
+<h2 id="every-edge">Every Edge<a class="anchor" href="#every-edge" aria-label="Link to Every Edge">#</a></h2>
+<h3 id="vengeance-zeal">Vengeance (Zeal)<a class="anchor" href="#vengeance-zeal" aria-label="Link to Vengeance (Zeal)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="cleave" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Cleave.png" width="32" height="32">
+  <h4>Cleave<a class="anchor" href="#cleave" aria-label="Link to Cleave">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>None</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter’s weapon, or a blade of nothing in her empty hand, cuts far deeper than it should, and the wounds are lethal.</p></div>
+</article>
+<article class="entry" id="trail" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Trail.png" width="32" height="32">
+  <h4>Trail<a class="anchor" href="#trail" aria-label="Link to Trail">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Zeal at 6</dd></div><div><dt>Reach</dt><dd>Touch</dd></div>  </dl>
+  <div class="text"><p>One touch and the hunter can follow a monster anywhere: She sees the track it leaves, and no one else does.</p></div>
+</article>
+<article class="entry" id="smolder" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Smolder.png" width="32" height="32">
+  <h4>Smolder<a class="anchor" href="#smolder" aria-label="Link to Smolder">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Manipulation + Zeal at 7</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>Thick black smoke pours off the hunter, and anything shooting at her shoots blind.</p></div>
+</article>
+<article class="entry" id="surge" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Surge.png" width="32" height="32">
+  <h4>Surge<a class="anchor" href="#surge" aria-label="Link to Surge">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>1</dd></div><div><dt>Roll</dt><dd>None</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter’s fury runs into her body: Stronger, faster, harder to put down.</p></div>
+</article>
+<article class="entry" id="smite" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Smite.png" width="32" height="32">
+  <h4>Smite<a class="anchor" href="#smite" aria-label="Link to Smite">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>1</dd></div><div><dt>Roll</dt><dd>Dexterity + Zeal at 6</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>Something between lightning and fire leaps from the hunter with a crash and a stink of ammonia. It hits one target, through any armor.</p></div>
+</article>
+</div>
+
+<h3 id="defense-zeal">Defense (Zeal)<a class="anchor" href="#defense-zeal" aria-label="Link to Defense (Zeal)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="ward" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Ward.png" width="32" height="32">
+  <h4>Ward<a class="anchor" href="#ward" aria-label="Link to Ward">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Stamina + Zeal at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>A crackling edge round the hunter that monsters can’t push through unless their will is stronger than hers.</p></div>
+</article>
+<article class="entry" id="rejuvenate" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_LayOnHands.png" width="32" height="32">
+  <h4>Rejuvenate<a class="anchor" href="#rejuvenate" aria-label="Link to Rejuvenate">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>None</dd></div><div><dt>Reach</dt><dd>Touch</dd></div>  </dl>
+  <div class="text"><p>The hunter’s body knits itself back together far faster than it should, and her hands can close another’s wounds.</p></div>
+</article>
+<article class="entry" id="brand" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Brand.png" width="32" height="32">
+  <h4>Brand<a class="anchor" href="#brand" aria-label="Link to Brand">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Zeal at 6</dd></div><div><dt>Reach</dt><dd>Touch</dd></div>  </dl>
+  <div class="text"><p>The hunter’s touch burns a mark into a monster that every hunter can see and no disguise hides.</p></div>
+</article>
+<article class="entry" id="champion" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Champion.png" width="32" height="32">
+  <h4>Champion<a class="anchor" href="#champion" aria-label="Link to Champion">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>1</dd></div><div><dt>Roll</dt><dd>Appearance + Zeal at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter calls the monsters out, and they forget everyone but her.</p></div>
+</article>
+<article class="entry" id="burn" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Burn.png" width="32" height="32">
+  <h4>Burn<a class="anchor" href="#burn" aria-label="Link to Burn">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>2</dd></div><div><dt>Roll</dt><dd>Stamina + Zeal at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>Something like molten rock runs under the hunter’s skin. Touching her burns, and so does her touch.</p></div>
+</article>
+</div>
+
+<h3 id="judgment-zeal">Judgment (Zeal)<a class="anchor" href="#judgment-zeal" aria-label="Link to Judgment (Zeal)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="discern" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Discern.png" width="32" height="32">
+  <h4>Discern<a class="anchor" href="#discern" aria-label="Link to Discern">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Zeal at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter sees what a monster is: The dead that don’t breathe, the beast under the skin, the blood-drinker’s pallor.</p></div>
+</article>
+<article class="entry" id="burden" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Burden.png" width="32" height="32">
+  <h4>Burden<a class="anchor" href="#burden" aria-label="Link to Burden">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Stamina + Zeal at Stamina + 3</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>Under the hunter’s stare a monster grows too heavy to move.</p></div>
+</article>
+<article class="entry" id="balance" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Balance.png" width="32" height="32">
+  <h4>Balance<a class="anchor" href="#balance" aria-label="Link to Balance">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Wits + Zeal at Stamina + 2</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>The hunter weighs a monster and judges it. For a time it can’t use its powers or heal itself.</p></div>
+</article>
+<article class="entry" id="pierce" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Pierce.png" width="32" height="32">
+  <h4>Pierce<a class="anchor" href="#pierce" aria-label="Link to Pierce">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Zeal at 7</dd></div><div><dt>Reach</dt><dd>Touch</dd></div>  </dl>
+  <div class="text"><p>The hunter knows a lie when she hears one, and with a touch she sees someone’s last brush with a monster, or a monster’s past.</p></div>
+</article>
+<article class="entry" id="expose" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Expose.png" width="32" height="32">
+  <h4>Expose<a class="anchor" href="#expose" aria-label="Link to Expose">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>2</dd></div><div><dt>Roll</dt><dd>Zeal at 8</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>For a moment everyone around the hunter sees the monsters as she does.</p></div>
+</article>
+</div>
+
+<h3 id="innocence-mercy">Innocence (Mercy)<a class="anchor" href="#innocence-mercy" aria-label="Link to Innocence (Mercy)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="hide" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Hide.png" width="32" height="32">
+  <h4>Hide<a class="anchor" href="#hide" aria-label="Link to Hide">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Wits + Mercy at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>Monsters look straight past the hunter, as if she weren’t worth the trouble, until she makes them notice her.</p></div>
+</article>
+<article class="entry" id="illuminate" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Illuminate.png" width="32" height="32">
+  <h4>Illuminate<a class="anchor" href="#illuminate" aria-label="Link to Illuminate">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Mercy at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter blazes with a light only the imbued and the monsters can see. Every hunter near her knows the monsters for what they are, and every monster wants the light put out.</p></div>
+</article>
+<article class="entry" id="radiate" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Radiate.png" width="32" height="32">
+  <h4>Radiate<a class="anchor" href="#radiate" aria-label="Link to Radiate">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Stamina + Mercy at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>A white light wraps the hunter and those close to her, and the monsters’ blows slide off it.</p></div>
+</article>
+<article class="entry" id="confront" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Confront.png" width="32" height="32">
+  <h4>Confront<a class="anchor" href="#confront" aria-label="Link to Confront">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>1</dd></div><div><dt>Roll</dt><dd>Manipulation + Mercy at 5</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>The hunter meets a monster’s eyes and stands there, and hurting her becomes the hardest thing it has ever tried to do.</p></div>
+</article>
+<article class="entry" id="blaze" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Blaze.png" width="32" height="32">
+  <h4>Blaze<a class="anchor" href="#blaze" aria-label="Link to Blaze">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>2</dd></div><div><dt>Roll</dt><dd>Strength + Mercy at 8</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The nearest light flares into something no monster can stand, and burns every one of them in reach.</p></div>
+</article>
+</div>
+
+<h3 id="martyrdom-mercy">Martyrdom (Mercy)<a class="anchor" href="#martyrdom-mercy" aria-label="Link to Martyrdom (Mercy)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="demand" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Demand.png" width="32" height="32">
+  <h4>Demand<a class="anchor" href="#demand" aria-label="Link to Demand">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>None</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter hurts herself to do what she couldn’t, and the pain becomes strength.</p></div>
+</article>
+<article class="entry" id="witness" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Witness.png" width="32" height="32">
+  <h4>Witness<a class="anchor" href="#witness" aria-label="Link to Witness">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Mercy at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter sees the monsters for what they are, and glimpses the harm they’ve done.</p></div>
+</article>
+<article class="entry" id="ravage" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Ravage.png" width="32" height="32">
+  <h4>Ravage<a class="anchor" href="#ravage" aria-label="Link to Ravage">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Manipulation + Mercy at 7</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>The air shimmers with heat round one monster and it burns from the inside. The hunter pays for it in her own body.</p></div>
+</article>
+<article class="entry" id="donate" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Donate.png" width="32" height="32">
+  <h4>Donate<a class="anchor" href="#donate" aria-label="Link to Donate">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>2</dd></div><div><dt>Roll</dt><dd>None</dd></div><div><dt>Reach</dt><dd>Touch</dd></div>  </dl>
+  <div class="text"><p>The hunter lends part of herself to someone else: Her strength, her quickness, her wits, for as long as she can spare them.</p></div>
+</article>
+<article class="entry" id="payback" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Payback.png" width="32" height="32">
+  <h4>Payback<a class="anchor" href="#payback" aria-label="Link to Payback">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>5</dd></div><div><dt>Roll</dt><dd>None</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>The hunter holds a monster’s gaze and makes it pay: It’s as frail as a person, or one of its powers is gone, for as long as she stays near.</p></div>
+</article>
+</div>
+
+<h3 id="redemption-mercy">Redemption (Mercy)<a class="anchor" href="#redemption-mercy" aria-label="Link to Redemption (Mercy)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="bluster" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Bluster.png" width="32" height="32">
+  <h4>Bluster<a class="anchor" href="#bluster" aria-label="Link to Bluster">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Wits + Mercy at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>One shouted word, “No!” or “Stop!”, and the blow goes wide.</p></div>
+</article>
+<article class="entry" id="insinuate" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Insinuate.png" width="32" height="32">
+  <h4>Insinuate<a class="anchor" href="#insinuate" aria-label="Link to Insinuate">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Manipulation + Mercy at 6</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>One quiet question that reminds a monster of what it used to be. It falters, and sometimes it runs.</p></div>
+</article>
+<article class="entry" id="respire" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Respire.png" width="32" height="32">
+  <h4>Respire<a class="anchor" href="#respire" aria-label="Link to Respire">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Stamina + Mercy at 6</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>The hunter breathes life into someone hurt, or draws it out of a monster.</p></div>
+</article>
+<article class="entry" id="becalm" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Becalm.png" width="32" height="32">
+  <h4>Becalm<a class="anchor" href="#becalm" aria-label="Link to Becalm">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>1</dd></div><div><dt>Roll</dt><dd>Manipulation + Mercy at 7</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>A calm spreads out from the hunter. Fists slow, triggers wait, and rages burn out.</p></div>
+</article>
+<article class="entry" id="suspend" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Suspend.png" width="32" height="32">
+  <h4>Suspend<a class="anchor" href="#suspend" aria-label="Link to Suspend">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>2</dd></div><div><dt>Roll</dt><dd>Charisma + Mercy at 8</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter shuts this place off from every other world. Nothing can come in or leave that way.</p></div>
+</article>
+</div>
+
+<h3 id="vision-vision">Vision (Vision)<a class="anchor" href="#vision-vision" aria-label="Link to Vision (Vision)">#</a></h3>
+
+<div class="entries" data-count="5">
+<article class="entry" id="foresee" data-level="1">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Foresee.png" width="32" height="32">
+  <h4>Foresee<a class="anchor" href="#foresee" aria-label="Link to Foresee">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Intelligence + Vision at 7</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>A flash of how the next few moments could go, and the chance to choose the better one.</p></div>
+</article>
+<article class="entry" id="pinpoint" data-level="2">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Pinpoint.png" width="32" height="32">
+  <h4>Pinpoint<a class="anchor" href="#pinpoint" aria-label="Link to Pinpoint">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Vision at 6</dd></div><div><dt>Reach</dt><dd>24.9 cells</dd></div>  </dl>
+  <div class="text"><p>The hunter looks at a monster and knows where it’s weak.</p></div>
+</article>
+<article class="entry" id="delve" data-level="3">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Delve.png" width="32" height="32">
+  <h4>Delve<a class="anchor" href="#delve" aria-label="Link to Delve">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>0</dd></div><div><dt>Roll</dt><dd>Perception + Vision at 6</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter reads the recent past of the ground she stands on, and sees who walked there.</p></div>
+</article>
+<article class="entry" id="restore" data-level="4">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Restore.png" width="32" height="32">
+  <h4>Restore<a class="anchor" href="#restore" aria-label="Link to Restore">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>3</dd></div><div><dt>Roll</dt><dd>Stamina + Vision at 6</dd></div><div><dt>Reach</dt><dd>Touch</dd></div>  </dl>
+  <div class="text"><p>The hunter pictures a body whole and it becomes so: Deep wounds turn to bruises, and what was lost grows back.</p></div>
+</article>
+<article class="entry" id="augur" data-level="5">
+  <img alt="" loading="lazy" src="img/icons/UI_HTR_Edges_Augur.png" width="32" height="32">
+  <h4>Augur<a class="anchor" href="#augur" aria-label="Link to Augur">#</a></h4>
+  <dl class="stats">
+<div><dt>Level</dt><dd><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></dd></div><div><dt>Conviction</dt><dd>3</dd></div><div><dt>Roll</dt><dd>Intelligence + Vision at 8</dd></div><div><dt>Reach</dt><dd>Self</dd></div>  </dl>
+  <div class="text"><p>The hunter sees what’s coming to this place, though the future doesn’t always tell the truth.</p></div>
+</article>
+</div>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Edges-Details.html">Edges: rules and numbers</a></li><li><a href="Being-Imbued.html">Being imbued</a></li><li><a href="Creeds-and-Virtues.html">Creeds and Virtues</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Creeds-and-Virtues.html"><small>Previous</small>Creeds and Virtues</a><a rel="next" href="Edges-Details.html"><small>Next</small>Edges: rules and numbers</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#buying-edges">Buying Edges</a></li><li><a href="#using-them">Using them</a></li><li><a href="#risking-conviction">Risking Conviction</a></li><li><a href="#every-edge">Every Edge</a></li></ul>
+  </nav>
+</div>
+<script type="application/json" id="moved">{"edges-rules-and-numbers": "Edges-Details.html", "how-edge-rolls-work": "Edges-Details.html#how-edge-rolls-work", "how-edges-connect-to-other-systems": "Edges-Details.html#how-edges-connect-to-other-systems", "why-didnt-my-edge-work": "Edges-Details.html#why-didnt-my-edge-work"}</script><footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

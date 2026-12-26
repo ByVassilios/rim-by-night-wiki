@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character sheet · Kindred · The Rim by Night</title>
+<meta name="description" content="Dice, Attributes, Abilities, Virtues, Willpower, Merits and Flaws, age, experience.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/kindred/Character-Sheet.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Character sheet · Kindred · The Rim by Night">
+<meta property="og:description" content="Dice, Attributes, Abilities, Virtues, Willpower, Merits and Flaws, age, experience.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/kindred-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="kindred" style="--accent: #b3182d; --pale: #ec8a96">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Kindred: pages</button>
+  <nav class="side" id="menu" aria-label="Kindred pages">
+  <a class="side-home" href="./">Kindred</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Kindred.html">Being Kindred</a>
+</li>
+      <li><a href="Feeding.html">Feeding</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Your vampires</summary>
+    <ul>
+      <li><a href="Clans.html">Clans</a>
+</li>
+      <li><a href="Disciplines.html">Disciplines</a>
+</li>
+      <li><a href="Blood-Sorcery.html">Blood sorcery</a>
+</li>
+      <li><a href="Humanity-and-Frenzy.html">Humanity and frenzy</a>
+</li>
+      <li><a href="Paths-of-Enlightenment.html">Humanity and the Paths</a>
+</li>
+      <li><a href="Character-Sheet.html" aria-current="page">Character sheet</a>
+</li>
+      <li><a href="Experience.html">Experience</a>
+</li>
+      <li><a href="Embrace-Bonds-and-Ghouls.html">Embrace, bonds and ghouls</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="Sects-and-Courts.html">Sects and courts</a>
+</li>
+      <li><a href="The-Sworn-Court.html">The sworn court</a>
+</li>
+      <li><a href="Masquerade-and-Hunters.html">The Masquerade and hunters</a>
+</li>
+      <li><a href="Events.html">Events</a>
+</li>
+      <li><a href="Relics-and-Lore.html">Relics and lore</a>
+</li>
+      <li><a href="Items-and-Buildings.html">Items and buildings</a>
+</li>
+      <li><a href="Tavern.html">The tavern</a>
+</li>
+      <li><a href="Werewolves.html">Werewolves</a>
+</li>
+      <li><a href="Abominations.html">Abominations</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+<li><a href="../kote/">Kindred of the East, an add-on</a></li>    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Kindred</a></li>
+<li>Your vampires</li>    </ol></nav>
+    <h1>Character sheet</h1>
+<p>
+Under the hood the mod keeps a Vampire: The Masquerade character sheet for every Kindred. You
+never roll dice yourself. You see the results in messages and in the roll log (Kindred tab).</p>
+<h2 id="dice">Dice<a class="anchor" href="#dice" aria-label="Link to Dice">#</a></h2>
+<p>
+A roll is a handful of ten-sided dice, usually an Attribute plus an Ability. Each die at or above
+the difficulty (often 6) is a success. Each 1 cancels a success. No successes and at least one 1
+is a botch, which is worse than a plain failure.</p>
+<p>
+Dice decide Discipline powers and resisting them, frenzy, sins, rituals, hunting trips and
+witnesses noticing things. Ordinary shooting and melee stay on RimWorld’s own rules.</p>
+<h2 id="attributes">Attributes<a class="anchor" href="#attributes" aria-label="Link to Attributes">#</a></h2>
+<p>
+Nine Attributes, rated 1 to 5 (higher for low generations). They’re worked out from the pawn as
+it is right now, so they follow whatever happens to it.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Attribute, Comes from"><table class="cols-2"><thead><tr><th scope="col">Attribute</th><th scope="col">Comes from</th></tr></thead><tbody>
+<tr><td data-label="Attribute">Strength</td><td data-label="Comes from">Melee, manipulation, body size, Tough, Brawler, Wimp</td></tr>
+<tr><td data-label="Attribute">Dexterity</td><td data-label="Comes from">Shooting, Melee, moving, manipulation, Nimble, walking speed traits</td></tr>
+<tr><td data-label="Attribute">Stamina</td><td data-label="Comes from">Health, Tough, Wimp</td></tr>
+<tr><td data-label="Attribute">Charisma</td><td data-label="Comes from">Social, Kind, Abrasive</td></tr>
+<tr><td data-label="Attribute">Manipulation</td><td data-label="Comes from">Social, talking, Psychopath, Greedy</td></tr>
+<tr><td data-label="Attribute">Appearance</td><td data-label="Comes from">Beauty</td></tr>
+<tr><td data-label="Attribute">Perception</td><td data-label="Comes from">Sight, hearing, Shooting</td></tr>
+<tr><td data-label="Attribute">Intelligence</td><td data-label="Comes from">Intellectual, consciousness, Too Smart, Slow Learner</td></tr>
+<tr><td data-label="Attribute">Wits</td><td data-label="Comes from">Consciousness, Social, Intellectual, Nerves</td></tr>
+</tbody></table></div>
+<p>
+Dots bought with experience (Attributes menu in the Kindred tab) sit on top of that. An Appearance
+held at zero by a clan curse (Nosferatu, Gargoyles, Harbingers of Skulls, Samedi) can’t be bought
+up with experience.</p>
+<p>
+Each dot above 2, bought or not, also gives a vampire stats for good. Older blood gets 5% more from
+each dot for every generation below the 13th, except Stamina. Hover an Attribute in the Kindred tab
+to see this vampire’s numbers.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Attribute, Each dot above 2"><table class="cols-2"><thead><tr><th scope="col">Attribute</th><th scope="col">Each dot above 2</th></tr></thead><tbody>
+<tr><td data-label="Attribute">Strength</td><td data-label="Each dot above 2">+8% melee damage, +5 kg carrying capacity</td></tr>
+<tr><td data-label="Attribute">Dexterity</td><td data-label="Each dot above 2">+2 levels of Melee for hitting and dodging</td></tr>
+<tr><td data-label="Attribute">Stamina</td><td data-label="Each dot above 2">5% less damage taken</td></tr>
+<tr><td data-label="Attribute">Charisma</td><td data-label="Each dot above 2">+4% social impact</td></tr>
+<tr><td data-label="Attribute">Manipulation</td><td data-label="Each dot above 2">+4% negotiation ability</td></tr>
+<tr><td data-label="Attribute">Perception</td><td data-label="Each dot above 2">+1 level of Shooting for accuracy</td></tr>
+<tr><td data-label="Attribute">Intelligence</td><td data-label="Each dot above 2">+4% research speed</td></tr>
+<tr><td data-label="Attribute">Wits</td><td data-label="Each dot above 2">4% less time spent aiming</td></tr>
+<tr><td data-label="Attribute">Appearance</td><td data-label="Each dot above 2">Nothing; it only rolls</td></tr>
+</tbody></table></div>
+<h2 id="abilities">Abilities<a class="anchor" href="#abilities" aria-label="Link to Abilities">#</a></h2>
+<p>
+Abilities are read from RimWorld skills: skill level ÷ 4, up to 5. Firearms is Shooting, Medicine
+is Medicine, the social Abilities are Social, and so on. One Ability is the mod’s own and is raised
+with experience: <strong>Occult</strong> (added to Intelligence for rituals, Necromancy and examining relics).
+There is no separate Stealth Ability; Obfuscate stands in where stealth is rolled.</p>
+<h2 id="virtues">Virtues<a class="anchor" href="#virtues" aria-label="Link to Virtues">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Virtue, Used for, Path version"><table class="cols-3"><thead><tr><th scope="col">Virtue</th><th scope="col">Used for</th><th scope="col">Path version</th></tr></thead><tbody>
+<tr><td data-label="Virtue">Conscience</td><td data-label="Used for">Sin rolls</td><td data-label="Path version">Conviction</td></tr>
+<tr><td data-label="Virtue">Self-Control</td><td data-label="Used for">Resisting frenzy</td><td data-label="Path version">Instinct</td></tr>
+<tr><td data-label="Virtue">Courage</td><td data-label="Used for">Resisting Rötschreck</td><td data-label="Path version">Courage</td></tr>
+</tbody></table></div>
+<p>
+Every vampire starts with 1 dot in each Virtue, plus 7 more dots spread across them (up to 5 each)
+at the Embrace, weighted by traits and skills:</p>
+<ul>
+<li>
+<strong>Conscience:</strong> raised by Kind and Social 10+; lowered by Psychopath, Bloodlust and Cannibal.</li>
+<li>
+<strong>Self-Control:</strong> raised by Ascetic and Iron-Willed or Steadfast; lowered by Gourmand, Drug Desire
+and Nervous or Volatile.</li>
+<li>
+<strong>Courage:</strong> raised by Tough, Brawler and Iron-Willed or Steadfast; lowered by Wimp and Nervous or
+Volatile.</li>
+</ul>
+<p>
+True Brujah pay double experience for Conscience and Humanity. An Abomination can’t buy Virtues or
+Willpower with experience. With <strong>Ghouls get a full character sheet</strong> on (default On), ghouls roll
+Virtues the same way and can buy Virtues, Willpower and Attribute dots on their Ghoul tab.</p>
+<h2 id="willpower">Willpower<a class="anchor" href="#willpower" aria-label="Link to Willpower">#</a></h2>
+<p>
+Willpower starts equal to Courage.</p>
+<ul>
+<li>
+<strong>Spending it:</strong> one automatic success on a roll, a moment of control in a frenzy, a day free of
+a derangement or clan compulsion, and the cost of some powers.</li>
+<li>
+<strong>Getting it back:</strong> a full, safe daysleep, and a good-mood day.</li>
+<li>
+<strong>Policy.</strong> Each vampire spends Willpower by itself according to its policy: never, to resist
+frenzy (the default), or freely.</li>
+</ul>
+<h2 id="merits-and-flaws">Merits and Flaws<a class="anchor" href="#merits-and-flaws" aria-label="Link to Merits and Flaws">#</a></h2>
+<p>
+Most vampires get one Merit or Flaw at the Embrace (or pick one in the making menu). They can’t be
+bought later. A Flaw that repeats the clan’s weakness is never rolled.</p>
+
+<div class="entries plain" data-count="98">
+<article class="entry" id="acute-sense">
+  
+  <h3>Acute Sense<a class="anchor" href="#acute-sense" aria-label="Link to Acute Sense">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Shooting accuracy +5</dd></div>  </dl>
+  <div class="text"><p>One sense is unusually sharp. A little better at shooting and spotting.</p></div>
+</article>
+<article class="entry" id="addictive-blood">
+  
+  <h3>Addictive Blood<a class="anchor" href="#addictive-blood" aria-label="Link to Addictive Blood">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Social impact +15%, Negotiation +10%</dd></div>  </dl>
+  <div class="text"><p>Its blood is the perfect drug. A vampire who drinks it starts to crave it at once, and a mortal or ghoul is bound one step faster.</p></div>
+</article>
+<article class="entry" id="ambidextrous">
+  
+  <h3>Ambidextrous<a class="anchor" href="#ambidextrous" aria-label="Link to Ambidextrous">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee hit +1</dd></div>  </dl>
+  <div class="text"><p>Uses either hand as well as the other. Hits a little more often in melee.</p></div>
+</article>
+<article class="entry" id="antitoxin-blood">
+  
+  <h3>Antitoxin Blood<a class="anchor" href="#antitoxin-blood" aria-label="Link to Antitoxin Blood">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Toxic resistance +50%</dd></div>  </dl>
+  <div class="text"><p>Toxins and poisons do half as much to it.</p></div>
+</article>
+<article class="entry" id="aura-of-command">
+  
+  <h3>Aura of Command<a class="anchor" href="#aura-of-command" aria-label="Link to Aura of Command">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Social impact +15%</dd></div>  </dl>
+  <div class="text"><p>Born to give orders.</p></div>
+</article>
+<article class="entry" id="bigger-boys-came">
+  
+  <h3>Bigger Boys Came<a class="anchor" href="#bigger-boys-came" aria-label="Link to Bigger Boys Came">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Negotiation +10%</dd></div>  </dl>
+  <div class="text"><p>Knows whose name to drop when someone leans on it.</p></div>
+</article>
+<article class="entry" id="bioluminescence">
+  
+  <h3>Bioluminescence<a class="anchor" href="#bioluminescence" aria-label="Link to Bioluminescence">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Beauty +1</dd></div>  </dl>
+  <div class="text"><p>Can make its flesh glow. Lights the ground around it while on, and anyone who sees it knows something is wrong.</p></div>
+</article>
+<article class="entry" id="blush-of-health">
+  
+  <h3>Blush of Health<a class="anchor" href="#blush-of-health" aria-label="Link to Blush of Health">#</a></h3>
+  <div class="text"><p>Still has the colour of the living. However low its Humanity falls, it never looks like a corpse.</p></div>
+</article>
+<article class="entry" id="brahmin">
+  
+  <h3>Brahmin<a class="anchor" href="#brahmin" aria-label="Link to Brahmin">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Learning speed +10%</dd></div>  </dl>
+  <div class="text"><p>A priest or teacher among the Ravnos.</p></div>
+</article>
+<article class="entry" id="bruiser">
+  
+  <h3>Bruiser<a class="anchor" href="#bruiser" aria-label="Link to Bruiser">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +5%, Arrest chance +10%</dd></div>  </dl>
+  <div class="text"><p>Looks like trouble. Better at getting prisoners and mortals to do as they’re told.</p></div>
+</article>
+<article class="entry" id="bullyboy">
+  
+  <h3>Bullyboy<a class="anchor" href="#bullyboy" aria-label="Link to Bullyboy">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee damage x1.05</dd></div>  </dl>
+  <div class="text"><p>Known as muscle, and used to it.</p></div>
+</article>
+<article class="entry" id="call-of-the-sea">
+  
+  <h3>Call of the Sea<a class="anchor" href="#call-of-the-sea" aria-label="Link to Call of the Sea">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -3%</dd></div>  </dl>
+  <div class="text"><p>At home with the tides. A little steadier.</p></div>
+</article>
+<article class="entry" id="calm-heart">
+  
+  <h3>Calm Heart<a class="anchor" href="#calm-heart" aria-label="Link to Calm Heart">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Short Fuse</dd></div>  </dl>
+  <div class="text"><p>Slow to anger. Two more dice to resist frenzy.</p></div>
+</article>
+<article class="entry" id="cannibal">
+  
+  <h3>Cannibal<a class="anchor" href="#cannibal" aria-label="Link to Cannibal">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Giovanni.html">Giovanni</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -2%</dd></div>  </dl>
+  <div class="text"><p>Human meat feeds it. Raw human flesh gives a point of blood for every 20 pieces, up to 7 a body, costs no Willpower and stays down.</p></div>
+</article>
+<article class="entry" id="catlike-balance">
+  
+  <h3>Catlike Balance<a class="anchor" href="#catlike-balance" aria-label="Link to Catlike Balance">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee dodge +2</dd></div>  </dl>
+  <div class="text"><p>Sure on its feet. Dodges a little more often.</p></div>
+</article>
+<article class="entry" id="code-of-honor">
+  
+  <h3>Code of Honor<a class="anchor" href="#code-of-honor" aria-label="Link to Code of Honor">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold -5%</dd></div>  </dl>
+  <div class="text"><p>A personal code that holds up under pressure.</p></div>
+</article>
+<article class="entry" id="cold-read">
+  
+  <h3>Cold Read<a class="anchor" href="#cold-read" aria-label="Link to Cold Read">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Social impact +10%, Negotiation +10%</dd></div>  </dl>
+  <div class="text"><p>Learns more than it should from a first meeting.</p></div>
+</article>
+<article class="entry" id="coldly-logical">
+  
+  <h3>Coldly Logical<a class="anchor" href="#coldly-logical" aria-label="Link to Coldly Logical">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold -3%</dd></div>  </dl>
+  <div class="text"><p>Weighs things without feeling. Harder to shake.</p></div>
+</article>
+<article class="entry" id="common-sense">
+  
+  <h3>Common Sense<a class="anchor" href="#common-sense" aria-label="Link to Common Sense">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +5%, Mental break threshold -2%</dd></div>  </dl>
+  <div class="text"><p>Knows a bad idea when it hears one.</p></div>
+</article>
+<article class="entry" id="concentration">
+  
+  <h3>Concentration<a class="anchor" href="#concentration" aria-label="Link to Concentration">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Aiming time x0.95, Global work speed x1.03</dd></div>  </dl>
+  <div class="text"><p>Isn’t distracted when it matters. Aims a little faster and works a little steadier.</p></div>
+</article>
+<article class="entry" id="connoisseur">
+  
+  <h3>Connoisseur<a class="anchor" href="#connoisseur" aria-label="Link to Connoisseur">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ventrue.html">Ventrue</a></dd></div><div><dt>Effects</dt><dd>Social impact +10%</dd></div>  </dl>
+  <div class="text"><p>Reads a person in their blood. The first taste of someone rolls Perception and Social (6 for mortals, 8 for Kindred), and each success tells one thing: Clan, bond, sickness, drugs or traits.</p></div>
+</article>
+<article class="entry" id="consanguineous-resistance">
+  
+  <h3>Consanguineous Resistance<a class="anchor" href="#consanguineous-resistance" aria-label="Link to Consanguineous Resistance">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Giovanni.html">Giovanni</a></dd></div>  </dl>
+  <div class="text"><p>No one of its own Giovanni blood can bind it.</p></div>
+</article>
+<article class="entry" id="controllable-night-sight">
+  
+  <h3>Controllable Night Sight<a class="anchor" href="#controllable-night-sight" aria-label="Link to Controllable Night Sight">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Sight +10%</dd></div>  </dl>
+  <div class="text"><p>Sees through the deepest shadow.</p></div>
+</article>
+<article class="entry" id="court-favorite">
+  
+  <h3>Court Favorite<a class="anchor" href="#court-favorite" aria-label="Link to Court Favorite">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Social impact +15%, Negotiation +10%</dd></div>  </dl>
+  <div class="text"><p>Knows how to tip a Court of Blood.</p></div>
+</article>
+<article class="entry" id="critters">
+  
+  <h3>Critters<a class="anchor" href="#critters" aria-label="Link to Critters">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Tame chance +20%, Train chance +20%</dd></div>  </dl>
+  <div class="text"><p>Animals want to be its friend.</p></div>
+</article>
+<article class="entry" id="daredevil">
+  
+  <h3>Daredevil<a class="anchor" href="#daredevil" aria-label="Link to Daredevil">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee dodge +4, Melee damage x1.1, Incoming damage x1.05</dd></div>  </dl>
+  <div class="text"><p>Takes wild chances and gets away with them. Hits harder and dodges more, though a rough fight hurts more too.</p></div>
+</article>
+<article class="entry" id="deceptive-aura">
+  
+  <h3>Deceptive Aura<a class="anchor" href="#deceptive-aura" aria-label="Link to Deceptive Aura">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +3%</dd></div>  </dl>
+  <div class="text"><p>Its aura is bright and healthy, like a mortal’s. Aura Perception reads it as a living person.</p></div>
+</article>
+<article class="entry" id="distracting-aura">
+  
+  <h3>Distracting Aura<a class="anchor" href="#distracting-aura" aria-label="Link to Distracting Aura">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Psychic sensitivity -20%</dd></div>  </dl>
+  <div class="text"><p>Its aura swirls with too many colours. Reading it takes Perception and Social at difficulty 10 before anything shows.</p></div>
+</article>
+<article class="entry" id="dracons-temperament">
+  
+  <h3>Dracon&#39;s Temperament<a class="anchor" href="#dracons-temperament" aria-label="Link to Dracon&#39;s Temperament">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -8%</dd></div>  </dl>
+  <div class="text"><p>A whirlwind of moods that keeps it on its feet.</p></div>
+</article>
+<article class="entry" id="drug-resistance">
+  
+  <h3>Drug Resistance<a class="anchor" href="#drug-resistance" aria-label="Link to Drug Resistance">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Toxic resistance +30%</dd></div>  </dl>
+  <div class="text"><p>Years of vices have built a tolerance. Drugs in a vessel’s blood hit it half as hard, and it resists toxins better.</p></div>
+</article>
+<article class="entry" id="dynamic-personality">
+  
+  <h3>Dynamic Personality<a class="anchor" href="#dynamic-personality" aria-label="Link to Dynamic Personality">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Brujah.html">Brujah</a></dd></div><div><dt>Effects</dt><dd>Social impact +25%, Negotiation +10%</dd></div>  </dl>
+  <div class="text"><p>Mortals are drawn to it like groupies to a rock star.</p></div>
+</article>
+<article class="entry" id="early-riser">
+  
+  <h3>Early Riser<a class="anchor" href="#early-riser" aria-label="Link to Early Riser">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Deep Sleeper</dd></div>  </dl>
+  <div class="text"><p>Always up first: Rises at dusk as early as any of its kind can.</p></div>
+</article>
+<article class="entry" id="eat-food">
+  
+  <h3>Eat Food<a class="anchor" href="#eat-food" aria-label="Link to Eat Food">#</a></h3>
+  <div class="text"><p>Can sit down to a meal like a mortal without forcing it down. It still has to come back up later.</p></div>
+</article>
+<article class="entry" id="efficient-digestion">
+  
+  <h3>Efficient Digestion<a class="anchor" href="#efficient-digestion" aria-label="Link to Efficient Digestion">#</a></h3>
+  <div class="text"><p>Gets more out of blood than most: Half again as much from every feeding.</p></div>
+</article>
+<article class="entry" id="eidetic-memory">
+  
+  <h3>Eidetic Memory<a class="anchor" href="#eidetic-memory" aria-label="Link to Eidetic Memory">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +20%</dd></div>  </dl>
+  <div class="text"><p>Remembers everything it sees and hears. Learns a fifth faster and forgets skills at half the speed.</p></div>
+</article>
+<article class="entry" id="embraced-without-the-cup">
+  
+  <h3>Embraced without the Cup<a class="anchor" href="#embraced-without-the-cup" aria-label="Link to Embraced without the Cup">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -3%</dd></div>  </dl>
+  <div class="text"><p>The elders’ blood never touched it. Its blood bonds form at the ordinary pace, not twice as fast like other Tremere.</p></div>
+</article>
+<article class="entry" id="enchanting-voice">
+  
+  <h3>Enchanting Voice<a class="anchor" href="#enchanting-voice" aria-label="Link to Enchanting Voice">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +10%, Negotiation +5%</dd></div>  </dl>
+  <div class="text"><p>A voice people want to keep listening to.</p></div>
+</article>
+<article class="entry" id="eyes-of-shadow">
+  
+  <h3>Eyes of Shadow<a class="anchor" href="#eyes-of-shadow" aria-label="Link to Eyes of Shadow">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Social impact +10%</dd></div>  </dl>
+  <div class="text"><p>Meeting its eyes is like staring into the Abyss.</p></div>
+</article>
+<article class="entry" id="false-reflection">
+  
+  <h3>False Reflection<a class="anchor" href="#false-reflection" aria-label="Link to False Reflection">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Hunting stealth +15%</dd></div>  </dl>
+  <div class="text"><p>Machines don’t see it. Proximity detectors never pick it up.</p></div>
+</article>
+<article class="entry" id="former-ghoul">
+  
+  <h3>Former Ghoul<a class="anchor" href="#former-ghoul" aria-label="Link to Former Ghoul">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +5%</dd></div>  </dl>
+  <div class="text"><p>Served a vampire before the Embrace and knows the world it joined.</p></div>
+</article>
+<article class="entry" id="foul-blood">
+  
+  <h3>Foul Blood<a class="anchor" href="#foul-blood" aria-label="Link to Foul Blood">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Social impact -2%, Toxic resistance +10%</dd></div>  </dl>
+  <div class="text"><p>Its blood is vile. A vampire has to pass a Willpower roll at 6 to keep it down, mortals can’t be made ghouls with it, and diablerie takes three Willpower rolls in a row.</p></div>
+</article>
+<article class="entry" id="friendly-face">
+  
+  <h3>Friendly Face<a class="anchor" href="#friendly-face" aria-label="Link to Friendly Face">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +5%</dd></div>  </dl>
+  <div class="text"><p>Has the kind of face people trust. Slightly better with people.</p></div>
+</article>
+<article class="entry" id="harmless">
+  
+  <h3>Harmless<a class="anchor" href="#harmless" aria-label="Link to Harmless">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +3%</dd></div>  </dl>
+  <div class="text"><p>Nobody thinks it worth worrying about.</p></div>
+</article>
+<article class="entry" id="healing-touch">
+  
+  <h3>Healing Touch<a class="anchor" href="#healing-touch" aria-label="Link to Healing Touch">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Tend quality +10%</dd></div>  </dl>
+  <div class="text"><p>Gentle hands. Wounds it tends come out a little better.</p></div>
+</article>
+<article class="entry" id="heart-of-needles">
+  
+  <h3>Heart of Needles<a class="anchor" href="#heart-of-needles" aria-label="Link to Heart of Needles">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -8%</dd></div>  </dl>
+  <div class="text"><p>Too jaded by its own illusions to be moved.</p></div>
+</article>
+<article class="entry" id="hive-minded">
+  
+  <h3>Hive-Minded<a class="anchor" href="#hive-minded" aria-label="Link to Hive-Minded">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Gangrel.html">Gangrel</a></dd></div><div><dt>Effects</dt><dd>Train chance +20%</dd></div>  </dl>
+  <div class="text"><p>Its Animalism reaches insects too. Wild hive insects answer its call like beasts.</p></div>
+</article>
+<article class="entry" id="huge-size">
+  
+  <h3>Huge Size<a class="anchor" href="#huge-size" aria-label="Link to Huge Size">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Carry capacity +25 kg, Hunting stealth -20%, Incoming damage x0.9, Melee damage x1.1</dd></div>  </dl>
+  <div class="text"><p>Close to seven feet tall. Tougher and stronger, and easy to spot.</p></div>
+</article>
+<article class="entry" id="impressive-restraint">
+  
+  <h3>Impressive Restraint<a class="anchor" href="#impressive-restraint" aria-label="Link to Impressive Restraint">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Toreador.html">Toreador</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -5%</dd></div>  </dl>
+  <div class="text"><p>Hunger barely moves it. Frenzy from hunger is two easier to resist.</p></div>
+</article>
+<article class="entry" id="indelible">
+  
+  <h3>Indelible<a class="anchor" href="#indelible" aria-label="Link to Indelible">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Toreador.html">Toreador</a></dd></div><div><dt>Effects</dt><dd>Beauty +1</dd></div>  </dl>
+  <div class="text"><p>Tattoos and piercings stay after the Embrace.</p></div>
+</article>
+<article class="entry" id="inoffensive-to-animals">
+  
+  <h3>Inoffensive to Animals<a class="anchor" href="#inoffensive-to-animals" aria-label="Link to Inoffensive to Animals">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Tame chance +10%, Train chance +10%</dd></div>  </dl>
+  <div class="text"><p>Animals don’t mind it.</p></div>
+</article>
+<article class="entry" id="instrument-of-god">
+  
+  <h3>Instrument of God<a class="anchor" href="#instrument-of-god" aria-label="Link to Instrument of God">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -15%, Social impact +10%</dd></div>  </dl>
+  <div class="text"><p>Believes the Lord works through it, and acts like it.</p></div>
+</article>
+<article class="entry" id="introspection">
+  
+  <h3>Introspection<a class="anchor" href="#introspection" aria-label="Link to Introspection">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold -3%</dd></div>  </dl>
+  <div class="text"><p>Understands its own mind better than most.</p></div>
+</article>
+<article class="entry" id="keys-to-the-library">
+  
+  <h3>Keys to the Library<a class="anchor" href="#keys-to-the-library" aria-label="Link to Keys to the Library">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Research speed +15%, Learning speed +10%</dd></div>  </dl>
+  <div class="text"><p>A chantry librarian with the run of its lore.</p></div>
+</article>
+<article class="entry" id="king-or-queen-of-shadow">
+  
+  <h3>King or Queen of Shadow<a class="anchor" href="#king-or-queen-of-shadow" aria-label="Link to King or Queen of Shadow">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -10%, Social impact +10%</dd></div>  </dl>
+  <div class="text"><p>Draws strength from what it still feels for the kine.</p></div>
+</article>
+<article class="entry" id="kshatriya">
+  
+  <h3>Kshatriya<a class="anchor" href="#kshatriya" aria-label="Link to Kshatriya">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Melee damage x1.05</dd></div>  </dl>
+  <div class="text"><p>A warrior or ruler among the Ravnos.</p></div>
+</article>
+<article class="entry" id="legerdemain">
+  
+  <h3>Legerdemain<a class="anchor" href="#legerdemain" aria-label="Link to Legerdemain">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Manipulation +5%</dd></div>  </dl>
+  <div class="text"><p>Quick hands and card tricks.</p></div>
+</article>
+<article class="entry" id="lesser-mark-of-the-beast">
+  
+  <h3>Lesser Mark of the Beast<a class="anchor" href="#lesser-mark-of-the-beast" aria-label="Link to Lesser Mark of the Beast">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Gangrel.html">Gangrel</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -10%</dd></div>  </dl>
+  <div class="text"><p>Keeps some say over how the Beast marks it.</p></div>
+</article>
+<article class="entry" id="light-sleeper">
+  
+  <h3>Light Sleeper<a class="anchor" href="#light-sleeper" aria-label="Link to Light Sleeper">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Deep Sleeper</dd></div>  </dl>
+  <div class="text"><p>Wakes by day at once and clear-headed: No daytime sluggishness, and no cap on its dice by day.</p></div>
+</article>
+<article class="entry" id="lizard-limbs">
+  
+  <h3>Lizard Limbs<a class="anchor" href="#lizard-limbs" aria-label="Link to Lizard Limbs">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Incoming damage x0.97</dd></div>  </dl>
+  <div class="text"><p>Can shed a limb to get away. For a point of blood it drops an arm or a leg, breaks any hold and leaves those beside it stunned. Blood grows the limb back.</p></div>
+</article>
+<article class="entry" id="long-fingers">
+  
+  <h3>Long Fingers<a class="anchor" href="#long-fingers" aria-label="Link to Long Fingers">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Manipulation +5%</dd></div>  </dl>
+  <div class="text"><p>Long, graceful fingers, good at fine work.</p></div>
+</article>
+<article class="entry" id="long-term-planning">
+  
+  <h3>Long-Term Planning<a class="anchor" href="#long-term-planning" aria-label="Link to Long-Term Planning">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Learning speed +15%, Global work speed x1.05</dd></div>  </dl>
+  <div class="text"><p>Every action is part of a plan.</p></div>
+</article>
+<article class="entry" id="lucky">
+  
+  <h3>Lucky<a class="anchor" href="#lucky" aria-label="Link to Lucky">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee dodge +3, Incoming damage x0.95</dd></div>  </dl>
+  <div class="text"><p>Things go its way more often than they should.</p></div>
+</article>
+<article class="entry" id="magic-resistance">
+  
+  <h3>Magic Resistance<a class="anchor" href="#magic-resistance" aria-label="Link to Magic Resistance">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Psychic sensitivity -30%</dd></div>  </dl>
+  <div class="text"><p>Magic slides off it. Thaumaturgy and Necromancy are two harder against it, friend or foe, and it can never learn either.</p></div>
+</article>
+<article class="entry" id="master-of-the-masquerade">
+  
+  <h3>Master of the Masquerade<a class="anchor" href="#master-of-the-masquerade" aria-label="Link to Master of the Masquerade">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Toreador.html">Toreador</a></dd></div><div><dt>Effects</dt><dd>Social impact +10%</dd></div>  </dl>
+  <div class="text"><p>Remembers to breathe, blink and fidget.</p></div>
+</article>
+<article class="entry" id="medium">
+  
+  <h3>Medium<a class="anchor" href="#medium" aria-label="Link to Medium">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Psychic sensitivity +15%</dd></div>  </dl>
+  <div class="text"><p>Hears the dead. Once a night, for a point of Willpower, it can call a ghost of this place to talk. A botch leaves it haunted.</p></div>
+</article>
+<article class="entry" id="monstrous-maw">
+  
+  <h3>Monstrous Maw<a class="anchor" href="#monstrous-maw" aria-label="Link to Monstrous Maw">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Beauty -1, Melee damage x1.05</dd></div>  </dl>
+  <div class="text"><p>A huge mouth of sharp teeth.</p></div>
+</article>
+<article class="entry" id="mortuario">
+  
+  <h3>Mortuario<a class="anchor" href="#mortuario" aria-label="Link to Mortuario">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Giovanni.html">Giovanni</a></dd></div>  </dl>
+  <div class="text"><p>Died and came back through the Ferryman’s Recall. Two more dice on Necromancy rolls.</p></div>
+</article>
+<article class="entry" id="mute-devotion">
+  
+  <h3>Mute Devotion<a class="anchor" href="#mute-devotion" aria-label="Link to Mute Devotion">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Train chance +10%</dd></div>  </dl>
+  <div class="text"><p>The beasts it has moved stay its own. Anyone else’s Animalism is two harder on them.</p></div>
+</article>
+<article class="entry" id="natural-leader">
+  
+  <h3>Natural Leader<a class="anchor" href="#natural-leader" aria-label="Link to Natural Leader">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +10%</dd></div>  </dl>
+  <div class="text"><p>People follow it.</p></div>
+</article>
+<article class="entry" id="nine-lives">
+  
+  <h3>Nine Lives<a class="anchor" href="#nine-lives" aria-label="Link to Nine Lives">#</a></h3>
+  <div class="text"><p>Keeps surviving what should kill it. Nine times, a killing blow from violence is rolled again (Stamina at 6), and on a success it lives.</p></div>
+</article>
+<article class="entry" id="oracular-ability">
+  
+  <h3>Oracular Ability<a class="anchor" href="#oracular-ability" aria-label="Link to Oracular Ability">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Psychic sensitivity +20%, Research speed +10%</dd></div>  </dl>
+  <div class="text"><p>Sees signs in everything.</p></div>
+</article>
+<article class="entry" id="outside-haven">
+  
+  <h3>Outside Haven<a class="anchor" href="#outside-haven" aria-label="Link to Outside Haven">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -5%</dd></div>  </dl>
+  <div class="text"><p>Trusted to sleep outside the chantry.</p></div>
+</article>
+<article class="entry" id="pain-tolerance">
+  
+  <h3>Pain Tolerance<a class="anchor" href="#pain-tolerance" aria-label="Link to Pain Tolerance">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Pain x0.8</dd></div>  </dl>
+  <div class="text"><p>Shuts off its nerves.</p></div>
+</article>
+<article class="entry" id="patagia">
+  
+  <h3>Patagia<a class="anchor" href="#patagia" aria-label="Link to Patagia">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div>  </dl>
+  <div class="text"><p>Leathery flaps let it glide to a spot in sight, up to twelve cells away.</p></div>
+</article>
+<article class="entry" id="personal-masquerade">
+  
+  <h3>Personal Masquerade<a class="anchor" href="#personal-masquerade" aria-label="Link to Personal Masquerade">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Caitiff.html">Caitiff</a></dd></div><div><dt>Effects</dt><dd>Social impact +15%</dd></div>  </dl>
+  <div class="text"><p>Has other vampires believing it has a clan.</p></div>
+</article>
+<article class="entry" id="piscine">
+  
+  <h3>Piscine<a class="anchor" href="#piscine" aria-label="Link to Piscine">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Move speed x2</dd></div>  </dl>
+  <div class="text"><p>At home in water, even sewage. Twice as fast in water.</p></div>
+</article>
+<article class="entry" id="precocious">
+  
+  <h3>Precocious<a class="anchor" href="#precocious" aria-label="Link to Precocious">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +30%</dd></div>  </dl>
+  <div class="text"><p>Learns fast.</p></div>
+</article>
+<article class="entry" id="promethean-clay">
+  
+  <h3>Promethean Clay<a class="anchor" href="#promethean-clay" aria-label="Link to Promethean Clay">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Incoming damage x0.85</dd></div>  </dl>
+  <div class="text"><p>Its flesh changes almost before it asks.</p></div>
+</article>
+<article class="entry" id="prophetic-dreams">
+  
+  <h3>Prophetic Dreams<a class="anchor" href="#prophetic-dreams" aria-label="Link to Prophetic Dreams">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Research speed +10%, Psychic sensitivity +10%</dd></div>  </dl>
+  <div class="text"><p>Some of its day dreams come true. Now and then a dream warns it of the next threat, and that day’s rest gives back no Willpower.</p></div>
+</article>
+<article class="entry" id="quartermaster">
+  
+  <h3>Quartermaster<a class="anchor" href="#quartermaster" aria-label="Link to Quartermaster">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Trade prices +10%</dd></div>  </dl>
+  <div class="text"><p>Runs a chantry’s stores.</p></div>
+</article>
+<article class="entry" id="rugged-bad-looks">
+  
+  <h3>Rugged Bad Looks<a class="anchor" href="#rugged-bad-looks" aria-label="Link to Rugged Bad Looks">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Social impact +25%</dd></div>  </dl>
+  <div class="text"><p>Hideous, but might pass for human in the right light.</p></div>
+</article>
+<article class="entry" id="sanguine-incongruity">
+  
+  <h3>Sanguine Incongruity<a class="anchor" href="#sanguine-incongruity" aria-label="Link to Sanguine Incongruity">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Giovanni.html">Giovanni</a></dd></div><div><dt>Effects</dt><dd>Social impact +15%</dd></div>  </dl>
+  <div class="text"><p>Doesn’t carry the Giovanni’s painful Kiss.</p></div>
+</article>
+<article class="entry" id="scholar-of-others">
+  
+  <h3>Scholar of Others<a class="anchor" href="#scholar-of-others" aria-label="Link to Scholar of Others">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +10%</dd></div>  </dl>
+  <div class="text"><p>Has studied a kind of creature that isn’t Kindred.</p></div>
+</article>
+<article class="entry" id="setite-initiate">
+  
+  <h3>Setite Initiate<a class="anchor" href="#setite-initiate" aria-label="Link to Setite Initiate">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact +20%, Learning speed +10%</dd></div>  </dl>
+  <div class="text"><p>Joined the Followers of Set from another clan, with the cult’s contacts behind it.</p></div>
+</article>
+<article class="entry" id="skald">
+  
+  <h3>Skald<a class="anchor" href="#skald" aria-label="Link to Skald">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Gangrel.html">Gangrel</a></dd></div><div><dt>Effects</dt><dd>Learning speed +15%</dd></div>  </dl>
+  <div class="text"><p>Remembers oral histories word for word.</p></div>
+</article>
+<article class="entry" id="sleep-unseen">
+  
+  <h3>Sleep Unseen<a class="anchor" href="#sleep-unseen" aria-label="Link to Sleep Unseen">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Hunting stealth +10%</dd></div>  </dl>
+  <div class="text"><p>Keeps Obfuscate up while it sleeps. Lying down for the day, it spends a point of blood and stays hidden.</p></div>
+</article>
+<article class="entry" id="slimy">
+  
+  <h3>Slimy<a class="anchor" href="#slimy" aria-label="Link to Slimy">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Melee dodge +2</dd></div>  </dl>
+  <div class="text"><p>Secretes a slippery ooze. Hard to hold.</p></div>
+</article>
+<article class="entry" id="slowed-degeneration">
+  
+  <h3>Slowed Degeneration<a class="anchor" href="#slowed-degeneration" aria-label="Link to Slowed Degeneration">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Toreador.html">Toreador</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold -15%</dd></div>  </dl>
+  <div class="text"><p>Humanity comes hard to lose. Two more dice on every degeneration roll while on Humanity.</p></div>
+</article>
+<article class="entry" id="spirit-mentor">
+  
+  <h3>Spirit Mentor<a class="anchor" href="#spirit-mentor" aria-label="Link to Spirit Mentor">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +20%</dd></div>  </dl>
+  <div class="text"><p>A ghostly teacher looks out for it. Every few days it can ask for a lesson, a warning of what comes next or a die on every roll for a night.</p></div>
+</article>
+<article class="entry" id="thousand-meter-killer">
+  
+  <h3>Thousand Meter Killer<a class="anchor" href="#thousand-meter-killer" aria-label="Link to Thousand Meter Killer">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Assamite.html">Assamite</a></dd></div><div><dt>Effects</dt><dd>Shooting accuracy +10</dd></div>  </dl>
+  <div class="text"><p>A sniper of the Assassin’s Club. Shoots more accurately.</p></div>
+</article>
+<article class="entry" id="time-sense">
+  
+  <h3>Time Sense<a class="anchor" href="#time-sense" aria-label="Link to Time Sense">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Global work speed x1.03</dd></div>  </dl>
+  <div class="text"><p>Always knows the hour, to the minute.</p></div>
+</article>
+<article class="entry" id="totemic-change">
+  
+  <h3>Totemic Change<a class="anchor" href="#totemic-change" aria-label="Link to Totemic Change">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Gangrel.html">Gangrel</a></dd></div><div><dt>Effects</dt><dd>Move speed +0.3 c/s, Melee damage x1.1</dd></div>  </dl>
+  <div class="text"><p>Its animal shapes are flexible. Shape of the Wolf can take the form of a bear, a panther or a boar as well.</p></div>
+</article>
+<article class="entry" id="tough-hide">
+  
+  <h3>Tough Hide<a class="anchor" href="#tough-hide" aria-label="Link to Tough Hide">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Sharp armour +10%, Blunt armour +10%</dd></div>  </dl>
+  <div class="text"><p>Skin like a rhino’s.</p></div>
+</article>
+<article class="entry" id="true-love">
+  
+  <h3>True Love<a class="anchor" href="#true-love" aria-label="Link to True Love">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold -10%</dd></div>  </dl>
+  <div class="text"><p>Someone mortal loves it. While they live, every Willpower roll gets a success no 1 can take away. Losing them is the worst thing that could happen.</p></div>
+</article>
+<article class="entry" id="tunnel-rat">
+  
+  <h3>Tunnel Rat<a class="anchor" href="#tunnel-rat" aria-label="Link to Tunnel Rat">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Melee dodge +6, Move speed x1.3</dd></div>  </dl>
+  <div class="text"><p>Knows every way under the ground. Faster under thick rock and in places below ground.</p></div>
+</article>
+<article class="entry" id="unbondable">
+  
+  <h3>Unbondable<a class="anchor" href="#unbondable" aria-label="Link to Unbondable">#</a></h3>
+  <div class="text"><p>No blood bond will ever take hold of it.</p></div>
+</article>
+<article class="entry" id="useful-knowledge">
+  
+  <h3>Useful Knowledge<a class="anchor" href="#useful-knowledge" aria-label="Link to Useful Knowledge">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Learning speed +10%</dd></div>  </dl>
+  <div class="text"><p>Knows something worth knowing, and learns faster for it.</p></div>
+</article>
+<article class="entry" id="vaishya">
+  
+  <h3>Vaishya<a class="anchor" href="#vaishya" aria-label="Link to Vaishya">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Trade prices +5%</dd></div>  </dl>
+  <div class="text"><p>A trader by birth.</p></div>
+</article>
+</div>
+
+<div class="entries plain" data-count="102">
+<article class="entry" id="addiction">
+  
+  <h3>Addiction<a class="anchor" href="#addiction" aria-label="Link to Addiction">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +8%</dd></div>  </dl>
+  <div class="text"><p>Needs a drug it can only get through its vessels’ blood. A drugged vessel is a fix. After a day without one, a clean meal tests it for frenzy.</p></div>
+</article>
+<article class="entry" id="ancestral-soil-dependence">
+  
+  <h3>Ancestral Soil Dependence<a class="anchor" href="#ancestral-soil-dependence" aria-label="Link to Ancestral Soil Dependence">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Must also sleep with soil from its line’s homeland, a friendly town far away. It set out with one sack of it. Without both soils, its rolls weaken as a Tzimisce’s do.</p></div>
+</article>
+<article class="entry" id="anosmia">
+  
+  <h3>Anosmia<a class="anchor" href="#anosmia" aria-label="Link to Anosmia">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Shooting accuracy -3</dd></div>  </dl>
+  <div class="text"><p>Has no smell or taste left.</p></div>
+</article>
+<article class="entry" id="arcane-curse">
+  
+  <h3>Arcane Curse<a class="anchor" href="#arcane-curse" aria-label="Link to Arcane Curse">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%, Psychic sensitivity +20%</dd></div>  </dl>
+  <div class="text"><p>A magical curse, from its studies or someone else’s.</p></div>
+</article>
+<article class="entry" id="aura-of-the-typhon">
+  
+  <h3>Aura of the Typhon<a class="anchor" href="#aura-of-the-typhon" aria-label="Link to Aura of the Typhon">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%, Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>Something in its essence draws Lupines. Every few weeks werewolves, or maddened wolves, come for it.</p></div>
+</article>
+<article class="entry" id="bad-sight">
+  
+  <h3>Bad Sight<a class="anchor" href="#bad-sight" aria-label="Link to Bad Sight">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sight -20%</dd></div>  </dl>
+  <div class="text"><p>Sees poorly, near or far.</p></div>
+</article>
+<article class="entry" id="beacon-of-the-unholy">
+  
+  <h3>Beacon of the Unholy<a class="anchor" href="#beacon-of-the-unholy" aria-label="Link to Beacon of the Unholy">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>The devout can tell what it is. Anyone with True Faith or a religious office who sees it knows it for a vampire and thinks less of it.</p></div>
+</article>
+<article class="entry" id="bestial">
+  
+  <h3>Bestial<a class="anchor" href="#bestial" aria-label="Link to Bestial">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>Closer to the animals than to people.</p></div>
+</article>
+<article class="entry" id="betrayers-mark">
+  
+  <h3>Betrayer&#39;s Mark<a class="anchor" href="#betrayers-mark" aria-label="Link to Betrayer&#39;s Mark">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>Loyal, but branded with the antitribu mark.</p></div>
+</article>
+<article class="entry" id="blind">
+  
+  <h3>Blind<a class="anchor" href="#blind" aria-label="Link to Blind">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sight max 0%</dd></div>  </dl>
+  <div class="text"><p>Can’t see.</p></div>
+</article>
+<article class="entry" id="bound-to-the-clan">
+  
+  <h3>Bound to the Clan<a class="anchor" href="#bound-to-the-clan" aria-label="Link to Bound to the Clan">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Social impact -10%, Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Fully blood bound to Clan Tremere. Attacking any Tremere takes the same fight of will a thrall has, and no one else’s blood can bind it.</p></div>
+</article>
+<article class="entry" id="broken-antitribu">
+  
+  <h3>Broken Antitribu<a class="anchor" href="#broken-antitribu" aria-label="Link to Broken Antitribu">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Assamite.html">Assamite</a></dd></div><div><dt>Effects</dt><dd>Social impact -20%</dd></div>  </dl>
+  <div class="text"><p>An Assamite who still bears the Tremere curse and has pledged to the Sabbat anyway.</p></div>
+</article>
+<article class="entry" id="bulimia">
+  
+  <h3>Bulimia<a class="anchor" href="#bulimia" aria-label="Link to Bulimia">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Caitiff.html">Caitiff</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +10%, Moving -5%</dd></div>  </dl>
+  <div class="text"><p>Blood makes it sick, and it needs blood. After a calm feeding it rolls Stamina at 8, or brings the fresh blood back up.</p></div>
+</article>
+<article class="entry" id="chandala">
+  
+  <h3>Chandala<a class="anchor" href="#chandala" aria-label="Link to Chandala">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Social impact -5%</dd></div>  </dl>
+  <div class="text"><p>Of the lowest jati, and treated that way.</p></div>
+</article>
+<article class="entry" id="cloistered">
+  
+  <h3>Cloistered<a class="anchor" href="#cloistered" aria-label="Link to Cloistered">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div><div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Has seen little outside the chantry.</p></div>
+</article>
+<article class="entry" id="cold-breeze">
+  
+  <h3>Cold Breeze<a class="anchor" href="#cold-breeze" aria-label="Link to Cold Breeze">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -5%</dd></div>  </dl>
+  <div class="text"><p>A chill follows it from room to room and cools the air around it.</p></div>
+</article>
+<article class="entry" id="consumption">
+  
+  <h3>Consumption<a class="anchor" href="#consumption" aria-label="Link to Consumption">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Incoming damage x1.15, Moving -15%</dd></div>  </dl>
+  <div class="text"><p>Something inside is eating it.</p></div>
+</article>
+<article class="entry" id="contagious">
+  
+  <h3>Contagious<a class="anchor" href="#contagious" aria-label="Link to Contagious">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Social impact -25%, Food poison chance +10%</dd></div>  </dl>
+  <div class="text"><p>Full of noxious spores. Mortals it feeds on, and one mortal near it each day, roll Stamina at 9 or come down with the flu.</p></div>
+</article>
+<article class="entry" id="dark-fate">
+  
+  <h3>Dark Fate<a class="anchor" href="#dark-fate" aria-label="Link to Dark Fate">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +12%</dd></div>  </dl>
+  <div class="text"><p>It knows it will end badly, and soon.</p></div>
+</article>
+<article class="entry" id="dead-inside">
+  
+  <h3>Dead Inside<a class="anchor" href="#dead-inside" aria-label="Link to Dead Inside">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +12%</dd></div>  </dl>
+  <div class="text"><p>Feels nothing but pain and numbness.</p></div>
+</article>
+<article class="entry" id="deaf">
+  
+  <h3>Deaf<a class="anchor" href="#deaf" aria-label="Link to Deaf">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Hearing max 0%</dd></div>  </dl>
+  <div class="text"><p>Can’t hear anything.</p></div>
+</article>
+<article class="entry" id="deathsight">
+  
+  <h3>Deathsight<a class="anchor" href="#deathsight" aria-label="Link to Deathsight">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -10%, Sight -10%</dd></div>  </dl>
+  <div class="text"><p>Sees rot and death in everything.</p></div>
+</article>
+<article class="entry" id="deep-sleeper">
+  
+  <h3>Deep Sleeper<a class="anchor" href="#deep-sleeper" aria-label="Link to Deep Sleeper">#</a></h3>
+  <div class="text"><p>Sleeps like the dead it is. Woken by day, it stays slow and heavy a step longer than others.</p></div>
+</article>
+<article class="entry" id="deformity">
+  
+  <h3>Deformity<a class="anchor" href="#deformity" aria-label="Link to Deformity">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Beauty -1, Moving -10%</dd></div>  </dl>
+  <div class="text"><p>A misshapen body that slows it and turns heads.</p></div>
+</article>
+<article class="entry" id="disease-carrier">
+  
+  <h3>Disease Carrier<a class="anchor" href="#disease-carrier" aria-label="Link to Disease Carrier">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -15%, Food poison chance +5%</dd></div>  </dl>
+  <div class="text"><p>Carries a sickness in its blood. Its vessels can catch it. Each dusk the sickness takes a point of blood, or leaves it sickly for a night, and vampires who drink from it can become carriers too.</p></div>
+</article>
+<article class="entry" id="disfigured">
+  
+  <h3>Disfigured<a class="anchor" href="#disfigured" aria-label="Link to Disfigured">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Beauty -1</dd></div>  </dl>
+  <div class="text"><p>A disfigurement that nobody forgets.</p></div>
+</article>
+<article class="entry" id="dulled-bite">
+  
+  <h3>Dulled Bite<a class="anchor" href="#dulled-bite" aria-label="Link to Dulled Bite">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee damage x0.95</dd></div>  </dl>
+  <div class="text"><p>Weak fangs. Feeding tears at the vessel more than it should, and the bite does less in a fight.</p></div>
+</article>
+<article class="entry" id="eerie-presence">
+  
+  <h3>Eerie Presence<a class="anchor" href="#eerie-presence" aria-label="Link to Eerie Presence">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Mortals feel something wrong about it.</p></div>
+</article>
+<article class="entry" id="enemy-brood">
+  
+  <h3>Enemy Brood<a class="anchor" href="#enemy-brood" aria-label="Link to Enemy Brood">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%</dd></div>  </dl>
+  <div class="text"><p>Another brood of Nosferatu hunts it. Every few weeks they raid the colony, and they go for it first.</p></div>
+</article>
+<article class="entry" id="faceless">
+  
+  <h3>Faceless<a class="anchor" href="#faceless" aria-label="Link to Faceless">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>The face changes at dusk. On a d10, 1 leaves it alone, 2 or 3 changes the hair, 4 to 8 makes it a stranger’s for the night and 9 or 10 makes it inhuman.</p></div>
+</article>
+<article class="entry" id="fangless">
+  
+  <h3>Fangless<a class="anchor" href="#fangless" aria-label="Link to Fangless">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Caitiff.html">Caitiff</a></dd></div><div><dt>Effects</dt><dd>Melee damage x0.95</dd></div>  </dl>
+  <div class="text"><p>Never grew fangs. It can feed only from an open wound, or with a blade to make one, and has no bite in a fight.</p></div>
+</article>
+<article class="entry" id="flawed-reality">
+  
+  <h3>Flawed Reality<a class="anchor" href="#flawed-reality" aria-label="Link to Flawed Reality">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Social impact -5%</dd></div>  </dl>
+  <div class="text"><p>Its illusions always have a seam. They are two harder to hold and easier to see through.</p></div>
+</article>
+<article class="entry" id="flesh-of-the-corpse">
+  
+  <h3>Flesh of the Corpse<a class="anchor" href="#flesh-of-the-corpse" aria-label="Link to Flesh of the Corpse">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Beauty -2, Incoming damage x1.2</dd></div>  </dl>
+  <div class="text"><p>Dead flesh that stays dead. It takes damage like any corpse and looks like one.</p></div>
+</article>
+<article class="entry" id="forked-tongue">
+  
+  <h3>Forked Tongue<a class="anchor" href="#forked-tongue" aria-label="Link to Forked Tongue">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>A forked, flickering tongue, hard to hide.</p></div>
+</article>
+<article class="entry" id="glowing-eyes">
+  
+  <h3>Glowing Eyes<a class="anchor" href="#glowing-eyes" aria-label="Link to Glowing Eyes">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Beauty -1, Hunting stealth -20%</dd></div>  </dl>
+  <div class="text"><p>Eyes that shine in the dark. Darkness never hides it from witnesses.</p></div>
+</article>
+<article class="entry" id="grip-of-the-damned">
+  
+  <h3>Grip of the Damned<a class="anchor" href="#grip-of-the-damned" aria-label="Link to Grip of the Damned">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -20%</dd></div>  </dl>
+  <div class="text"><p>Its embrace is cold and terrible. Nobody wants it near.</p></div>
+</article>
+<article class="entry" id="guilt-wracked">
+  
+  <h3>Guilt-Wracked<a class="anchor" href="#guilt-wracked" aria-label="Link to Guilt-Wracked">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +12%</dd></div>  </dl>
+  <div class="text"><p>Everything it has done weighs on it.</p></div>
+</article>
+<article class="entry" id="hard-of-hearing">
+  
+  <h3>Hard of Hearing<a class="anchor" href="#hard-of-hearing" aria-label="Link to Hard of Hearing">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Hearing -25%</dd></div>  </dl>
+  <div class="text"><p>Doesn’t hear well.</p></div>
+</article>
+<article class="entry" id="haunted">
+  
+  <h3>Haunted<a class="anchor" href="#haunted" aria-label="Link to Haunted">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +8%</dd></div>  </dl>
+  <div class="text"><p>A ghost won’t leave it alone. Some nights it haunts its sleep, and now and then it spoils a meal and wakes the vessel.</p></div>
+</article>
+<article class="entry" id="heartless">
+  
+  <h3>Heartless<a class="anchor" href="#heartless" aria-label="Link to Heartless">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +12%</dd></div>  </dl>
+  <div class="text"><p>Its heart lies somewhere else. A stake through the chest does nothing, but every Willpower roll is one harder.</p></div>
+</article>
+<article class="entry" id="ignorance">
+  
+  <h3>Ignorance<a class="anchor" href="#ignorance" aria-label="Link to Ignorance">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Caitiff.html">Caitiff</a></dd></div><div><dt>Effects</dt><dd>Learning speed -10%</dd></div>  </dl>
+  <div class="text"><p>Its sire left it knowing nothing.</p></div>
+</article>
+<article class="entry" id="impatient">
+  
+  <h3>Impatient<a class="anchor" href="#impatient" aria-label="Link to Impatient">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +3%</dd></div>  </dl>
+  <div class="text"><p>Hates waiting.</p></div>
+</article>
+<article class="entry" id="inbred">
+  
+  <h3>Inbred<a class="anchor" href="#inbred" aria-label="Link to Inbred">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Giovanni.html">Giovanni</a></dd></div><div><dt>Effects</dt><dd>Beauty -1, Learning speed -10%</dd></div>  </dl>
+  <div class="text"><p>Generations of cousins marrying left their mark.</p></div>
+</article>
+<article class="entry" id="incoherent">
+  
+  <h3>Incoherent<a class="anchor" href="#incoherent" aria-label="Link to Incoherent">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Social impact -20%, Talking max 10%</dd></div>  </dl>
+  <div class="text"><p>Can’t speak so anyone understands.</p></div>
+</article>
+<article class="entry" id="infectious">
+  
+  <h3>Infectious<a class="anchor" href="#infectious" aria-label="Link to Infectious">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>Madness clings to it, and people can feel it.</p></div>
+</article>
+<article class="entry" id="infectious-bite">
+  
+  <h3>Infectious Bite<a class="anchor" href="#infectious-bite" aria-label="Link to Infectious Bite">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Tend quality -5%</dd></div>  </dl>
+  <div class="text"><p>It can’t lick the wound closed. Every feeding leaves fang marks, and one in five of them festers.</p></div>
+</article>
+<article class="entry" id="infertile-vitae">
+  
+  <h3>Infertile Vitae<a class="anchor" href="#infertile-vitae" aria-label="Link to Infertile Vitae">#</a></h3>
+  <div class="text"><p>Something went wrong at its own Embrace. Anyone it tries to Embrace simply dies. Its blood still makes ghouls and blood bonds.</p></div>
+</article>
+<article class="entry" id="insubordinate">
+  
+  <h3>Insubordinate<a class="anchor" href="#insubordinate" aria-label="Link to Insubordinate">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%, Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Does the opposite of what it’s told, on principle.</p></div>
+</article>
+<article class="entry" id="lame">
+  
+  <h3>Lame<a class="anchor" href="#lame" aria-label="Link to Lame">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Moving -25%</dd></div>  </dl>
+  <div class="text"><p>A bad leg. Walks slowly and fights badly on its feet.</p></div>
+</article>
+<article class="entry" id="laughingstock">
+  
+  <h3>Laughingstock<a class="anchor" href="#laughingstock" aria-label="Link to Laughingstock">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -30%</dd></div>  </dl>
+  <div class="text"><p>Nobody takes it seriously, or ever will.</p></div>
+</article>
+<article class="entry" id="lazy">
+  
+  <h3>Lazy<a class="anchor" href="#lazy" aria-label="Link to Lazy">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Global work speed x0.85</dd></div>  </dl>
+  <div class="text"><p>Does as little as it can get away with.</p></div>
+</article>
+<article class="entry" id="light-sensitive">
+  
+  <h3>Light-Sensitive<a class="anchor" href="#light-sensitive" aria-label="Link to Light-Sensitive">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sight -20%</dd></div>  </dl>
+  <div class="text"><p>Even a lamp hurts. Bright light and moonlight half full or more dazzle it, sunlight burns twice as hard, and a full moon in the open burns a little every hour.</p></div>
+</article>
+<article class="entry" id="lord-of-the-flies">
+  
+  <h3>Lord of the Flies<a class="anchor" href="#lord-of-the-flies" aria-label="Link to Lord of the Flies">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -10%, Beauty -1</dd></div>  </dl>
+  <div class="text"><p>Flies follow it everywhere.</p></div>
+</article>
+<article class="entry" id="lost-svadharma">
+  
+  <h3>Lost Svadharma<a class="anchor" href="#lost-svadharma" aria-label="Link to Lost Svadharma">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%</dd></div>  </dl>
+  <div class="text"><p>Failed its destiny, and it won’t come again.</p></div>
+</article>
+<article class="entry" id="lunacy">
+  
+  <h3>Lunacy<a class="anchor" href="#lunacy" aria-label="Link to Lunacy">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>The moon pulls at its mind. Frenzy is one harder to resist under a crescent, two under a half or gibbous moon and three under a full one.</p></div>
+</article>
+<article class="entry" id="mage-blood">
+  
+  <h3>Mage Blood<a class="anchor" href="#mage-blood" aria-label="Link to Mage Blood">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div>  </dl>
+  <div class="text"><p>Blood so tied to magic that it can learn no Discipline but blood sorcery: Thaumaturgy, Necromancy, Koldunic Sorcery or Abyss Mysticism.</p></div>
+</article>
+<article class="entry" id="member-of-the-pack">
+  
+  <h3>Member of the Pack<a class="anchor" href="#member-of-the-pack" aria-label="Link to Member of the Pack">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Gangrel.html">Gangrel</a></dd></div><div><dt>Effects</dt><dd>Tame chance -30%, Train chance -30%</dd></div>  </dl>
+  <div class="text"><p>Only one kind of beast will listen to it. Its Animalism reaches no other animal.</p></div>
+</article>
+<article class="entry" id="monstrous">
+  
+  <h3>Monstrous<a class="anchor" href="#monstrous" aria-label="Link to Monstrous">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Beauty -2, Social impact -20%</dd></div>  </dl>
+  <div class="text"><p>Plainly not human.</p></div>
+</article>
+<article class="entry" id="multiple-curses">
+  
+  <h3>Multiple Curses<a class="anchor" href="#multiple-curses" aria-label="Link to Multiple Curses">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Assamite.html">Assamite</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%, Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Carries a second Assamite curse.</p></div>
+</article>
+<article class="entry" id="mute">
+  
+  <h3>Mute<a class="anchor" href="#mute" aria-label="Link to Mute">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Talking max 0%</dd></div>  </dl>
+  <div class="text"><p>Can’t speak.</p></div>
+</article>
+<article class="entry" id="nightmares">
+  
+  <h3>Nightmares<a class="anchor" href="#nightmares" aria-label="Link to Nightmares">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +3%</dd></div>  </dl>
+  <div class="text"><p>Bad dreams every day. It wakes tired of itself.</p></div>
+</article>
+<article class="entry" id="oathbreaker">
+  
+  <h3>Oathbreaker<a class="anchor" href="#oathbreaker" aria-label="Link to Oathbreaker">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ravnos.html">Ravnos</a></dd></div><div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Broke its word, and other Ravnos know.</p></div>
+</article>
+<article class="entry" id="obvious-predator">
+  
+  <h3>Obvious Predator<a class="anchor" href="#obvious-predator" aria-label="Link to Obvious Predator">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Brujah.html">Brujah</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>The rage shows, and mortals fear it on sight.</p></div>
+</article>
+<article class="entry" id="one-eye">
+  
+  <h3>One Eye<a class="anchor" href="#one-eye" aria-label="Link to One Eye">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Shooting accuracy -5, Sight -25%</dd></div>  </dl>
+  <div class="text"><p>Has only one working eye.</p></div>
+</article>
+<article class="entry" id="open-wound">
+  
+  <h3>Open Wound<a class="anchor" href="#open-wound" aria-label="Link to Open Wound">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Filth rate +2, Blood pumping -5%</dd></div>  </dl>
+  <div class="text"><p>A wound that never closes, leaking blood.</p></div>
+</article>
+<article class="entry" id="outcast">
+  
+  <h3>Outcast<a class="anchor" href="#outcast" aria-label="Link to Outcast">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Assamite.html">Assamite</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>Rejected by its caste, and worse with people for it.</p></div>
+</article>
+<article class="entry" id="overstimulated">
+  
+  <h3>Overstimulated<a class="anchor" href="#overstimulated" aria-label="Link to Overstimulated">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Global work speed x0.9</dd></div>  </dl>
+  <div class="text"><p>Notices everything, and is easily distracted.</p></div>
+</article>
+<article class="entry" id="paper-trail">
+  
+  <h3>Paper Trail<a class="anchor" href="#paper-trail" aria-label="Link to Paper Trail">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Asylum or prison records that won’t go away.</p></div>
+</article>
+<article class="entry" id="parasitic-infestation">
+  
+  <h3>Parasitic Infestation<a class="anchor" href="#parasitic-infestation" aria-label="Link to Parasitic Infestation">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +5%, Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Crawling with ticks and leeches.</p></div>
+</article>
+<article class="entry" id="permanent-fangs">
+  
+  <h3>Permanent Fangs<a class="anchor" href="#permanent-fangs" aria-label="Link to Permanent Fangs">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Beauty -1, Social impact -5%</dd></div>  </dl>
+  <div class="text"><p>The fangs never go back in.</p></div>
+</article>
+<article class="entry" id="permanent-wound">
+  
+  <h3>Permanent Wound<a class="anchor" href="#permanent-wound" aria-label="Link to Permanent Wound">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Moving -10%, Manipulation -10%</dd></div>  </dl>
+  <div class="text"><p>Rises each night with the same wound, and carries it all night.</p></div>
+</article>
+<article class="entry" id="phobia">
+  
+  <h3>Phobia<a class="anchor" href="#phobia" aria-label="Link to Phobia">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Terrified of one kind of small animal. Seeing one nearby takes a Courage roll at 7, or it runs.</p></div>
+</article>
+<article class="entry" id="prey-exclusion">
+  
+  <h3>Prey Exclusion<a class="anchor" href="#prey-exclusion" aria-label="Link to Prey Exclusion">#</a></h3>
+  <div class="text"><p>Refuses to feed on one kind of person, picked at the Embrace. A frenzy doesn’t care.</p></div>
+</article>
+<article class="entry" id="privacy-obsession">
+  
+  <h3>Privacy Obsession<a class="anchor" href="#privacy-obsession" aria-label="Link to Privacy Obsession">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%</dd></div>  </dl>
+  <div class="text"><p>Can barely cross a threshold uninvited. Entering someone else’s bedroom takes a Willpower roll at 6, or it leaves. Someone else in its own room tests it for frenzy at 7.</p></div>
+</article>
+<article class="entry" id="private-life">
+  
+  <h3>Private Life<a class="anchor" href="#private-life" aria-label="Link to Private Life">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Toreador.html">Toreador</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%</dd></div>  </dl>
+  <div class="text"><p>Keeps a whole second life, and the secret wears on it.</p></div>
+</article>
+<article class="entry" id="putrescent">
+  
+  <h3>Putrescent<a class="anchor" href="#putrescent" aria-label="Link to Putrescent">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Incoming damage x1.2</dd></div>  </dl>
+  <div class="text"><p>Slowly rotting and fragile.</p></div>
+</article>
+<article class="entry" id="rat-in-a-cage">
+  
+  <h3>Rat in a Cage<a class="anchor" href="#rat-in-a-cage" aria-label="Link to Rat in a Cage">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Gangrel.html">Gangrel</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Penned in, it panics. Every roll is two harder while it’s a prisoner, staked or in a room of nine cells or fewer.</p></div>
+</article>
+<article class="entry" id="repelled-by-crosses">
+  
+  <h3>Repelled by Crosses<a class="anchor" href="#repelled-by-crosses" aria-label="Link to Repelled by Crosses">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Holy symbols drive it back. A cross, a mortal faith’s altar or a carried holy symbol in sight takes a Willpower roll at 9, or it flees. A botch burns it.</p></div>
+</article>
+<article class="entry" id="repulsed-by-garlic">
+  
+  <h3>Repulsed by Garlic<a class="anchor" href="#repulsed-by-garlic" aria-label="Link to Repulsed by Garlic">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +2%</dd></div>  </dl>
+  <div class="text"><p>The smell drives it out. Garlic, or the seasoning of a fine meal, in sight takes a Willpower roll at 7, or it leaves the room.</p></div>
+</article>
+<article class="entry" id="scales">
+  
+  <h3>Scales<a class="anchor" href="#scales" aria-label="Link to Scales">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Beauty -1, Sharp armour +5%</dd></div>  </dl>
+  <div class="text"><p>Set marked it with a patch of scales.</p></div>
+</article>
+<article class="entry" id="shadow-walker">
+  
+  <h3>Shadow Walker<a class="anchor" href="#shadow-walker" aria-label="Link to Shadow Walker">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Giovanni.html">Giovanni</a></dd></div><div><dt>Effects</dt><dd>Social impact -20%, Manipulation -20%</dd></div>  </dl>
+  <div class="text"><p>Half in the Shadowlands. It struggles to touch the living world.</p></div>
+</article>
+<article class="entry" id="short-fuse">
+  
+  <h3>Short Fuse<a class="anchor" href="#short-fuse" aria-label="Link to Short Fuse">#</a></h3>
+  <div class="text"><p>Easily angered. Frenzy is two harder to resist.</p></div>
+</article>
+<article class="entry" id="shy">
+  
+  <h3>Shy<a class="anchor" href="#shy" aria-label="Link to Shy">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Hates being looked at.</p></div>
+</article>
+<article class="entry" id="slow-healing">
+  
+  <h3>Slow Healing<a class="anchor" href="#slow-healing" aria-label="Link to Slow Healing">#</a></h3>
+  <div class="text"><p>Wounds close grudgingly. Healing with blood costs twice as much.</p></div>
+</article>
+<article class="entry" id="smell-of-the-grave">
+  
+  <h3>Smell of the Grave<a class="anchor" href="#smell-of-the-grave" aria-label="Link to Smell of the Grave">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact x0.85</dd></div>  </dl>
+  <div class="text"><p>Smells of damp earth, always. People keep their distance.</p></div>
+</article>
+<article class="entry" id="soft-hearted">
+  
+  <h3>Soft-Hearted<a class="anchor" href="#soft-hearted" aria-label="Link to Soft-Hearted">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +3%</dd></div>  </dl>
+  <div class="text"><p>Can’t stand to see suffering.</p></div>
+</article>
+<article class="entry" id="speech-impediment">
+  
+  <h3>Speech Impediment<a class="anchor" href="#speech-impediment" aria-label="Link to Speech Impediment">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Talking -20%</dd></div>  </dl>
+  <div class="text"><p>Trouble getting words out.</p></div>
+</article>
+<article class="entry" id="stench">
+  
+  <h3>Stench<a class="anchor" href="#stench" aria-label="Link to Stench">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Nosferatu.html">Nosferatu</a></dd></div><div><dt>Effects</dt><dd>Social impact -5%, Hunting stealth -20%</dd></div>  </dl>
+  <div class="text"><p>Stinks so badly even Nosferatu keep away.</p></div>
+</article>
+<article class="entry" id="stigmata">
+  
+  <h3>Stigmata<a class="anchor" href="#stigmata" aria-label="Link to Stigmata">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Malkavian.html">Malkavian</a></dd></div><div><dt>Effects</dt><dd>Filth rate +2, Blood pumping -5%</dd></div>  </dl>
+  <div class="text"><p>Phantom wounds that seep blood.</p></div>
+</article>
+<article class="entry" id="territorial">
+  
+  <h3>Territorial<a class="anchor" href="#territorial" aria-label="Link to Territorial">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Social impact -10%</dd></div>  </dl>
+  <div class="text"><p>Can’t stand strangers in its space. An uninvited vampire seen at home tests it for frenzy at 7, once a day.</p></div>
+</article>
+<article class="entry" id="thaumaturgically-inept">
+  
+  <h3>Thaumaturgically Inept<a class="anchor" href="#thaumaturgically-inept" aria-label="Link to Thaumaturgically Inept">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tremere.html">Tremere</a></dd></div>  </dl>
+  <div class="text"><p>Magic won’t work for it. It can never learn Thaumaturgy.</p></div>
+</article>
+<article class="entry" id="thin-blood">
+  
+  <h3>Thin Blood<a class="anchor" href="#thin-blood" aria-label="Link to Thin Blood">#</a></h3>
+  <div class="text"><p>Weak blood that goes nowhere. Every point spent on powers or healing costs two, the blood bonds no one who drinks it, and an Embrace takes only one time in five.</p></div>
+</article>
+<article class="entry" id="thirst-for-innocence">
+  
+  <h3>Thirst for Innocence<a class="anchor" href="#thirst-for-innocence" aria-label="Link to Thirst for Innocence">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Innocent blood calls to it. An adult mortal no vampire has fed on, seen nearby, tests it for frenzy at 6, once a night.</p></div>
+</article>
+<article class="entry" id="tortured-artist">
+  
+  <h3>Tortured Artist<a class="anchor" href="#tortured-artist" aria-label="Link to Tortured Artist">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Toreador.html">Toreador</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +3%</dd></div>  </dl>
+  <div class="text"><p>Nothing it makes is ever good enough.</p></div>
+</article>
+<article class="entry" id="touch-of-frost">
+  
+  <h3>Touch of Frost<a class="anchor" href="#touch-of-frost" aria-label="Link to Touch of Frost">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Plant work speed -20%</dd></div>  </dl>
+  <div class="text"><p>Plants wither where it stands, and those it feeds on are chilled.</p></div>
+</article>
+<article class="entry" id="unblinking">
+  
+  <h3>Unblinking<a class="anchor" href="#unblinking" aria-label="Link to Unblinking">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Tzimisce.html">Tzimisce</a></dd></div><div><dt>Effects</dt><dd>Social impact -5%</dd></div>  </dl>
+  <div class="text"><p>Its eyes never close.</p></div>
+</article>
+<article class="entry" id="uncommon-vitae-preference">
+  
+  <h3>Uncommon Vitae Preference<a class="anchor" href="#uncommon-vitae-preference" aria-label="Link to Uncommon Vitae Preference">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Ventrue.html">Ventrue</a></dd></div><div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Its taste is rare even for a Ventrue. Hunting trips are two harder for it, up to 9.</p></div>
+</article>
+<article class="entry" id="uncontrollable-night-sight">
+  
+  <h3>Uncontrollable Night Sight<a class="anchor" href="#uncontrollable-night-sight" aria-label="Link to Uncontrollable Night Sight">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Dark: Shooting accuracy +2, Melee hit +4; Dim: Sight -15%; Bright: Sight -45%</dd></div>  </dl>
+  <div class="text"><p>Sees in the dark as if it were day, and fights better there. Any light is close to blinding.</p></div>
+</article>
+<article class="entry" id="unproven">
+  
+  <h3>Unproven<a class="anchor" href="#unproven" aria-label="Link to Unproven">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Lasombra.html">Lasombra</a></dd></div><div><dt>Effects</dt><dd>Social impact -15%</dd></div>  </dl>
+  <div class="text"><p>Has yet to prove itself worthy of the name.</p></div>
+</article>
+<article class="entry" id="vengeful">
+  
+  <h3>Vengeful<a class="anchor" href="#vengeful" aria-label="Link to Vengeful">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>Can’t let a wrong go.</p></div>
+</article>
+<article class="entry" id="venomous-bite">
+  
+  <h3>Venomous Bite<a class="anchor" href="#venomous-bite" aria-label="Link to Venomous Bite">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd><a href="Clan-Followers-of-Set.html">Followers of Set</a></dd></div><div><dt>Effects</dt><dd>Melee damage x1.05</dd></div>  </dl>
+  <div class="text"><p>Venom glands in the mouth. Its bite in a fight is deadlier, and feeding is dangerous for mortals.</p></div>
+</article>
+<article class="entry" id="weak-willed">
+  
+  <h3>Weak-Willed<a class="anchor" href="#weak-willed" aria-label="Link to Weak-Willed">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Mental break threshold +8%, Social impact -5%</dd></div>  </dl>
+  <div class="text"><p>Gives in easily.</p></div>
+</article>
+</div>
+
+<h2 id="age">Age<a class="anchor" href="#age" aria-label="Link to Age">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Age, Years undead"><table class="cols-2"><thead><tr><th scope="col">Age</th><th scope="col">Years undead</th></tr></thead><tbody>
+<tr><td data-label="Age">Neonate</td><td data-label="Years undead">Under 50</td></tr>
+<tr><td data-label="Age">Ancilla</td><td data-label="Years undead">50 to 200</td></tr>
+<tr><td data-label="Age">Elder</td><td data-label="Years undead">Over 200</td></tr>
+</tbody></table></div>
+<p>
+A vampire Embraced in play stays a neonate for any normal game. Older vampires are met,
+recruited or dug up. The old sleep deeper by day and rise faster at court.</p>
+<h2 id="experience">Experience<a class="anchor" href="#experience" aria-label="Link to Experience">#</a></h2>
+<p>
+Kindred earn experience into a pool and spend it in the Kindred tab.</p>
+<p>
+<strong>Earning:</strong> a little each night, and more for ambitions, Path deeds, lessons, fights, missions,
+speeches and more. Every source is on the <a href="Experience.html">Experience</a> page. The rate is a mod
+setting.</p>
+<p>
+<strong>Spending:</strong></p>
+<div class="table" tabindex="0" role="region" aria-label="Table 5: What, Cost"><table class="cols-2"><thead><tr><th scope="col">What</th><th scope="col">Cost</th></tr></thead><tbody>
+<tr><td data-label="What">New Discipline</td><td data-label="Cost">10 (15 self-taught)</td></tr>
+<tr><td data-label="What">In-clan Discipline</td><td data-label="Cost">Current dots × 5</td></tr>
+<tr><td data-label="What">Out-of-clan Discipline</td><td data-label="Cost">Current × 7 (× 10 self-taught)</td></tr>
+<tr><td data-label="What">Any Discipline, Caitiff</td><td data-label="Cost">Current × 6</td></tr>
+<tr><td data-label="What">New sorcery path</td><td data-label="Cost">7 (5 for Tremere in good standing with the Pyramid)</td></tr>
+<tr><td data-label="What">Secondary sorcery path</td><td data-label="Cost">Current × 4 (× 3 for Tremere in good standing)</td></tr>
+<tr><td data-label="What">Attribute</td><td data-label="Cost">Current × 4</td></tr>
+<tr><td data-label="What">Occult</td><td data-label="Cost">3 new, then current × 2</td></tr>
+<tr><td data-label="What">Virtue</td><td data-label="Cost">Current × 2</td></tr>
+<tr><td data-label="What">Humanity or Path</td><td data-label="Cost">Current × 2</td></tr>
+<tr><td data-label="What">Willpower</td><td data-label="Cost">Current rating</td></tr>
+</tbody></table></div>
+<p>
+Out-of-clan Disciplines need a teacher, except Celerity, Fortitude and Potence, which can be
+self-taught. Three <a href="Experience.html#lessons">lessons</a> from a colony vampire who knows it open one.
+Settings: <strong>Any Discipline self-taught</strong> (default Off), <strong>Out-of-clan experience cost</strong> (default 1x,
+0.25x to 2x), and <strong>Caitiff learn their sire’s Disciplines easily</strong> (default On).</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Experience.html">Experience</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Paths-of-Enlightenment.html"><small>Previous</small>Humanity and the Paths</a><a rel="next" href="Experience.html"><small>Next</small>Experience</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#dice">Dice</a></li><li><a href="#attributes">Attributes</a></li><li><a href="#abilities">Abilities</a></li><li><a href="#virtues">Virtues</a></li><li><a href="#willpower">Willpower</a></li><li><a href="#merits-and-flaws">Merits and Flaws</a></li><li><a href="#age">Age</a></li><li><a href="#experience">Experience</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

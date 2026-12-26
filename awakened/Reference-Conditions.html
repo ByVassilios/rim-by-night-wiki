@@ -1,0 +1,3240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every condition · Awakened · The Rim by Night</title>
+<meta name="description" content="Every health condition, state and effect a pawn can carry, as shown on its Health tab.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/awakened/Reference-Conditions.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Every condition · Awakened · The Rim by Night">
+<meta property="og:description" content="Every health condition, state and effect a pawn can carry, as shown on its Health tab.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/awakened-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="awakened" style="--accent: #6670c8; --pale: #a9b1f3">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Awakened: pages</button>
+  <nav class="side" id="menu" aria-label="Awakened pages">
+  <a class="side-home" href="./">Awakened</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Awakened.html">Being Awakened</a>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Magic</summary>
+    <ul>
+      <li><a href="Spellcasting.html">Spellcasting</a>
+</li>
+      <li><a href="Hedge-Magic.html">Hedge magic</a>
+</li>
+      <li><a href="Places-and-Items.html">Places and items</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="The-Consilium.html">The Consilium</a>
+</li>
+      <li><a href="The-Sworn-Consilium.html">The sworn Consilium</a>
+</li>
+      <li><a href="Enemies.html">Enemies</a>
+</li>
+      <li><a href="Living-with-Others.html">Living with others</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Spells.html">Every spell</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html" aria-current="page">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page reference">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Awakened</a></li>
+<li>Reference</li>    </ol></nav>
+    <h1>Every condition</h1>
+<p>
+Every health condition, state and effect a pawn can carry, as shown on its Health tab.</p>
+
+<div class="entries plain" data-count="448">
+<article class="entry" id="a-good-deal">
+  
+  <h2>A good deal<a class="anchor" href="#a-good-deal" aria-label="Link to A good deal">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Trade prices +2% up to Trade prices +10%</dd></div>  </dl>
+  <div class="text"><p>Chance or a sharp eye has this person ready to strike a better bargain today.</p></div>
+</article>
+<article class="entry" id="abyss-in-the-pattern">
+  
+  <h2>Abyss in the Pattern<a class="anchor" href="#abyss-in-the-pattern" aria-label="Link to Abyss in the Pattern">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>A Paradox Condition was left to lapse, and now the Abyss is part of this mage’s soul. It shows in their Nimbus, and every spell they cast rolls a Paradox die. Only Scouring it out, at the cost of a lethal wound, takes it away.</p></div>
+</article>
+<article class="entry" id="abyssal-backlash">
+  
+  <h2>Abyssal Backlash<a class="anchor" href="#abyssal-backlash" aria-label="Link to Abyssal Backlash">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Something vast in the Abyss has noticed this mage. The next Paradox they risk rolls as many more dice as the number shown, and then this ends. Scouring ends it too. Left to lapse, it lets the Abyss into their Pattern.</p></div>
+</article>
+<article class="entry" id="abyssal-imago">
+  
+  <h2>Abyssal Imago<a class="anchor" href="#abyssal-imago" aria-label="Link to Abyssal Imago">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>The Abyss blurs this mage’s picture of what their spells should be. Every spell takes as much more Reach as the number shown, which can bring Paradox where there was none. It ends when they cast a spell that risks no Paradox, when it’s Scoured out, or when it lapses, and then the Abyss is in their Pattern.</p></div>
+</article>
+<article class="entry" id="abyssal-scream">
+  
+  <h2>Abyssal scream<a class="anchor" href="#abyssal-scream" aria-label="Link to Abyssal scream">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Consciousness -15%</dd></div>  </dl>
+  <div class="text"><p>This person heard a scream out of the Abyss, and it’s still ringing in their ears.</p></div>
+</article>
+<article class="entry" id="acamoth">
+  
+  <h2>Acamoth<a class="anchor" href="#acamoth" aria-label="Link to Acamoth">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Whispering: Rest fall x1.5, Social fights x2; Scheming: Rest fall x1.5, Social fights x3; Shown: Rest fall x1.5, Social fights x3</dd></div>  </dl>
+  <div class="text"><p>Something from the Abyss is riding this person. It whispers in a language nobody taught them, keeps them up at night, and turns them against their friends. In time it will stop hiding.</p><p>Exorcism, Banishment or Annihilate Spirit can drive it out.</p></div>
+</article>
+<article class="entry" id="accelerated-growth">
+  
+  <h2>Accelerated growth<a class="anchor" href="#accelerated-growth" aria-label="Link to Accelerated growth">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this creature’s years pass many times faster.</p></div>
+</article>
+<article class="entry" id="accelerated-work">
+  
+  <h2>Accelerated work<a class="anchor" href="#accelerated-work" aria-label="Link to Accelerated work">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Global work speed x1.5 up to Global work speed x3.5</dd></div>  </dl>
+  <div class="text"><p>Time runs fast for this person’s hands. They work much faster.</p></div>
+</article>
+<article class="entry" id="accelerating-growth">
+  
+  <h2>Accelerating growth<a class="anchor" href="#accelerating-growth" aria-label="Link to Accelerating growth">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes the plants of a place grow many times faster.</p></div>
+</article>
+<article class="entry" id="acceleration">
+  
+  <h2>Acceleration<a class="anchor" href="#acceleration" aria-label="Link to Acceleration">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Melee dodge +5, Move speed x1.5, Aiming time x0.83, Ranged cooldown x0.83, Melee cooldown x0.83 up to Melee dodge +25, Move speed x3.5, Aiming time x0.5, Ranged cooldown x0.5, Melee cooldown x0.5</dd></div>  </dl>
+  <div class="text"><p>This person moves through the world as a blur.</p></div>
+</article>
+<article class="entry" id="active-mage-sight">
+  
+  <h2>Active Mage Sight<a class="anchor" href="#active-mage-sight" aria-label="Link to Active Mage Sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Global work speed -15%, Shooting accuracy x0.9, Melee hit x0.9</dd></div>  </dl>
+  <div class="text"><p>This mage has opened their Mage Sight and sees what their open Arcana cover. Ordinary work and aim suffer while it’s open.</p></div>
+</article>
+<article class="entry" id="aegis">
+  
+  <h2>Aegis<a class="anchor" href="#aegis" aria-label="Link to Aegis">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell hardens what this person wears, so it stops more of every blow.</p></div>
+</article>
+<article class="entry" id="alchemical-toxin">
+  
+  <h2>Alchemical toxin<a class="anchor" href="#alchemical-toxin" aria-label="Link to Alchemical toxin">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Mild: Consciousness -10%; Serious: Consciousness -20%, Moving -20%, Pain +10%; Severe: Consciousness -30%, Moving -30%, Manipulation -20%, Pain +20%; Severity -4/day</dd></div>  </dl>
+  <div class="text"><p>A quick poison from an alchemist’s vials. It dulls the mind and slows the body, then wears off.</p></div>
+</article>
+<article class="entry" id="alchemists-immunity">
+  
+  <h2>Alchemist&#39;s immunity<a class="anchor" href="#alchemists-immunity" aria-label="Link to Alchemist&#39;s immunity">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Toxic resistance +100%, Toxic environment resistance +100%</dd></div>  </dl>
+  <div class="text"><p>No poison, gas or fallout can touch this person.</p></div>
+</article>
+<article class="entry" id="alchemists-touch">
+  
+  <h2>Alchemist&#39;s touch<a class="anchor" href="#alchemists-touch" aria-label="Link to Alchemist&#39;s touch">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Toxic resistance +20%, Toxic environment resistance +20% up to Toxic resistance +100%, Toxic environment resistance +100%</dd></div>  </dl>
+  <div class="text"><p>A spell makes poisons and toxic air wash off this person.</p></div>
+</article>
+<article class="entry" id="all-round-sight">
+  
+  <h2>All-round sight<a class="anchor" href="#all-round-sight" aria-label="Link to All-round sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Sight +5% up to Sight +25%</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person see in every direction at once.</p></div>
+</article>
+<article class="entry" id="alluring">
+  
+  <h2>Alluring<a class="anchor" href="#alluring" aria-label="Link to Alluring">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Beauty +1, Social impact +20%</dd></div>  </dl>
+  <div class="text"><p>A spell makes people take to this person on sight.</p></div>
+</article>
+<article class="entry" id="altering-direction">
+  
+  <h2>Altering direction<a class="anchor" href="#altering-direction" aria-label="Link to Altering direction">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that turns every way in a place outward.</p></div>
+</article>
+<article class="entry" id="animal-body">
+  
+  <h2>Animal body<a class="anchor" href="#animal-body" aria-label="Link to Animal body">#</a></h2>
+  <div class="text"><p>This person wears the body of an animal: Its speed, hide and teeth, with their own mind inside. No hands for tools or guns, though they can still cast. Hungry or hurt, the animal’s instincts may take over for a while.</p></div>
+</article>
+<article class="entry" id="apocalypse">
+  
+  <h2>Apocalypse<a class="anchor" href="#apocalypse" aria-label="Link to Apocalypse">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has torn the blindfold from this person’s eyes. They see magic everywhere and can’t look away.</p></div>
+</article>
+<article class="entry" id="arm-wrack">
+  
+  <h2>Arm wrack<a class="anchor" href="#arm-wrack" aria-label="Link to Arm wrack">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Manipulation x0.3</dd></div>  </dl>
+  <div class="text"><p>A spell has drained the strength from this person’s arms.</p></div>
+</article>
+<article class="entry" id="as-above-so-below">
+  
+  <h2>As above, so below<a class="anchor" href="#as-above-so-below" aria-label="Link to As above, so below">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lines this mage’s gestures up with the Supernal. When they roll for a rote, each 9 or 10 rolls another die.</p></div>
+</article>
+<article class="entry" id="atoning">
+  
+  <h2>Atoning<a class="anchor" href="#atoning" aria-label="Link to Atoning">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A task waits that will lift a curse on this person.</p></div>
+</article>
+<article class="entry" id="attributes">
+  
+  <h2>Attributes<a class="anchor" href="#attributes" aria-label="Link to Attributes">#</a></h2>
+  <div class="text"><p>Strength, wits and the rest, raised by study and practice past what this sorcerer started with.</p></div>
+</article>
+<article class="entry" id="attributes-2">
+  
+  <h2>Attributes<a class="anchor" href="#attributes-2" aria-label="Link to Attributes">#</a></h2>
+  <div class="text"><p>Strength, wits and the rest, raised by study and practice past what this mage started with.</p></div>
+</article>
+<article class="entry" id="augmented-charisma">
+  
+  <h2>Augmented charisma<a class="anchor" href="#augmented-charisma" aria-label="Link to Augmented charisma">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person shine.</p></div>
+</article>
+<article class="entry" id="augmented-intelligence">
+  
+  <h2>Augmented intelligence<a class="anchor" href="#augmented-intelligence" aria-label="Link to Augmented intelligence">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell quickens this mind.</p></div>
+</article>
+<article class="entry" id="augmented-manipulation">
+  
+  <h2>Augmented manipulation<a class="anchor" href="#augmented-manipulation" aria-label="Link to Augmented manipulation">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell puts the right words in this person’s mouth.</p></div>
+</article>
+<article class="entry" id="augmented-wits">
+  
+  <h2>Augmented wits<a class="anchor" href="#augmented-wits" aria-label="Link to Augmented wits">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell sharpens this mind’s reflexes.</p></div>
+</article>
+<article class="entry" id="awakened">
+  
+  <h2>Awakened<a class="anchor" href="#awakened" aria-label="Link to Awakened">#</a></h2>
+  <div class="text"><p>This person’s soul reached one of the Supernal Realms and wrote its name on a Watchtower there. They can work magic by imposing that higher world’s truths on this one, and every spell an outsider sees risks Paradox.</p></div>
+</article>
+<article class="entry" id="back-room-alchemist">
+  
+  <h2>Back-room alchemist<a class="anchor" href="#back-room-alchemist" aria-label="Link to Back-room alchemist">#</a></h2>
+  <div class="text"><p>Makes a stranger one of the mod’s own as they arrive. It doesn’t stay.</p></div>
+</article>
+<article class="entry" id="balanced-tools">
+  
+  <h2>Balanced tools<a class="anchor" href="#balanced-tools" aria-label="Link to Balanced tools">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee hit +5, Shooting accuracy +1</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person’s weapons and tools sit just right in the hand.</p></div>
+</article>
+<article class="entry" id="bare">
+  
+  <h2>Bare<a class="anchor" href="#bare" aria-label="Link to Bare">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A Dispel Magic tore this person’s defences open. The next spell cast on them meets no resistance.</p></div>
+</article>
+<article class="entry" id="befuddled-charisma">
+  
+  <h2>Befuddled charisma<a class="anchor" href="#befuddled-charisma" aria-label="Link to Befuddled charisma">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell sours this person’s charm.</p></div>
+</article>
+<article class="entry" id="befuddled-intelligence">
+  
+  <h2>Befuddled intelligence<a class="anchor" href="#befuddled-intelligence" aria-label="Link to Befuddled intelligence">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell slows this mind.</p></div>
+</article>
+<article class="entry" id="befuddled-manipulation">
+  
+  <h2>Befuddled manipulation<a class="anchor" href="#befuddled-manipulation" aria-label="Link to Befuddled manipulation">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell trips this person’s tongue.</p></div>
+</article>
+<article class="entry" id="befuddled-wits">
+  
+  <h2>Befuddled wits<a class="anchor" href="#befuddled-wits" aria-label="Link to Befuddled wits">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell dulls this mind’s reflexes.</p></div>
+</article>
+<article class="entry" id="bending-ley-lines">
+  
+  <h2>Bending ley lines<a class="anchor" href="#bending-ley-lines" aria-label="Link to Bending ley lines">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that bends the ley lines of the land to a spot.</p></div>
+</article>
+<article class="entry" id="blasphemy">
+  
+  <h2>Blasphemy<a class="anchor" href="#blasphemy" aria-label="Link to Blasphemy">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that has killed the magic in a place.</p></div>
+</article>
+<article class="entry" id="blinded">
+  
+  <h2>Blinded<a class="anchor" href="#blinded" aria-label="Link to Blinded">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>2 s</dd></div><div><dt>Effects</dt><dd>Sight -60%</dd></div>  </dl>
+  <div class="text"><p>Supernal light has left this person half blind for a few seconds.</p></div>
+</article>
+<article class="entry" id="blinded-by-dust">
+  
+  <h2>Blinded by dust<a class="anchor" href="#blinded-by-dust" aria-label="Link to Blinded by dust">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>10 s</dd></div><div><dt>Effects</dt><dd>Sight max 20%</dd></div>  </dl>
+  <div class="text"><p>Grit in the eyes. This person can barely see until it clears.</p></div>
+</article>
+<article class="entry" id="blinded-by-the-supernal">
+  
+  <h2>Blinded by the Supernal<a class="anchor" href="#blinded-by-the-supernal" aria-label="Link to Blinded by the Supernal">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Sight max 10%</dd></div>  </dl>
+  <div class="text"><p>Too much of what’s behind the world, for too long. This person can’t see anything else until the spell ends.</p></div>
+</article>
+<article class="entry" id="body-control">
+  
+  <h2>Body control<a class="anchor" href="#body-control" aria-label="Link to Body control">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Thirst rate multiplier x0.5, Bladder rate multiplier x0.5, Hunger x0.5 up to Toxic resistance +50%, Thirst rate multiplier x0.5, Bladder rate multiplier x0.5, Injury healing factor x2, Pain x0.8, Hunger x0.5, Rest fall x0.5</dd></div>  </dl>
+  <div class="text"><p>A spell gives this person conscious hold of hunger, sleep, breath and healing.</p></div>
+</article>
+<article class="entry" id="body-of-the-lie">
+  
+  <h2>Body of the Lie<a class="anchor" href="#body-of-the-lie" aria-label="Link to Body of the Lie">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Scales (Rank 2 to Gorged): No pain up to Move speed +2 c/s, Melee damage x2.6, Incoming damage x0.5, No pain</dd></div>  </dl>
+  <div class="text"><p>This thing came out of the Abyss and wore the world’s lies as a body. Ordinary weapons only half hurt it; magic hurts it in full. Every breaking mind, every spell that frays and every Paradox let loose nearby feeds it, and it grows.</p></div>
+</article>
+<article class="entry" id="bone-armour">
+  
+  <h2>Bone armour<a class="anchor" href="#bone-armour" aria-label="Link to Bone armour">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Sharp armour +12%, Blunt armour +12% up to Sharp armour +60%, Blunt armour +60%</dd></div>  </dl>
+  <div class="text"><p>A spell has closed a dead body’s bones round this person as armour.</p></div>
+</article>
+<article class="entry" id="bone-thrall">
+  
+  <h2>Bone thrall<a class="anchor" href="#bone-thrall" aria-label="Link to Bone thrall">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee hit +8, Toxic resistance +100%, Min comfortable temp -200°C, Max comfortable temp +200°C, Move speed x1.25, No pain, No bleeding, No mental breaks, No inspirations, Disables manual dumb, manual skilled, social, intellectual, artistic, caring, animals, cooking, crafting, firefighting, cleaning, hauling, plant work, mining, constructing</dd></div>  </dl>
+  <div class="text"><p>A spell keeps this body on its feet to fight. It’s fast, feels nothing and does no work. Wounds that would kill it or bring it down end the spell. When the spell ends it falls apart.</p></div>
+</article>
+<article class="entry" id="boon">
+  
+  <h2>Boon<a class="anchor" href="#boon" aria-label="Link to Boon">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Luck runs this person’s way. Each charge turns a hit into a miss, makes a thing a step better, saves a surgery or skips a mental break.</p></div>
+</article>
+<article class="entry" id="bound">
+  
+  <h2>Bound<a class="anchor" href="#bound" aria-label="Link to Bound">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>6 h</dd></div>  </dl>
+  <div class="text"><p>A ritual holds this creature. It can’t attack whoever bound it, and a stronger binding makes it answer, serve or obey.</p></div>
+</article>
+<article class="entry" id="bound-2">
+  
+  <h2>Bound<a class="anchor" href="#bound-2" aria-label="Link to Bound">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has made this being solid and seen, and it serves the one who cast it.</p></div>
+</article>
+<article class="entry" id="breaking-into-a-sanctum">
+  
+  <h2>Breaking into a sanctum<a class="anchor" href="#breaking-into-a-sanctum" aria-label="Link to Breaking into a sanctum">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>10 s</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Shooting accuracy -1, Melee hit -1, Moving -5% up to Shooting accuracy -5, Melee hit -5, Moving -25%</dd></div>  </dl>
+  <div class="text"><p>This intruder is inside a mage’s guarded Sanctum. Its traps, guns and wards slow them and spoil their aim.</p></div>
+</article>
+<article class="entry" id="burning">
+  
+  <h2>Burning<a class="anchor" href="#burning" aria-label="Link to Burning">#</a></h2>
+  <div class="text"><p>A bound fire elemental. What it strikes catches fire, and it warms the room it stands in.</p></div>
+</article>
+<article class="entry" id="capping-the-well">
+  
+  <h2>Capping the well<a class="anchor" href="#capping-the-well" aria-label="Link to Capping the well">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that wards the Essence of a place against anyone else drawing it.</p></div>
+</article>
+<article class="entry" id="caught-in-an-anomaly">
+  
+  <h2>Caught in an anomaly<a class="anchor" href="#caught-in-an-anomaly" aria-label="Link to Caught in an anomaly">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>A Paradox anomaly holds this mage: The world around them keeps slipping out of true, and they can’t move or think through it. Carried to a bed, away from where it broke, it lets go.</p></div>
+</article>
+<article class="entry" id="caught-in-time">
+  
+  <h2>Caught in time<a class="anchor" href="#caught-in-time" aria-label="Link to Caught in time">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee dodge x0</dd></div>  </dl>
+  <div class="text"><p>This person moves a beat behind the world. They can’t dodge anything.</p></div>
+</article>
+<article class="entry" id="changed-colouring">
+  
+  <h2>Changed colouring<a class="anchor" href="#changed-colouring" aria-label="Link to Changed colouring">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div><div><dt>Effects</dt><dd>Beauty +1</dd></div>  </dl>
+  <div class="text"><p>Hedge magic has changed the colour of this person’s hair or skin, and the new look suits them. The old colour comes back when it wears off.</p></div>
+</article>
+<article class="entry" id="changed-links">
+  
+  <h2>Changed links<a class="anchor" href="#changed-links" aria-label="Link to Changed links">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has changed the threads that tie this person to others. They go back when it ends.</p></div>
+</article>
+<article class="entry" id="charm-turned">
+  
+  <h2>Charm turned<a class="anchor" href="#charm-turned" aria-label="Link to Charm turned">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Social impact -20%, Negotiation -10%, Trade prices -2%</dd></div>  </dl>
+  <div class="text"><p>The charm went wrong. Strangers find this person grating for a while, and their social rolls lose dice.</p></div>
+</article>
+<article class="entry" id="choked">
+  
+  <h2>Choked<a class="anchor" href="#choked" aria-label="Link to Choked">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Consciousness -15%, Breathing -15%, Talking max 0% up to Consciousness -75%, Breathing -75%, Talking max 0%</dd></div>  </dl>
+  <div class="text"><p>An unseen grip is closed on this person’s throat.</p></div>
+</article>
+<article class="entry" id="choking-on-smoke">
+  
+  <h2>Choking on smoke<a class="anchor" href="#choking-on-smoke" aria-label="Link to Choking on smoke">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>10 s</dd></div><div><dt>Effects</dt><dd>Breathing max 60%</dd></div>  </dl>
+  <div class="text"><p>Lungs full of smoke. This person struggles to breathe until it passes.</p></div>
+</article>
+<article class="entry" id="chosen-thread">
+  
+  <h2>Chosen thread<a class="anchor" href="#chosen-thread" aria-label="Link to Chosen thread">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>The next key moment of this person’s is rolled twice, and the better kept.</p></div>
+</article>
+<article class="entry" id="chronos-curse">
+  
+  <h2>Chronos&#39; curse<a class="anchor" href="#chronos-curse" aria-label="Link to Chronos&#39; curse">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Melee dodge -5, Move speed x0.5, Aiming time x1.2, Ranged cooldown x1.2, Melee cooldown x1.2 up to Melee dodge -25, Move speed x0.17, Aiming time x2, Ranged cooldown x2, Melee cooldown x2</dd></div>  </dl>
+  <div class="text"><p>This person crawls through a thicker kind of time.</p></div>
+</article>
+<article class="entry" id="claws">
+  
+  <h2>Claws<a class="anchor" href="#claws" aria-label="Link to Claws">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div>  </dl>
+  <div class="text"><p>Short hooked claws where the nails were.</p></div>
+</article>
+<article class="entry" id="clear-sight">
+  
+  <h2>Clear sight<a class="anchor" href="#clear-sight" aria-label="Link to Clear sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Rain, snow and fog don’t spoil this person’s aim.</p></div>
+</article>
+<article class="entry" id="clear-thoughts">
+  
+  <h2>Clear thoughts<a class="anchor" href="#clear-thoughts" aria-label="Link to Clear thoughts">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>No mental breaks</dd></div>  </dl>
+  <div class="text"><p>A spell holds this mind still. No break can start while it lasts, and no derangement surfaces.</p></div>
+</article>
+<article class="entry" id="cloaked-nimbus">
+  
+  <h2>Cloaked nimbus<a class="anchor" href="#cloaked-nimbus" aria-label="Link to Cloaked nimbus">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell dims this person’s aura. To Supernal sight they look like any Sleeper.</p></div>
+</article>
+<article class="entry" id="co-located">
+  
+  <h2>Co-located<a class="anchor" href="#co-located" aria-label="Link to Co-located">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that lays two places on top of each other.</p></div>
+</article>
+<article class="entry" id="cold-cure">
+  
+  <h2>Cold cure<a class="anchor" href="#cold-cure" aria-label="Link to Cold cure">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Immune to flu; Severity -0.2/day</dd></div>  </dl>
+  <div class="text"><p>The cold cure pill keeps the flu off for five days.</p></div>
+</article>
+<article class="entry" id="cold-snap">
+  
+  <h2>Cold snap<a class="anchor" href="#cold-snap" aria-label="Link to Cold snap">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that covers a place in ice.</p></div>
+</article>
+<article class="entry" id="cold-snap-2">
+  
+  <h2>Cold snap<a class="anchor" href="#cold-snap-2" aria-label="Link to Cold snap">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that freezes a room.</p></div>
+</article>
+<article class="entry" id="commanded">
+  
+  <h2>Commanded<a class="anchor" href="#commanded" aria-label="Link to Commanded">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this spirit serve the one who cast it.</p></div>
+</article>
+<article class="entry" id="commanded-to-sleep">
+  
+  <h2>Commanded to sleep<a class="anchor" href="#commanded-to-sleep" aria-label="Link to Commanded to sleep">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>A spell ordered this person to sleep. They wake when it ends or something hurts them.</p></div>
+</article>
+<article class="entry" id="constant-presence">
+  
+  <h2>Constant presence<a class="anchor" href="#constant-presence" aria-label="Link to Constant presence">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>If Corridors of Time turns the world back, this person keeps the skills they had. Stuns on them last half as long.</p></div>
+</article>
+<article class="entry" id="contagious">
+  
+  <h2>Contagious<a class="anchor" href="#contagious" aria-label="Link to Contagious">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>This person carries a sickness made by magic, and passes it to anyone close.</p></div>
+</article>
+<article class="entry" id="controlled-healing">
+  
+  <h2>Controlled healing<a class="anchor" href="#controlled-healing" aria-label="Link to Controlled healing">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Injury healing factor x2</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person’s body close even deep wounds quickly.</p></div>
+</article>
+<article class="entry" id="cooling-a-room">
+  
+  <h2>Cooling a room<a class="anchor" href="#cooling-a-room" aria-label="Link to Cooling a room">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that draws heat out of a room.</p></div>
+</article>
+<article class="entry" id="corpse-mask">
+  
+  <h2>Corpse mask<a class="anchor" href="#corpse-mask" aria-label="Link to Corpse mask">#</a></h2>
+  <div class="text"><p>A spell makes this body look as if it died another way.</p></div>
+</article>
+<article class="entry" id="corroded">
+  
+  <h2>Corroded<a class="anchor" href="#corroded" aria-label="Link to Corroded">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Sharp armour -10%, Blunt armour -10% up to Sharp armour -50%, Blunt armour -50%</dd></div>  </dl>
+  <div class="text"><p>Death magic has rotted this machine’s plating. It turns blows less well until it passes.</p></div>
+</article>
+<article class="entry" id="craftsmans-insight">
+  
+  <h2>Craftsman&#39;s insight<a class="anchor" href="#craftsmans-insight" aria-label="Link to Craftsman&#39;s insight">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Construction speed +40%, Construction success +20%, General labour speed +20%</dd></div>  </dl>
+  <div class="text"><p>A spell showed this person how a thing is meant to be used. They build and work as if they’d done it for years.</p></div>
+</article>
+<article class="entry" id="creating-a-truth">
+  
+  <h2>Creating a truth<a class="anchor" href="#creating-a-truth" aria-label="Link to Creating a truth">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that made a Hallow out of nothing. When it ends, the Hallow goes too.</p></div>
+</article>
+<article class="entry" id="cursed-blindness">
+  
+  <h2>Cursed blindness<a class="anchor" href="#cursed-blindness" aria-label="Link to Cursed blindness">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Part efficiency -100%</dd></div>  </dl>
+  <div class="text"><p>The eye looks sound and sees nothing.</p></div>
+</article>
+<article class="entry" id="cursed-heart">
+  
+  <h2>Cursed heart<a class="anchor" href="#cursed-heart" aria-label="Link to Cursed heart">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Blood pumping -25%</dd></div>  </dl>
+  <div class="text"><p>The heart stumbles and tires, though nothing is wrong with it.</p></div>
+</article>
+<article class="entry" id="cursed-limp">
+  
+  <h2>Cursed limp<a class="anchor" href="#cursed-limp" aria-label="Link to Cursed limp">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Moving -25%</dd></div>  </dl>
+  <div class="text"><p>One leg drags for no reason anyone can find.</p></div>
+</article>
+<article class="entry" id="cursed-tremor">
+  
+  <h2>Cursed tremor<a class="anchor" href="#cursed-tremor" aria-label="Link to Cursed tremor">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Manipulation -25%</dd></div>  </dl>
+  <div class="text"><p>The hands shake and never stop.</p></div>
+</article>
+<article class="entry" id="cursed-venom">
+  
+  <h2>Cursed venom<a class="anchor" href="#cursed-venom" aria-label="Link to Cursed venom">#</a></h2>
+  <div class="text"><p>A Consilium mage laid a curse in this animal’s venom. Each bite that lands drains a point of Mana from a mage and slows a spirit for an hour.</p></div>
+</article>
+<article class="entry" id="cursed-voice">
+  
+  <h2>Cursed voice<a class="anchor" href="#cursed-voice" aria-label="Link to Cursed voice">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Talking -50%</dd></div>  </dl>
+  <div class="text"><p>The voice has gone to a rasp that nothing soothes.</p></div>
+</article>
+<article class="entry" id="cutting-power">
+  
+  <h2>Cutting power<a class="anchor" href="#cutting-power" aria-label="Link to Cutting power">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps a power net switched off.</p></div>
+</article>
+<article class="entry" id="dazzled">
+  
+  <h2>Dazzled<a class="anchor" href="#dazzled" aria-label="Link to Dazzled">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Sight -10% up to Sight -50%</dd></div>  </dl>
+  <div class="text"><p>A spell focuses light into this person’s eyes.</p></div>
+</article>
+<article class="entry" id="deafened">
+  
+  <h2>Deafened<a class="anchor" href="#deafened" aria-label="Link to Deafened">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Hearing max 0%</dd></div>  </dl>
+  <div class="text"><p>The noise of a spell drowns out every other sound.</p></div>
+</article>
+<article class="entry" id="deafened-by-thunder">
+  
+  <h2>Deafened by thunder<a class="anchor" href="#deafened-by-thunder" aria-label="Link to Deafened by thunder">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>10 s</dd></div><div><dt>Effects</dt><dd>Hearing max 0%</dd></div>  </dl>
+  <div class="text"><p>A thunderclap from a spell left this person’s ears ringing. They hear nothing for now.</p></div>
+</article>
+<article class="entry" id="deafening-noise">
+  
+  <h2>Deafening noise<a class="anchor" href="#deafening-noise" aria-label="Link to Deafening noise">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that fills a place with deafening noise.</p></div>
+</article>
+<article class="entry" id="death-curse">
+  
+  <h2>Death curse<a class="anchor" href="#death-curse" aria-label="Link to Death curse">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day to 3 days</dd></div>  </dl>
+  <div class="text"><p>A curse is waiting to kill this person. When its time runs out they have a heart attack, which good tending can beat, or a fatal accident.</p></div>
+</article>
+<article class="entry" id="death-turned-aside">
+  
+  <h2>Death turned aside<a class="anchor" href="#death-turned-aside" aria-label="Link to Death turned aside">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>15 days</dd></div>  </dl>
+  <div class="text"><p>The next blow that would likely kill this person misses its mark, and a death curse spends itself on this instead.</p></div>
+</article>
+<article class="entry" id="deathly-stillness">
+  
+  <h2>Deathly stillness<a class="anchor" href="#deathly-stillness" aria-label="Link to Deathly stillness">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Moving max 0%</dd></div>  </dl>
+  <div class="text"><p>This person’s body has gone still as a corpse’s. They can’t move.</p></div>
+</article>
+<article class="entry" id="deep-heat-ward">
+  
+  <h2>Deep heat ward<a class="anchor" href="#deep-heat-ward" aria-label="Link to Deep heat ward">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Min comfortable temp -30°C, Max comfortable temp +30°C</dd></div>  </dl>
+  <div class="text"><p>A spell keeps the heat and cold off this person further than most could bear.</p></div>
+</article>
+<article class="entry" id="deep-psychic-daze">
+  
+  <h2>Deep psychic daze<a class="anchor" href="#deep-psychic-daze" aria-label="Link to Deep psychic daze">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Consciousness -20%</dd></div>  </dl>
+  <div class="text"><p>A psychic blow left this mind barely working.</p></div>
+</article>
+<article class="entry" id="deepening-shadows">
+  
+  <h2>Deepening shadows<a class="anchor" href="#deepening-shadows" aria-label="Link to Deepening shadows">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that fills a place with darkness.</p></div>
+</article>
+<article class="entry" id="degraded-dexterity">
+  
+  <h2>Degraded dexterity<a class="anchor" href="#degraded-dexterity" aria-label="Link to Degraded dexterity">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this body’s nerves misfire.</p></div>
+</article>
+<article class="entry" id="degraded-stamina">
+  
+  <h2>Degraded stamina<a class="anchor" href="#degraded-stamina" aria-label="Link to Degraded stamina">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this body tire and break easily.</p></div>
+</article>
+<article class="entry" id="degraded-strength">
+  
+  <h2>Degraded strength<a class="anchor" href="#degraded-strength" aria-label="Link to Degraded strength">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has wasted this body’s muscles.</p></div>
+</article>
+<article class="entry" id="destinys-trail">
+  
+  <h2>Destiny&#39;s Trail<a class="anchor" href="#destinys-trail" aria-label="Link to Destiny&#39;s Trail">#</a></h2>
+  <div class="text"><p>Her Long Road reaches anywhere in the world, and anyone she has a sympathetic link to.</p></div>
+</article>
+<article class="entry" id="devils-whisper">
+  
+  <h2>Devil&#39;s whisper<a class="anchor" href="#devils-whisper" aria-label="Link to Devil&#39;s whisper">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Negotiation +15%, Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>A mage’s Nimbus flared near this person: A cold voice in the back of the head. Silver-tongued, but on edge.</p></div>
+</article>
+<article class="entry" id="dimming">
+  
+  <h2>Dimming<a class="anchor" href="#dimming" aria-label="Link to Dimming">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps all light out of a place.</p></div>
+</article>
+<article class="entry" id="displaying-power">
+  
+  <h2>Displaying power<a class="anchor" href="#displaying-power" aria-label="Link to Displaying power">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that lays the magic of a place out in the air to see.</p></div>
+</article>
+<article class="entry" id="divine-intervention">
+  
+  <h2>Divine intervention<a class="anchor" href="#divine-intervention" aria-label="Link to Divine intervention">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Fate pushes this person toward a goal or away from it, and hexes them when they go the wrong way.</p></div>
+</article>
+<article class="entry" id="doom">
+  
+  <h2>Doom<a class="anchor" href="#doom" aria-label="Link to Doom">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>One stack: Shooting accuracy -5, Melee dodge -5; Two stacks: Shooting accuracy -10, Melee dodge -10</dd></div>  </dl>
+  <div class="text"><p>Bad luck is piling up on this person, and each stack spoils their aim and dodging a little. At three their gun jams or they trip, and the stacks are gone.</p></div>
+</article>
+<article class="entry" id="doom-mark">
+  
+  <h2>Doom mark<a class="anchor" href="#doom-mark" aria-label="Link to Doom mark">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell marks everyone this person hits with Doom.</p></div>
+</article>
+<article class="entry" id="drawing-matter">
+  
+  <h2>Drawing matter<a class="anchor" href="#drawing-matter" aria-label="Link to Drawing matter">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that pulls one kind of thing to a spot.</p></div>
+</article>
+<article class="entry" id="dream-sending">
+  
+  <h2>Dream sending<a class="anchor" href="#dream-sending" aria-label="Link to Dream sending">#</a></h2>
+  <div class="text"><p>Someone sent this person a dream. It comes back on the nights that follow.</p></div>
+</article>
+<article class="entry" id="drowning">
+  
+  <h2>Drowning<a class="anchor" href="#drowning" aria-label="Link to Drowning">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Coughing: Breathing -15%; Choking: Breathing max 50%; Going under: Breathing max 15%, Life-threatening; Severity -8/day</dd></div>  </dl>
+  <div class="text"><p>Black water in the lungs, far from any shore. It drains away over a few hours, unless there is enough of it to kill.</p></div>
+</article>
+<article class="entry" id="drugged-sleep">
+  
+  <h2>Drugged sleep<a class="anchor" href="#drugged-sleep" aria-label="Link to Drugged sleep">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>6 h</dd></div><div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>Put under by an alchemist’s sleeping draught or powder.</p></div>
+</article>
+<article class="entry" id="echoing-wound">
+  
+  <h2>Echoing wound<a class="anchor" href="#echoing-wound" aria-label="Link to Echoing wound">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 s</dd></div>  </dl>
+  <div class="text"><p>Time is catching up with a wound this person just took. It lands again in a moment.</p></div>
+</article>
+<article class="entry" id="empty-presence">
+  
+  <h2>Empty presence<a class="anchor" href="#empty-presence" aria-label="Link to Empty presence">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell leaves a hole where this person’s soul shows. Nobody minds them until they attack, and those who knew them forget what they thought of them.</p></div>
+</article>
+<article class="entry" id="enervated">
+  
+  <h2>Enervated<a class="anchor" href="#enervated" aria-label="Link to Enervated">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 days</dd></div><div><dt>Effects</dt><dd>Consciousness -10%</dd></div>  </dl>
+  <div class="text"><p>A day in a place where the magic has died. This person feels hollow and slow.</p></div>
+</article>
+<article class="entry" id="enhanced-skill">
+  
+  <h2>Enhanced skill<a class="anchor" href="#enhanced-skill" aria-label="Link to Enhanced skill">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has raised a skill this person already had.</p></div>
+</article>
+<article class="entry" id="environmental-shield">
+  
+  <h2>Environmental shield<a class="anchor" href="#environmental-shield" aria-label="Link to Environmental shield">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Min comfortable temp -15°C, Max comfortable temp +15°C, Toxic environment resistance +20%, Vacuum resistance +20% up to Min comfortable temp -75°C, Max comfortable temp +75°C, Toxic environment resistance +100%, Vacuum resistance +100%</dd></div>  </dl>
+  <div class="text"><p>A spell shields this person from heat, cold and poisoned air.</p></div>
+</article>
+<article class="entry" id="ephemeral-enchantment">
+  
+  <h2>Ephemeral enchantment<a class="anchor" href="#ephemeral-enchantment" aria-label="Link to Ephemeral enchantment">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person’s weapon strike anything in Twilight. Banes and fomori take half again from it.</p></div>
+</article>
+<article class="entry" id="ephemeral-shield">
+  
+  <h2>Ephemeral shield<a class="anchor" href="#ephemeral-shield" aria-label="Link to Ephemeral shield">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell guards this person against spirits. Spirits’ blows do half harm, and other mages’ Spirit spells must win a Clash of Wills to touch them.</p></div>
+</article>
+<article class="entry" id="exorcists-eye">
+  
+  <h2>Exorcist&#39;s eye<a class="anchor" href="#exorcists-eye" aria-label="Link to Exorcist&#39;s eye">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that shows the spirits around them.</p></div>
+</article>
+<article class="entry" id="eyes-for-the-dark">
+  
+  <h2>Eyes for the dark<a class="anchor" href="#eyes-for-the-dark" aria-label="Link to Eyes for the dark">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Shooting accuracy +2</dd></div>  </dl>
+  <div class="text"><p>This person sees well in the dark and aims better while it lasts.</p></div>
+</article>
+<article class="entry" id="false-fate">
+  
+  <h2>False fate<a class="anchor" href="#false-fate" aria-label="Link to False fate">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A false fate lies over this person’s true one. Other mages’ Fate sight reads nothing on them, and spell triggers set on them don’t go off.</p></div>
+</article>
+<article class="entry" id="false-mind">
+  
+  <h2>False mind<a class="anchor" href="#false-mind" aria-label="Link to False mind">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell paints a false surface over this mind. A spell that reads it must first win a Clash of Wills, and insults don’t land.</p></div>
+</article>
+<article class="entry" id="familiar">
+  
+  <h2>Familiar<a class="anchor" href="#familiar" aria-label="Link to Familiar">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has made this being the familiar of the one who cast it. It follows them everywhere.</p></div>
+</article>
+<article class="entry" id="fanning-fire">
+  
+  <h2>Fanning fire<a class="anchor" href="#fanning-fire" aria-label="Link to Fanning fire">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that spreads the fires of a place.</p></div>
+</article>
+<article class="entry" id="far-sight">
+  
+  <h2>Far sight<a class="anchor" href="#far-sight" aria-label="Link to Far sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell showed this person everything in sight from where they stood.</p></div>
+</article>
+<article class="entry" id="fascinated">
+  
+  <h2>Fascinated<a class="anchor" href="#fascinated" aria-label="Link to Fascinated">#</a></h2>
+  <div class="text"><p>This person is charmed by someone. They think well of them and listen to what they say.</p></div>
+</article>
+<article class="entry" id="fascination">
+  
+  <h2>Fascination<a class="anchor" href="#fascination" aria-label="Link to Fascination">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Scales (0 to 5): Social impact +8%, Negotiation +5%, Trade prices +1% up to Social impact +40%, Negotiation +25%, Trade prices +5%</dd></div>  </dl>
+  <div class="text"><p>Strangers find this person easy to like. Their social rolls gain dice, and they carry more weight in talks, bargains and recruiting.</p></div>
+</article>
+<article class="entry" id="fey-glamour">
+  
+  <h2>Fey glamour<a class="anchor" href="#fey-glamour" aria-label="Link to Fey glamour">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Move speed +0.3 c/s, Mental break threshold +4%</dd></div>  </dl>
+  <div class="text"><p>A mage’s Nimbus flared near this person: Everything felt lucky and unreal for a moment. Lighter on their feet, a wandering mind.</p></div>
+</article>
+<article class="entry" id="fighters-luck">
+  
+  <h2>Fighter&#39;s luck<a class="anchor" href="#fighters-luck" aria-label="Link to Fighter&#39;s luck">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>15 days</dd></div><div><dt>Effects</dt><dd>Shooting accuracy +2, Melee hit +3, Melee dodge +3</dd></div>  </dl>
+  <div class="text"><p>Luck helps this person shoot, strike and dodge better.</p></div>
+</article>
+<article class="entry" id="fires-weal">
+  
+  <h2>Fire&#39;s Weal<a class="anchor" href="#fires-weal" aria-label="Link to Fire&#39;s Weal">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div><div><dt>Effects</dt><dd>Flammability x0</dd></div>  </dl>
+  <div class="text"><p>Flame slides off this person. It does a tenth of its harm, and they can’t catch alight.</p></div>
+</article>
+<article class="entry" id="fireproof">
+  
+  <h2>Fireproof<a class="anchor" href="#fireproof" aria-label="Link to Fireproof">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Max comfortable temp +40°C, Flammability x0</dd></div>  </dl>
+  <div class="text"><p>Fire won’t catch on this person, and heat doesn’t trouble them.</p></div>
+</article>
+<article class="entry" id="flowing">
+  
+  <h2>Flowing<a class="anchor" href="#flowing" aria-label="Link to Flowing">#</a></h2>
+  <div class="text"><p>A bound water elemental. It puts out fires near it and knocks down what it strikes.</p></div>
+</article>
+<article class="entry" id="flurry">
+  
+  <h2>Flurry<a class="anchor" href="#flurry" aria-label="Link to Flurry">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell takes away the pause between this person’s blows, for a few blows.</p></div>
+</article>
+<article class="entry" id="flying">
+  
+  <h2>Flying<a class="anchor" href="#flying" aria-label="Link to Flying">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person flies free. Rough ground and blows don’t slow them, they dodge better, except against another flier, and they can drop on an enemy. A mental break or a stun brings them down until it passes.</p></div>
+</article>
+<article class="entry" id="fools-luck">
+  
+  <h2>Fool&#39;s luck<a class="anchor" href="#fools-luck" aria-label="Link to Fool&#39;s luck">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person is going in blind and doing fine: Every skill counts as at least 4.</p></div>
+</article>
+<article class="entry" id="fooled">
+  
+  <h2>Fooled<a class="anchor" href="#fooled" aria-label="Link to Fooled">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person take a mage for a friend. They won’t attack that mage.</p></div>
+</article>
+<article class="entry" id="force-wave">
+  
+  <h2>Force wave<a class="anchor" href="#force-wave" aria-label="Link to Force wave">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell sends each of this person’s melee blows on as a blade of force.</p></div>
+</article>
+<article class="entry" id="foreseeing">
+  
+  <h2>Foreseeing<a class="anchor" href="#foreseeing" aria-label="Link to Foreseeing">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>7 days</dd></div>  </dl>
+  <div class="text"><p>This reader has read the week ahead and will feel the next raid a few hours before it comes.</p></div>
+</article>
+<article class="entry" id="forged-destiny">
+  
+  <h2>Forged destiny<a class="anchor" href="#forged-destiny" aria-label="Link to Forged destiny">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage rewrote her own destiny. The Merits she changed go back to what they were when the spell ends.</p></div>
+</article>
+<article class="entry" id="forged-purpose">
+  
+  <h2>Forged purpose<a class="anchor" href="#forged-purpose" aria-label="Link to Forged purpose">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Mental break threshold +4%</dd></div>  </dl>
+  <div class="text"><p>A mage gave this person one of her Obsessions. It gnaws at them: They break more easily, and they’re closer to Awakening.</p></div>
+</article>
+<article class="entry" id="gained-skill">
+  
+  <h2>Gained skill<a class="anchor" href="#gained-skill" aria-label="Link to Gained skill">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has written a skill into this mind that it never learned.</p></div>
+</article>
+<article class="entry" id="gash">
+  
+  <h2>Gash<a class="anchor" href="#gash" aria-label="Link to Gash">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>A deep split in the skin that bleeds hard.</p></div>
+</article>
+<article class="entry" id="ghost-shield">
+  
+  <h2>Ghost shield<a class="anchor" href="#ghost-shield" aria-label="Link to Ghost shield">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell guards this person against the dead. A ghost’s powers and other mages’ Death spells must win a Clash of Wills to touch them.</p></div>
+</article>
+<article class="entry" id="gills">
+  
+  <h2>Gills<a class="anchor" href="#gills" aria-label="Link to Gills">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div><div><dt>Effects</dt><dd>Toxic environment resistance +50%</dd></div>  </dl>
+  <div class="text"><p>Slits along the neck that strain what is breathed, so foul air and tox gas do less harm.</p></div>
+</article>
+<article class="entry" id="gossamer-touch">
+  
+  <h2>Gossamer touch<a class="anchor" href="#gossamer-touch" aria-label="Link to Gossamer touch">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person’s blows reach spirits in Twilight.</p></div>
+</article>
+<article class="entry" id="grave-chill">
+  
+  <h2>Grave chill<a class="anchor" href="#grave-chill" aria-label="Link to Grave chill">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Social impact -15%, Mental break threshold -5%</dd></div>  </dl>
+  <div class="text"><p>A mage’s Nimbus flared near this person: The smell of earth and old coins. Steady as stone, and nobody’s company.</p></div>
+</article>
+<article class="entry" id="grave-cold">
+  
+  <h2>Grave cold<a class="anchor" href="#grave-cold" aria-label="Link to Grave cold">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Injury healing factor x0.9 up to Injury healing factor x0.5</dd></div>  </dl>
+  <div class="text"><p>The cold of the grave sits in this person’s wounds and slows their healing.</p></div>
+</article>
+<article class="entry" id="grave-edge">
+  
+  <h2>Grave edge<a class="anchor" href="#grave-edge" aria-label="Link to Grave edge">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell puts a grave cold in every wound this person deals.</p></div>
+</article>
+<article class="entry" id="grave-misfortune">
+  
+  <h2>Grave misfortune<a class="anchor" href="#grave-misfortune" aria-label="Link to Grave misfortune">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>The next few times this person is hurt, the wound goes deeper than it should. Each one uses up a charge.</p></div>
+</article>
+<article class="entry" id="great-blessing">
+  
+  <h2>Great blessing<a class="anchor" href="#great-blessing" aria-label="Link to Great blessing">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>15 days</dd></div><div><dt>Effects</dt><dd>Shooting accuracy +2, Melee hit +3, Melee dodge +3, Global work speed +15%, Learning speed +25%, Immunity gain +15%</dd></div>  </dl>
+  <div class="text"><p>Luck helps this person fight, work, learn and shake off sickness a little better.</p></div>
+</article>
+<article class="entry" id="green-light">
+  
+  <h2>Green light<a class="anchor" href="#green-light" aria-label="Link to Green light">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x1.1, Global work speed x1.1 up to Move speed x1.5, Global work speed x1.5</dd></div>  </dl>
+  <div class="text"><p>Everything happens on time for this person.</p></div>
+</article>
+<article class="entry" id="ground-eater">
+  
+  <h2>Ground-eater<a class="anchor" href="#ground-eater" aria-label="Link to Ground-eater">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x1.1 up to Move speed x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell shrinks the ground under this person’s feet.</p></div>
+</article>
+<article class="entry" id="ground-eater-2">
+  
+  <h2>Ground-eater<a class="anchor" href="#ground-eater-2" aria-label="Link to Ground-eater">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x0.9 up to Move speed x0.5</dd></div>  </dl>
+  <div class="text"><p>A spell stretches the ground under this person’s feet.</p></div>
+</article>
+<article class="entry" id="grown-claws">
+  
+  <h2>Grown claws<a class="anchor" href="#grown-claws" aria-label="Link to Grown claws">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature sharp claws.</p></div>
+</article>
+<article class="entry" id="grown-immunity">
+  
+  <h2>Grown immunity<a class="anchor" href="#grown-immunity" aria-label="Link to Grown immunity">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Toxic resistance +50%, Immunity gain x1.3</dd></div>  </dl>
+  <div class="text"><p>A spell has hardened this creature against poison and sickness.</p></div>
+</article>
+<article class="entry" id="grown-tail">
+  
+  <h2>Grown tail<a class="anchor" href="#grown-tail" aria-label="Link to Grown tail">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee dodge +5, Moving +10%</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature a tail to balance with.</p></div>
+</article>
+<article class="entry" id="grown-tentacles">
+  
+  <h2>Grown tentacles<a class="anchor" href="#grown-tentacles" aria-label="Link to Grown tentacles">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature tentacles that grab and squeeze.</p></div>
+</article>
+<article class="entry" id="grown-venom">
+  
+  <h2>Grown venom<a class="anchor" href="#grown-venom" aria-label="Link to Grown venom">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature a venomous bite.</p></div>
+</article>
+<article class="entry" id="gusting">
+  
+  <h2>Gusting<a class="anchor" href="#gusting" aria-label="Link to Gusting">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Move speed x1.6</dd></div>  </dl>
+  <div class="text"><p>A bound air elemental: Fast, it throws back what it strikes and blows gas away.</p></div>
+</article>
+<article class="entry" id="half-shifted">
+  
+  <h2>Half-shifted<a class="anchor" href="#half-shifted" aria-label="Link to Half-shifted">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div><div><dt>Effects</dt><dd>Move speed +0.5 c/s, Melee hit +2, Social impact -30%, Beauty -1, Melee damage x1.2</dd></div>  </dl>
+  <div class="text"><p>Caught between person and beast: Fur, long limbs and a face nobody wants to talk to.</p></div>
+</article>
+<article class="entry" id="hardiness">
+  
+  <h2>Hardiness<a class="anchor" href="#hardiness" aria-label="Link to Hardiness">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Min comfortable temp -40°C, Max comfortable temp +40°C</dd></div>  </dl>
+  <div class="text"><p>A spell has made this creature comfortable in heat and cold its kind can’t bear.</p></div>
+</article>
+<article class="entry" id="hastened">
+  
+  <h2>Hastened<a class="anchor" href="#hastened" aria-label="Link to Hastened">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x1.5 up to Move speed x2.5</dd></div>  </dl>
+  <div class="text"><p>A spell speeds this person’s every move.</p></div>
+</article>
+<article class="entry" id="hawks-eyes">
+  
+  <h2>Hawk&#39;s eyes<a class="anchor" href="#hawks-eyes" aria-label="Link to Hawk&#39;s eyes">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div><div><dt>Effects</dt><dd>Sight +15%</dd></div>  </dl>
+  <div class="text"><p>Round yellow eyes that pick out small things far off.</p></div>
+</article>
+<article class="entry" id="heard-true-words">
+  
+  <h2>Heard true words<a class="anchor" href="#heard-true-words" aria-label="Link to Heard true words">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A mage spoke words this person knows are true. They believe her when she talks to them.</p></div>
+</article>
+<article class="entry" id="heat-ward">
+  
+  <h2>Heat ward<a class="anchor" href="#heat-ward" aria-label="Link to Heat ward">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Min comfortable temp -45°C, Max comfortable temp +45°C</dd></div>  </dl>
+  <div class="text"><p>A spell keeps the heat and cold off this person, in weather that would kill.</p></div>
+</article>
+<article class="entry" id="heat-wave">
+  
+  <h2>Heat wave<a class="anchor" href="#heat-wave" aria-label="Link to Heat wave">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that bakes a room.</p></div>
+</article>
+<article class="entry" id="heavy-gravity">
+  
+  <h2>Heavy gravity<a class="anchor" href="#heavy-gravity" aria-label="Link to Heavy gravity">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes a place pull harder on the enemy.</p></div>
+</article>
+<article class="entry" id="heavy-gravity-2">
+  
+  <h2>Heavy gravity<a class="anchor" href="#heavy-gravity-2" aria-label="Link to Heavy gravity">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x0.85 up to Move speed x0.25</dd></div>  </dl>
+  <div class="text"><p>A spell makes the ground pull hard on this person.</p></div>
+</article>
+<article class="entry" id="hedge-animal-body">
+  
+  <h2>Hedge animal body<a class="anchor" href="#hedge-animal-body" aria-label="Link to Hedge animal body">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div>  </dl>
+  <div class="text"><p>This person wears the body of a small animal: Its speed, hide and teeth, with their own mind inside. No hands for tools or guns. Hungry or hurt, the animal’s instincts may take over for a while.</p></div>
+</article>
+<article class="entry" id="hedge-magic">
+  
+  <h2>Hedge magic<a class="anchor" href="#hedge-magic" aria-label="Link to Hedge magic">#</a></h2>
+  <div class="text"><p>This person learned a few narrow paths of sorcery from books and teachers. It’s no Awakening: Every working costs them Willpower, and they only ever know a path or two. They know real magic when they see it, so a mage’s spells shock them no more than a mage.</p></div>
+</article>
+<article class="entry" id="hedge-painkiller">
+  
+  <h2>Hedge painkiller<a class="anchor" href="#hedge-painkiller" aria-label="Link to Hedge painkiller">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Pain x0.3; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>A hedge alchemist’s painkiller in the blood. Pain is much weaker.</p></div>
+</article>
+<article class="entry" id="heightened-senses">
+  
+  <h2>Heightened senses<a class="anchor" href="#heightened-senses" aria-label="Link to Heightened senses">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Sight +5%, Hearing +5% up to Sight +25%, Hearing +25%</dd></div>  </dl>
+  <div class="text"><p>A spell sharpens this person’s eyes and ears. Nothing invisible near them stays hidden.</p></div>
+</article>
+<article class="entry" id="held-by-grave-claws">
+  
+  <h2>Held by grave claws<a class="anchor" href="#held-by-grave-claws" aria-label="Link to Held by grave claws">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 s</dd></div><div><dt>Effects</dt><dd>Move speed x0.1</dd></div>  </dl>
+  <div class="text"><p>Claws of shadow hold this person fast.</p></div>
+</article>
+<article class="entry" id="held-down">
+  
+  <h2>Held down<a class="anchor" href="#held-down" aria-label="Link to Held down">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Moving max 20%</dd></div>  </dl>
+  <div class="text"><p>An invisible hand holds this person down. They can barely move.</p></div>
+</article>
+<article class="entry" id="hellblade">
+  
+  <h2>Hellblade<a class="anchor" href="#hellblade" aria-label="Link to Hellblade">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div>  </dl>
+  <div class="text"><p>This person’s weapon burns with dark fire. Each blow with a melee weapon also deals an aggravated burn.</p></div>
+</article>
+<article class="entry" id="hellfire-burn">
+  
+  <h2>Hellfire burn<a class="anchor" href="#hellfire-burn" aria-label="Link to Hellfire burn">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>A burn from fire pulled out of hell. It heals as any burn does.</p></div>
+</article>
+<article class="entry" id="helps-round-the-house">
+  
+  <h2>Helps round the house<a class="anchor" href="#helps-round-the-house" aria-label="Link to Helps round the house">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This familiar cleans and hauls a little when it has nothing else to do.</p></div>
+</article>
+<article class="entry" id="hex">
+  
+  <h2>Hex<a class="anchor" href="#hex" aria-label="Link to Hex">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Luck runs against this person. Each charge doubles a hit on them or makes a thing they make a step worse.</p></div>
+</article>
+<article class="entry" id="hidden-in-shadow">
+  
+  <h2>Hidden in shadow<a class="anchor" href="#hidden-in-shadow" aria-label="Link to Hidden in shadow">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>3 h</dd></div><div><dt>Effects</dt><dd>Melee dodge +0.15</dd></div>  </dl>
+  <div class="text"><p>Shadow clings to this person. They are hard to see and hard to hit, and what they do is harder to witness.</p></div>
+</article>
+<article class="entry" id="hiding-a-door">
+  
+  <h2>Hiding a door<a class="anchor" href="#hiding-a-door" aria-label="Link to Hiding a door">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that hides a door from everyone else.</p></div>
+</article>
+<article class="entry" id="hiding-a-hoard">
+  
+  <h2>Hiding a hoard<a class="anchor" href="#hiding-a-hoard" aria-label="Link to Hiding a hoard">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that hides the things in a place from thieves.</p></div>
+</article>
+<article class="entry" id="holding-a-ban">
+  
+  <h2>Holding a ban<a class="anchor" href="#holding-a-ban" aria-label="Link to Holding a ban">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that lets nobody across the edge of a place.</p></div>
+</article>
+<article class="entry" id="holding-a-locus">
+  
+  <h2>Holding a Locus<a class="anchor" href="#holding-a-locus" aria-label="Link to Holding a Locus">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes a place a Locus: The wall to the Shadow is thin there, the place hums with Essence, and spirits in it heal.</p></div>
+</article>
+<article class="entry" id="holding-a-made-life">
+  
+  <h2>Holding a made life<a class="anchor" href="#holding-a-made-life" aria-label="Link to Holding a made life">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps something they made alive. When it ends, so does that life.</p></div>
+</article>
+<article class="entry" id="holding-a-monkeys-paw">
+  
+  <h2>Holding a monkey&#39;s paw<a class="anchor" href="#holding-a-monkeys-paw" aria-label="Link to Holding a monkey&#39;s paw">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a blessing or curse on a thing’s quality.</p></div>
+</article>
+<article class="entry" id="holding-a-plague">
+  
+  <h2>Holding a plague<a class="anchor" href="#holding-a-plague" aria-label="Link to Holding a plague">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a plague out of an old story over a place.</p></div>
+</article>
+<article class="entry" id="holding-a-platonic-form">
+  
+  <h2>Holding a platonic form<a class="anchor" href="#holding-a-platonic-form" aria-label="Link to Holding a platonic form">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps an object of pure Mana in the world.</p></div>
+</article>
+<article class="entry" id="holding-a-pocket-dimension">
+  
+  <h2>Holding a pocket dimension<a class="anchor" href="#holding-a-pocket-dimension" aria-label="Link to Holding a pocket dimension">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps a small world of its own.</p></div>
+</article>
+<article class="entry" id="holding-a-quarantine">
+  
+  <h2>Holding a quarantine<a class="anchor" href="#holding-a-quarantine" aria-label="Link to Holding a quarantine">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that has cut a piece of the world out and set it aside.</p></div>
+</article>
+<article class="entry" id="holding-a-secret-room">
+  
+  <h2>Holding a secret room<a class="anchor" href="#holding-a-secret-room" aria-label="Link to Holding a secret room">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes a room bigger on the inside.</p></div>
+</article>
+<article class="entry" id="holding-a-servitor">
+  
+  <h2>Holding a servitor<a class="anchor" href="#holding-a-servitor" aria-label="Link to Holding a servitor">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a servitor: A small made spirit living in Twilight over a room, doing the one task it was made for.</p></div>
+</article>
+<article class="entry" id="holding-a-shock-trap">
+  
+  <h2>Holding a shock trap<a class="anchor" href="#holding-a-shock-trap" aria-label="Link to Holding a shock trap">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that turns a wall or door into a shock trap.</p></div>
+</article>
+<article class="entry" id="holding-a-shrunk-room">
+  
+  <h2>Holding a shrunk room<a class="anchor" href="#holding-a-shrunk-room" aria-label="Link to Holding a shrunk room">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that has shrunk a room to nothing.</p></div>
+</article>
+<article class="entry" id="holding-a-spell-on-a-thing">
+  
+  <h2>Holding a spell on a thing<a class="anchor" href="#holding-a-spell-on-a-thing" aria-label="Link to Holding a spell on a thing">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that changes an item or building.</p></div>
+</article>
+<article class="entry" id="holding-a-spirit-manse">
+  
+  <h2>Holding a spirit manse<a class="anchor" href="#holding-a-spirit-manse" aria-label="Link to Holding a spirit manse">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps a small world of their own in the Shadow.</p></div>
+</article>
+<article class="entry" id="holding-a-stutter">
+  
+  <h2>Holding a stutter<a class="anchor" href="#holding-a-stutter" aria-label="Link to Holding a stutter">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds someone forward in time, out of the world.</p></div>
+</article>
+<article class="entry" id="holding-an-earlier-self">
+  
+  <h2>Holding an earlier self<a class="anchor" href="#holding-an-earlier-self" aria-label="Link to Holding an earlier self">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds someone’s or something’s earlier self in its place.</p></div>
+</article>
+<article class="entry" id="holding-an-eidolon">
+  
+  <h2>Holding an eidolon<a class="anchor" href="#holding-an-eidolon" aria-label="Link to Holding an eidolon">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps a servant of Mana walking.</p></div>
+</article>
+<article class="entry" id="holding-borrowed-quality">
+  
+  <h2>Holding borrowed quality<a class="anchor" href="#holding-borrowed-quality" aria-label="Link to Holding borrowed quality">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that moved quality from one thing into another.</p></div>
+</article>
+<article class="entry" id="holding-borrowed-rounds">
+  
+  <h2>Holding borrowed rounds<a class="anchor" href="#holding-borrowed-rounds" aria-label="Link to Holding borrowed rounds">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that gave a gun another weapon’s rounds: EMP or fire.</p></div>
+</article>
+<article class="entry" id="holding-insulation">
+  
+  <h2>Holding insulation<a class="anchor" href="#holding-insulation" aria-label="Link to Holding insulation">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps EMP out of a building.</p></div>
+</article>
+<article class="entry" id="holding-light">
+  
+  <h2>Holding light<a class="anchor" href="#holding-light" aria-label="Link to Holding light">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that lights a place like a sun lamp.</p></div>
+</article>
+<article class="entry" id="holding-made-matter">
+  
+  <h2>Holding made matter<a class="anchor" href="#holding-made-matter" aria-label="Link to Holding made matter">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that made or changed something. When it ends, the thing goes back to what it was.</p></div>
+</article>
+<article class="entry" id="holding-power">
+  
+  <h2>Holding power<a class="anchor" href="#holding-power" aria-label="Link to Holding power">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that feeds power into a conduit.</p></div>
+</article>
+<article class="entry" id="holding-runes">
+  
+  <h2>Holding runes<a class="anchor" href="#holding-runes" aria-label="Link to Holding runes">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that writes a message only mages can read.</p></div>
+</article>
+<article class="entry" id="holding-self-repair">
+  
+  <h2>Holding self-repair<a class="anchor" href="#holding-self-repair" aria-label="Link to Holding self-repair">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes an item or building mend itself every day.</p></div>
+</article>
+<article class="entry" id="holy-light">
+  
+  <h2>Holy light<a class="anchor" href="#holy-light" aria-label="Link to Holy light">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Social impact +15%, Shooting accuracy x0.95</dd></div>  </dl>
+  <div class="text"><p>A mage’s Nimbus flared near this person: A flash of something like an angel. Commanding, and a little dazzled.</p></div>
+</article>
+<article class="entry" id="homunculus">
+  
+  <h2>Homunculus<a class="anchor" href="#homunculus" aria-label="Link to Homunculus">#</a></h2>
+  <div class="text"><p>A made person, grown by a spell for two kinds of work and nothing else. Unless it was given a mind, it feels nothing and eats little.</p></div>
+</article>
+<article class="entry" id="honed-dexterity">
+  
+  <h2>Honed dexterity<a class="anchor" href="#honed-dexterity" aria-label="Link to Honed dexterity">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell brings this body’s quickness to its peak.</p></div>
+</article>
+<article class="entry" id="honed-stamina">
+  
+  <h2>Honed stamina<a class="anchor" href="#honed-stamina" aria-label="Link to Honed stamina">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell brings this body’s toughness to its peak.</p></div>
+</article>
+<article class="entry" id="honed-strength">
+  
+  <h2>Honed strength<a class="anchor" href="#honed-strength" aria-label="Link to Honed strength">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell brings this body’s strength to its peak.</p></div>
+</article>
+<article class="entry" id="honeyed-tongue">
+  
+  <h2>Honeyed Tongue<a class="anchor" href="#honeyed-tongue" aria-label="Link to Honeyed Tongue">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Scales (1 to 5): Social impact +10%, Negotiation +10% up to Social impact +50%, Negotiation +50%</dd></div>  </dl>
+  <div class="text"><p>Her Mind dots make her better at persuading, recruiting and trading.</p></div>
+</article>
+<article class="entry" id="horrors-flesh">
+  
+  <h2>Horror&#39;s flesh<a class="anchor" href="#horrors-flesh" aria-label="Link to Horror&#39;s flesh">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sharp armour +15%, Blunt armour +15%, Pain x0.6; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>A monster’s toughness in the blood: Harder to hurt, pain dulled, and wounds knit by themselves. It fades in a day.</p></div>
+</article>
+<article class="entry" id="hung-spell">
+  
+  <h2>Hung spell<a class="anchor" href="#hung-spell" aria-label="Link to Hung spell">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage’s next spells wait instead of going off. They all go off when this one ends or the mage lets it go.</p></div>
+</article>
+<article class="entry" id="in-a-swarm">
+  
+  <h2>In a swarm<a class="anchor" href="#in-a-swarm" aria-label="Link to In a swarm">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>6.66667 s</dd></div><div><dt>Effects</dt><dd>Shooting accuracy -10, Melee hit -5, Sight -30%</dd></div>  </dl>
+  <div class="text"><p>Something crawls and buzzes all over this person. They can hardly see, let alone aim.</p></div>
+</article>
+<article class="entry" id="in-deep-shadow">
+  
+  <h2>In deep shadow<a class="anchor" href="#in-deep-shadow" aria-label="Link to In deep shadow">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Sight x0.5</dd></div>  </dl>
+  <div class="text"><p>The dark of a spell is so thick that a lamp barely reaches across it.</p></div>
+</article>
+<article class="entry" id="in-fog">
+  
+  <h2>In fog<a class="anchor" href="#in-fog" aria-label="Link to In fog">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Sight -30%</dd></div>  </dl>
+  <div class="text"><p>Spell-made fog hides everything a few cells away.</p></div>
+</article>
+<article class="entry" id="in-twilight">
+  
+  <h2>In Twilight<a class="anchor" href="#in-twilight" aria-label="Link to In Twilight">#</a></h2>
+  <div class="text"><p>This being lives on the ghostly side of the world. The living can’t see it, and physical harm can’t reach it.</p></div>
+</article>
+<article class="entry" id="influence-heat">
+  
+  <h2>Influence heat<a class="anchor" href="#influence-heat" aria-label="Link to Influence heat">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Min comfortable temp -15°C, Max comfortable temp +15°C</dd></div>  </dl>
+  <div class="text"><p>A spell steers heat around this person, keeping them comfortable in cold and heat.</p></div>
+</article>
+<article class="entry" id="insulated">
+  
+  <h2>Insulated<a class="anchor" href="#insulated" aria-label="Link to Insulated">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Min comfortable temp -10°C</dd></div>  </dl>
+  <div class="text"><p>A spell changes what this person wears so current can’t pass through it, and the warmth stays in.</p></div>
+</article>
+<article class="entry" id="invisible">
+  
+  <h2>Invisible<a class="anchor" href="#invisible" aria-label="Link to Invisible">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell bends light around this person. Nobody can see them.</p></div>
+</article>
+<article class="entry" id="invoking-a-bane">
+  
+  <h2>Invoking a bane<a class="anchor" href="#invoking-a-bane" aria-label="Link to Invoking a bane">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that drives spirits out of a place.</p></div>
+</article>
+<article class="entry" id="isolated">
+  
+  <h2>Isolated<a class="anchor" href="#isolated" aria-label="Link to Isolated">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Social impact x0.9 up to Social impact x0.5</dd></div>  </dl>
+  <div class="text"><p>A spell makes everyone seem far away from this person. Each talk costs a mage among them a Willpower, and held for days it breaks them.</p></div>
+</article>
+<article class="entry" id="jammed-radio">
+  
+  <h2>Jammed radio<a class="anchor" href="#jammed-radio" aria-label="Link to Jammed radio">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Aiming time x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell fills this person’s radio with noise, so their side can’t coordinate.</p></div>
+</article>
+<article class="entry" id="jamming-radios">
+  
+  <h2>Jamming radios<a class="anchor" href="#jamming-radios" aria-label="Link to Jamming radios">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that fills the enemy’s radios with noise.</p></div>
+</article>
+<article class="entry" id="keen-edge">
+  
+  <h2>Keen edge<a class="anchor" href="#keen-edge" aria-label="Link to Keen edge">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell sharpens this person’s weapon. Their blows and shots do more damage.</p></div>
+</article>
+<article class="entry" id="keen-senses">
+  
+  <h2>Keen senses<a class="anchor" href="#keen-senses" aria-label="Link to Keen senses">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Sight +20%, Hearing +20%</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature eyes and ears sharper than its kind’s.</p></div>
+</article>
+<article class="entry" id="kinetic-blow">
+  
+  <h2>Kinetic blow<a class="anchor" href="#kinetic-blow" aria-label="Link to Kinetic blow">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Melee damage +10% up to Melee damage +50%</dd></div>  </dl>
+  <div class="text"><p>A spell puts an edge and a hammer’s weight behind this person’s blows.</p></div>
+</article>
+<article class="entry" id="kinetic-efficiency">
+  
+  <h2>Kinetic efficiency<a class="anchor" href="#kinetic-efficiency" aria-label="Link to Kinetic efficiency">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Carry capacity x1.05, Moving +5% up to Carry capacity x1.25, Moving +25%</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person’s every movement waste nothing.</p></div>
+</article>
+<article class="entry" id="knew-your-name">
+  
+  <h2>Knew your name<a class="anchor" href="#knew-your-name" aria-label="Link to Knew your name">#</a></h2>
+  <div class="text"><p>Makes a stranger one of the mod’s own as they arrive. It doesn’t stay.</p></div>
+</article>
+<article class="entry" id="knockdown-blows">
+  
+  <h2>Knockdown blows<a class="anchor" href="#knockdown-blows" aria-label="Link to Knockdown blows">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person’s blows carry enough force to knock someone off their feet for a moment.</p></div>
+</article>
+<article class="entry" id="leaping-legs">
+  
+  <h2>Leaping legs<a class="anchor" href="#leaping-legs" aria-label="Link to Leaping legs">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature legs that clear twenty cells in a bound.</p></div>
+</article>
+<article class="entry" id="learning-the-mysteries">
+  
+  <h2>Learning the Mysteries<a class="anchor" href="#learning-the-mysteries" aria-label="Link to Learning the Mysteries">#</a></h2>
+  <div class="text"><p>A mage is teaching this person to see the world as it really is: An hour a day of riddles, stillness and odd questions. When enough lessons are in, the pupil’s soul may make the journey to a Watchtower.</p></div>
+</article>
+<article class="entry" id="leg-wrack">
+  
+  <h2>Leg wrack<a class="anchor" href="#leg-wrack" aria-label="Link to Leg wrack">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Moving x0.3</dd></div>  </dl>
+  <div class="text"><p>A spell has drained the strength from this person’s legs.</p></div>
+</article>
+<article class="entry" id="levitating">
+  
+  <h2>Levitating<a class="anchor" href="#levitating" aria-label="Link to Levitating">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell took away this person’s weight. They can fly over walls, water and people.</p></div>
+</article>
+<article class="entry" id="lies-showing">
+  
+  <h2>Lies showing<a class="anchor" href="#lies-showing" aria-label="Link to Lies showing">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>Magic lays this person’s lies bare. Whoever of the colony talks to them can tell when they lie.</p></div>
+</article>
+<article class="entry" id="lifes-work">
+  
+  <h2>Life&#39;s work<a class="anchor" href="#lifes-work" aria-label="Link to Life&#39;s work">#</a></h2>
+  <div class="text"><p>Makes a stranger one of the mod’s own as they arrive. It doesn’t stay.</p></div>
+</article>
+<article class="entry" id="lifted">
+  
+  <h2>Lifted<a class="anchor" href="#lifted" aria-label="Link to Lifted">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Moving max 0%</dd></div>  </dl>
+  <div class="text"><p>A spell holds this person up in the air, helpless.</p></div>
+</article>
+<article class="entry" id="light-gravity">
+  
+  <h2>Light gravity<a class="anchor" href="#light-gravity" aria-label="Link to Light gravity">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that lightens their side’s steps in a place.</p></div>
+</article>
+<article class="entry" id="light-gravity-2">
+  
+  <h2>Light gravity<a class="anchor" href="#light-gravity-2" aria-label="Link to Light gravity">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x1.1 up to Move speed x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell lightens this person’s steps.</p></div>
+</article>
+<article class="entry" id="listening">
+  
+  <h2>Listening<a class="anchor" href="#listening" aria-label="Link to Listening">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Hearing +30%</dd></div>  </dl>
+  <div class="text"><p>A spell carries every sound in the area to this person’s ears. Invisible enemies who move or fight nearby are heard.</p></div>
+</article>
+<article class="entry" id="local-fog">
+  
+  <h2>Local fog<a class="anchor" href="#local-fog" aria-label="Link to Local fog">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that fills a place with fog.</p></div>
+</article>
+<article class="entry" id="local-rain">
+  
+  <h2>Local rain<a class="anchor" href="#local-rain" aria-label="Link to Local rain">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that rains on a place and puts its fires out.</p></div>
+</article>
+<article class="entry" id="local-snow">
+  
+  <h2>Local snow<a class="anchor" href="#local-snow" aria-label="Link to Local snow">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that snows on a place, covers its ground and puts its fires out.</p></div>
+</article>
+<article class="entry" id="local-thunderstorm">
+  
+  <h2>Local thunderstorm<a class="anchor" href="#local-thunderstorm" aria-label="Link to Local thunderstorm">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that brings a thunderstorm to a place and puts its fires out.</p></div>
+</article>
+<article class="entry" id="locating">
+  
+  <h2>Locating<a class="anchor" href="#locating" aria-label="Link to Locating">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that tells them where someone is.</p></div>
+</article>
+<article class="entry" id="long-reach">
+  
+  <h2>Long reach<a class="anchor" href="#long-reach" aria-label="Link to Long reach">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person’s melee blows land from a few cells off.</p></div>
+</article>
+<article class="entry" id="longevity-regimen">
+  
+  <h2>Longevity regimen<a class="anchor" href="#longevity-regimen" aria-label="Link to Longevity regimen">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Severity -0.2/day</dd></div>  </dl>
+  <div class="text"><p>The longevity regimen slows the body’s aging while it is kept up. When it runs out the years come back fast.</p></div>
+</article>
+<article class="entry" id="longevity-withdrawal">
+  
+  <h2>Longevity withdrawal<a class="anchor" href="#longevity-withdrawal" aria-label="Link to Longevity withdrawal">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Severity -0.33/day</dd></div>  </dl>
+  <div class="text"><p>The longevity regimen has run out and the body is catching up on the years it was spared. A new dose ends it.</p></div>
+</article>
+<article class="entry" id="lost">
+  
+  <h2>Lost<a class="anchor" href="#lost" aria-label="Link to Lost">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has this person sure the wrong way is the right one. They walk off toward the far edge of the map.</p></div>
+</article>
+<article class="entry" id="lowering-the-gauntlet">
+  
+  <h2>Lowering the Gauntlet<a class="anchor" href="#lowering-the-gauntlet" aria-label="Link to Lowering the Gauntlet">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that thins the wall between the world and the Shadow in a place.</p></div>
+</article>
+<article class="entry" id="lucky-room">
+  
+  <h2>Lucky room<a class="anchor" href="#lucky-room" aria-label="Link to Lucky room">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>10 s</dd></div><div><dt>Effects</dt><dd>Global work speed +5%</dd></div>  </dl>
+  <div class="text"><p>The room’s charge is running kindly. Work here goes a little faster.</p></div>
+</article>
+<article class="entry" id="lucky-seam">
+  
+  <h2>Lucky seam<a class="anchor" href="#lucky-seam" aria-label="Link to Lucky seam">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>Fate leans this mage’s way underground. For a day, plain rock mined on this map now and then gives ore as well.</p></div>
+</article>
+<article class="entry" id="luring-animals">
+  
+  <h2>Luring animals<a class="anchor" href="#luring-animals" aria-label="Link to Luring animals">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that draws wild animals to a place.</p></div>
+</article>
+<article class="entry" id="machine-invisibility">
+  
+  <h2>Machine invisibility<a class="anchor" href="#machine-invisibility" aria-label="Link to Machine invisibility">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell hides this person from turrets and mechanoids. Their sensors see nobody there.</p></div>
+</article>
+<article class="entry" id="mage-armor">
+  
+  <h2>Mage armor<a class="anchor" href="#mage-armor" aria-label="Link to Mage armor">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>From 2: Sharp armour +24%, Blunt armour +24%, Melee dodge +4; From 3: Sharp armour +36%, Blunt armour +36%, Melee dodge +6; From 4: Sharp armour +48%, Blunt armour +48%, Melee dodge +8; From 5: Sharp armour +60%, Blunt armour +60%, Melee dodge +10</dd></div>  </dl>
+  <div class="text"><p>A ward of the mage’s strongest Arcanum laid over their body. Blows slide off it and bullets turn aside.</p></div>
+</article>
+<article class="entry" id="magic-items">
+  
+  <h2>Magic items<a class="anchor" href="#magic-items" aria-label="Link to Magic items">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Carrying magic items.</p></div>
+</article>
+<article class="entry" id="magics-sting">
+  
+  <h2>Magic&#39;s sting<a class="anchor" href="#magics-sting" aria-label="Link to Magic&#39;s sting">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Pain +15%</dd></div>  </dl>
+  <div class="text"><p>This Banisher’s own magic burns them. They feel every spell they cast as a sickness in the body.</p></div>
+</article>
+<article class="entry" id="magical-blackout">
+  
+  <h2>Magical blackout<a class="anchor" href="#magical-blackout" aria-label="Link to Magical blackout">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Sight max 10%</dd></div>  </dl>
+  <div class="text"><p>The light around this person has gone out. They can barely see.</p></div>
+</article>
+<article class="entry" id="magical-bruising">
+  
+  <h2>Magical bruising<a class="anchor" href="#magical-bruising" aria-label="Link to Magical bruising">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Pain +15%</dd></div>  </dl>
+  <div class="text"><p>Bruises from a spell that hurt far more than they should.</p></div>
+</article>
+<article class="entry" id="mana-shield">
+  
+  <h2>Mana shield<a class="anchor" href="#mana-shield" aria-label="Link to Mana shield">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A thin skin of Mana that counters the next hostile spell cast in sight of the one who wears it. It is used up whether the spell is countered or not.</p></div>
+</article>
+<article class="entry" id="mana-sight">
+  
+  <h2>Mana sight<a class="anchor" href="#mana-sight" aria-label="Link to Mana sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Supernatural creatures nearby show themselves, and so does any spell being cast.</p></div>
+</article>
+<article class="entry" id="many-faces">
+  
+  <h2>Many faces<a class="anchor" href="#many-faces" aria-label="Link to Many faces">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Beauty +1</dd></div>  </dl>
+  <div class="text"><p>A spell has reshaped this person’s face and hair.</p></div>
+</article>
+<article class="entry" id="megalomaniacal">
+  
+  <h2>Megalomaniacal<a class="anchor" href="#megalomaniacal" aria-label="Link to Megalomaniacal">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Social impact x0.8</dd></div>  </dl>
+  <div class="text"><p>This mage has started to think the rules are for Sleepers. Others find them overbearing. It passes with the next Act of Hubris they commit, unless it came from a dramatic failure.</p></div>
+</article>
+<article class="entry" id="mental-shield">
+  
+  <h2>Mental shield<a class="anchor" href="#mental-shield" aria-label="Link to Mental shield">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Psychic sensitivity -20% up to Psychic sensitivity -100%</dd></div>  </dl>
+  <div class="text"><p>A spell walls this mind in. Mind magic must win a Clash of Wills to reach it.</p></div>
+</article>
+<article class="entry" id="microscopic-sight">
+  
+  <h2>Microscopic sight<a class="anchor" href="#microscopic-sight" aria-label="Link to Microscopic sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Research speed +10%, Tend quality +4% up to Research speed +50%, Tend quality +20%</dd></div>  </dl>
+  <div class="text"><p>This person can see things too small for the eye: Cells, fibres, the grain of a wound. Research and tending go better.</p></div>
+</article>
+<article class="entry" id="miracles">
+  
+  <h2>Miracles<a class="anchor" href="#miracles" aria-label="Link to Miracles">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage has small miracles to use from a button: An enemy trips, a downed friend stops bleeding, or a friend gets a boon.</p></div>
+</article>
+<article class="entry" id="moving-shadows">
+  
+  <h2>Moving shadows<a class="anchor" href="#moving-shadows" aria-label="Link to Moving shadows">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div>  </dl>
+  <div class="text"><p>The shadows here move when nothing casts them. Sleepers sometimes run from them.</p></div>
+</article>
+<article class="entry" id="mutable-mask">
+  
+  <h2>Mutable mask<a class="anchor" href="#mutable-mask" aria-label="Link to Mutable mask">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person look like someone else. Nobody in a town will know them.</p></div>
+</article>
+<article class="entry" id="near-invulnerable">
+  
+  <h2>Near invulnerable<a class="anchor" href="#near-invulnerable" aria-label="Link to Near invulnerable">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>15 s</dd></div>  </dl>
+  <div class="text"><p>An amulet’s talisman turns every blow aside for a short while.</p></div>
+</article>
+<article class="entry" id="new-anchor">
+  
+  <h2>New anchor<a class="anchor" href="#new-anchor" aria-label="Link to New anchor">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell ties this ghost to something new.</p></div>
+</article>
+<article class="entry" id="nightvision">
+  
+  <h2>Nightvision<a class="anchor" href="#nightvision" aria-label="Link to Nightvision">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person see in the dark, and aim better there.</p></div>
+</article>
+<article class="entry" id="no-breath-needed">
+  
+  <h2>No breath needed<a class="anchor" href="#no-breath-needed" aria-label="Link to No breath needed">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Vacuum resistance +100%</dd></div>  </dl>
+  <div class="text"><p>A spell lets this body go without air, so vacuum can’t hurt it.</p></div>
+</article>
+<article class="entry" id="no-chains">
+  
+  <h2>No chains<a class="anchor" href="#no-chains" aria-label="Link to No chains">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has cut this person loose from everyone and everything. They have no links, and no spell can make one.</p></div>
+</article>
+<article class="entry" id="no-vice">
+  
+  <h2>No Vice<a class="anchor" href="#no-vice" aria-label="Link to No Vice">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Mental break threshold -5%</dd></div>  </dl>
+  <div class="text"><p>A spell has cut this person’s Vice out. Nothing tempts them, and they break less.</p></div>
+</article>
+<article class="entry" id="no-virtue">
+  
+  <h2>No Virtue<a class="anchor" href="#no-virtue" aria-label="Link to No Virtue">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>A spell has cut this person’s Virtue out. Their cravings run unchecked and they break more easily.</p></div>
+</article>
+<article class="entry" id="numbed-by-sleet">
+  
+  <h2>Numbed by sleet<a class="anchor" href="#numbed-by-sleet" aria-label="Link to Numbed by sleet">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>10 s</dd></div><div><dt>Effects</dt><dd>Move speed x0.6</dd></div>  </dl>
+  <div class="text"><p>Soaked and numb with cold. This person moves slower until it wears off.</p></div>
+</article>
+<article class="entry" id="on-ice">
+  
+  <h2>On ice<a class="anchor" href="#on-ice" aria-label="Link to On ice">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5.16667 s</dd></div><div><dt>Effects</dt><dd>Move speed x0.6</dd></div>  </dl>
+  <div class="text"><p>The ground here is slick with a spell’s ice.</p></div>
+</article>
+<article class="entry" id="one-mind-two-thoughts">
+  
+  <h2>One mind, two thoughts<a class="anchor" href="#one-mind-two-thoughts" aria-label="Link to One mind, two thoughts">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Research speed x1.5, Negotiation x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell splits this mind in two, and both halves work.</p></div>
+</article>
+<article class="entry" id="open-to-spirits">
+  
+  <h2>Open to spirits<a class="anchor" href="#open-to-spirits" aria-label="Link to Open to spirits">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A spell has torn this person open to the spirit side of the world. Spirits, ghosts and Goetia strike them harder.</p></div>
+</article>
+<article class="entry" id="opening-the-way">
+  
+  <h2>Opening the way<a class="anchor" href="#opening-the-way" aria-label="Link to Opening the way">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes the spirits of a place show to everyone.</p></div>
+</article>
+<article class="entry" id="pain-eased">
+  
+  <h2>Pain eased<a class="anchor" href="#pain-eased" aria-label="Link to Pain eased">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Pain x0.5</dd></div>  </dl>
+  <div class="text"><p>A hedge healer eased the pain. For a day it hurts half as much.</p></div>
+</article>
+<article class="entry" id="pariah">
+  
+  <h2>Pariah<a class="anchor" href="#pariah" aria-label="Link to Pariah">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Social impact x0.9 up to Social impact x0.5</dd></div>  </dl>
+  <div class="text"><p>The world has turned its back on this person. Others think less of them, whoever tends them gets a hex, and whoever harms them gets a boon.</p></div>
+</article>
+<article class="entry" id="partial-shift">
+  
+  <h2>Partial shift<a class="anchor" href="#partial-shift" aria-label="Link to Partial shift">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Sharp armour +30%, Blunt armour +20%</dd></div>  </dl>
+  <div class="text"><p>Claws and a tough hide, for now.</p></div>
+</article>
+<article class="entry" id="passed-through-fire">
+  
+  <h2>Passed through fire<a class="anchor" href="#passed-through-fire" aria-label="Link to Passed through fire">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person stepped through a fire as if it wasn’t there. For a while, fire won’t catch them.</p></div>
+</article>
+<article class="entry" id="perfect-balance">
+  
+  <h2>Perfect balance<a class="anchor" href="#perfect-balance" aria-label="Link to Perfect balance">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee hit +5, Shooting accuracy +1, Global work speed +10%</dd></div>  </dl>
+  <div class="text"><p>This person’s tools and weapons sit in their hands as if made for them.</p></div>
+</article>
+<article class="entry" id="perfect-recall">
+  
+  <h2>Perfect recall<a class="anchor" href="#perfect-recall" aria-label="Link to Perfect recall">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Learning speed x1.2</dd></div>  </dl>
+  <div class="text"><p>A spell makes this mind forget nothing. No skill fades while it lasts.</p></div>
+</article>
+<article class="entry" id="perfect-sympathy">
+  
+  <h2>Perfect sympathy<a class="anchor" href="#perfect-sympathy" aria-label="Link to Perfect sympathy">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Social impact x1.15, Global work speed x1.1</dd></div>  </dl>
+  <div class="text"><p>A spell keeps this person in step with whoever and whatever they love. They work faster and people take to them more.</p></div>
+</article>
+<article class="entry" id="perfect-timing">
+  
+  <h2>Perfect timing<a class="anchor" href="#perfect-timing" aria-label="Link to Perfect timing">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Shooting accuracy +1, Melee hit +2, Social impact +5% up to Shooting accuracy +5, Melee hit +10, Social impact +25%</dd></div>  </dl>
+  <div class="text"><p>This person sees the right moment coming.</p></div>
+</article>
+<article class="entry" id="physical-surge">
+  
+  <h2>Physical surge<a class="anchor" href="#physical-surge" aria-label="Link to Physical surge">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Moving +60%, Manipulation +60%, Pain x0.6; Severity -16/day</dd></div>  </dl>
+  <div class="text"><p>A physical surge in the blood. Moving and manipulation are far better, and pain is dulled.</p></div>
+</article>
+<article class="entry" id="poisoned-weapon">
+  
+  <h2>Poisoned weapon<a class="anchor" href="#poisoned-weapon" aria-label="Link to Poisoned weapon">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>6 h</dd></div>  </dl>
+  <div class="text"><p>The melee weapon in hand is coated in contact poison.</p></div>
+</article>
+<article class="entry" id="possessed">
+  
+  <h2>Possessed<a class="anchor" href="#possessed" aria-label="Link to Possessed">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A mage has moved into this person’s head. They do what the mage wants until the spell ends.</p></div>
+</article>
+<article class="entry" id="prepared-items">
+  
+  <h2>Prepared items<a class="anchor" href="#prepared-items" aria-label="Link to Prepared items">#</a></h2>
+  <div class="text"><p>Items this hedge mage has bonded with the Prepare button. Conjuration pulls them at no Willpower cost.</p></div>
+</article>
+<article class="entry" id="present-as-past">
+  
+  <h2>Present as past<a class="anchor" href="#present-as-past" aria-label="Link to Present as past">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Melee dodge +2.5, Shooting accuracy +1 up to Melee dodge +12.5, Shooting accuracy +5</dd></div>  </dl>
+  <div class="text"><p>This person sees what the enemy will do before they do it.</p></div>
+</article>
+<article class="entry" id="psychic-daze">
+  
+  <h2>Psychic daze<a class="anchor" href="#psychic-daze" aria-label="Link to Psychic daze">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Consciousness -10%</dd></div>  </dl>
+  <div class="text"><p>A psychic blow left this mind slow and muddled.</p></div>
+</article>
+<article class="entry" id="psychic-projection">
+  
+  <h2>Psychic projection<a class="anchor" href="#psychic-projection" aria-label="Link to Psychic projection">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Disables all work, violent</dd></div>  </dl>
+  <div class="text"><p>This mage walks the world as a thought, in Twilight. No physical harm reaches them, and they can’t harm, work or carry, but their spells still work.</p></div>
+</article>
+<article class="entry" id="quantum-flux">
+  
+  <h2>Quantum flux<a class="anchor" href="#quantum-flux" aria-label="Link to Quantum flux">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Shooting accuracy +1, Melee hit +2, Pain x0.85 up to Shooting accuracy +5, Melee hit +10, Pain x0.25</dd></div>  </dl>
+  <div class="text"><p>Small chances line up for this person: Pain bothers them less and their aim is truer.</p></div>
+</article>
+<article class="entry" id="quickened-corpse">
+  
+  <h2>Quickened corpse<a class="anchor" href="#quickened-corpse" aria-label="Link to Quickened corpse">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Toxic resistance +100%, Min comfortable temp -200°C, Max comfortable temp +200°C, Move speed x0.6, No pain, No bleeding, No mental breaks, No inspirations, Disables social, intellectual, artistic, caring, animals, cooking, crafting, Immune to flu, plague, malaria, sleeping sickness, fibrous mechanites, sensory mechanites, gut worms, muscle parasites, wound infection, food poisoning</dd></div>  </dl>
+  <div class="text"><p>A spell keeps this body walking. It’s slow, needs nothing and does only simple work. Wounds that would kill it or bring it down end the spell. When the spell ends it crumbles away.</p></div>
+</article>
+<article class="entry" id="quickened-road">
+  
+  <h2>Quickened road<a class="anchor" href="#quickened-road" aria-label="Link to Quickened road">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Move speed x1.5, Caravan speed x1.5</dd></div>  </dl>
+  <div class="text"><p>The road runs shorter for this traveller. Half as fast again for a day, on foot and in a caravan.</p></div>
+</article>
+<article class="entry" id="raised-on-mages-tales">
+  
+  <h2>Raised on mages&#39; tales<a class="anchor" href="#raised-on-mages-tales" aria-label="Link to Raised on mages&#39; tales">#</a></h2>
+  <div class="text"><p>Grew up on mages’ stories. Seeing magic never shakes them badly, and they remember it for three hours where another Sleeper forgets within one.</p></div>
+</article>
+<article class="entry" id="raising-the-gauntlet">
+  
+  <h2>Raising the Gauntlet<a class="anchor" href="#raising-the-gauntlet" aria-label="Link to Raising the Gauntlet">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that thickens the wall between the world and the Shadow in a place.</p></div>
+</article>
+<article class="entry" id="rampant">
+  
+  <h2>Rampant<a class="anchor" href="#rampant" aria-label="Link to Rampant">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>This mage reaches for magic first, for everything, and casts even when told not to. It passes the next time they suffer a Paradox, unless it came from a dramatic failure.</p></div>
+</article>
+<article class="entry" id="read-by-magic">
+  
+  <h2>Read by magic<a class="anchor" href="#read-by-magic" aria-label="Link to Read by magic">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A spell laid this body open to a mage’s sight. Surgery on it goes better for a while.</p></div>
+</article>
+<article class="entry" id="receiver">
+  
+  <h2>Receiver<a class="anchor" href="#receiver" aria-label="Link to Receiver">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Hearing +5% up to Hearing +25%</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person hear far beyond human range. Invisible enemies close by who move are heard.</p></div>
+</article>
+<article class="entry" id="red-light">
+  
+  <h2>Red light<a class="anchor" href="#red-light" aria-label="Link to Red light">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x0.9, Global work speed x0.9 up to Move speed x0.5, Global work speed x0.5</dd></div>  </dl>
+  <div class="text"><p>Nothing happens on time for this person.</p></div>
+</article>
+<article class="entry" id="regeneration">
+  
+  <h2>Regeneration<a class="anchor" href="#regeneration" aria-label="Link to Regeneration">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has grown back a part this body had lost. Unless the spell lasts forever, the part withers when it ends.</p></div>
+</article>
+<article class="entry" id="remote-controlled">
+  
+  <h2>Remote controlled<a class="anchor" href="#remote-controlled" aria-label="Link to Remote controlled">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this mechanoid fight for the mage who cast it, with no mechlink.</p></div>
+</article>
+<article class="entry" id="rending-friction">
+  
+  <h2>Rending friction<a class="anchor" href="#rending-friction" aria-label="Link to Rending friction">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes the air tear at this person when they move.</p></div>
+</article>
+<article class="entry" id="repelling-animals">
+  
+  <h2>Repelling animals<a class="anchor" href="#repelling-animals" aria-label="Link to Repelling animals">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps animals out of a place.</p></div>
+</article>
+<article class="entry" id="repelling-dirt">
+  
+  <h2>Repelling dirt<a class="anchor" href="#repelling-dirt" aria-label="Link to Repelling dirt">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps filth out of a place.</p></div>
+</article>
+<article class="entry" id="reprogrammed">
+  
+  <h2>Reprogrammed<a class="anchor" href="#reprogrammed" aria-label="Link to Reprogrammed">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has changed this person: A trait, a passion or a few skill levels.</p></div>
+</article>
+<article class="entry" id="reshaping-a-place">
+  
+  <h2>Reshaping a place<a class="anchor" href="#reshaping-a-place" aria-label="Link to Reshaping a place">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that has softened walls, frozen water or made solid things thin as smoke.</p></div>
+</article>
+<article class="entry" id="resists-binding">
+  
+  <h2>Resists binding<a class="anchor" href="#resists-binding" aria-label="Link to Resists binding">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>6 h</dd></div>  </dl>
+  <div class="text"><p>A binding on this creature went wrong. No hedge ritual can bind it until this wears off.</p></div>
+</article>
+<article class="entry" id="resources">
+  
+  <h2>Resources<a class="anchor" href="#resources" aria-label="Link to Resources">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Trade prices +5% up to Trade prices +25%</dd></div>  </dl>
+  <div class="text"><p>Luck has put the right people in the right places. Traders give this person better prices.</p></div>
+</article>
+<article class="entry" id="revenant">
+  
+  <h2>Revenant<a class="anchor" href="#revenant" aria-label="Link to Revenant">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has made this being solid and seen, and it fights for the one who cast it.</p></div>
+</article>
+<article class="entry" id="rewritten-blood">
+  
+  <h2>Rewritten blood<a class="anchor" href="#rewritten-blood" aria-label="Link to Rewritten blood">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has rewritten one of this person’s genes. When it ends, the gene goes back as it was.</p></div>
+</article>
+<article class="entry" id="rewritten-past">
+  
+  <h2>Rewritten past<a class="anchor" href="#rewritten-past" aria-label="Link to Rewritten past">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person remembers a past that wasn’t theirs until a spell gave it to them.</p></div>
+</article>
+<article class="entry" id="rewritten-past-2">
+  
+  <h2>Rewritten past<a class="anchor" href="#rewritten-past-2" aria-label="Link to Rewritten past">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell gave this person a past in which they never learned one of their powers. They can’t use it until the spell runs out.</p></div>
+</article>
+<article class="entry" id="ridden">
+  
+  <h2>Ridden<a class="anchor" href="#ridden" aria-label="Link to Ridden">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A mage has taken over this body. It does what they want until the spell ends.</p></div>
+</article>
+<article class="entry" id="riding-another-body">
+  
+  <h2>Riding another body<a class="anchor" href="#riding-another-body" aria-label="Link to Riding another body">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>This mage’s mind is elsewhere, riding another body. Their own lies helpless, and any harm to it calls them back.</p></div>
+</article>
+<article class="entry" id="routing-power">
+  
+  <h2>Routing power<a class="anchor" href="#routing-power" aria-label="Link to Routing power">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that sends a power net’s whole output to one building.</p></div>
+</article>
+<article class="entry" id="running-fast">
+  
+  <h2>Running fast<a class="anchor" href="#running-fast" aria-label="Link to Running fast">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>40 s</dd></div><div><dt>Effects</dt><dd>Move speed x3</dd></div>  </dl>
+  <div class="text"><p>Distance blurs. This person runs three times as fast for a short while.</p></div>
+</article>
+<article class="entry" id="sacred-geometry">
+  
+  <h2>Sacred geometry<a class="anchor" href="#sacred-geometry" aria-label="Link to Sacred geometry">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell shows this mage the ley lines under the land and the nodes where they cross.</p></div>
+</article>
+<article class="entry" id="salted-flesh">
+  
+  <h2>Salted flesh<a class="anchor" href="#salted-flesh" aria-label="Link to Salted flesh">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div><div><dt>Effects</dt><dd>Injury healing factor x0, Pain +15%</dd></div>  </dl>
+  <div class="text"><p>The cursed ground this person stands on keeps their wounds from closing and sharpens every ache.</p></div>
+</article>
+<article class="entry" id="salting-the-earth">
+  
+  <h2>Salting the earth<a class="anchor" href="#salting-the-earth" aria-label="Link to Salting the earth">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a curse on a place: Nothing grows there, and the living sicken.</p></div>
+</article>
+<article class="entry" id="sand-in-the-eyes">
+  
+  <h2>Sand in the eyes<a class="anchor" href="#sand-in-the-eyes" aria-label="Link to Sand in the eyes">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>2 s</dd></div><div><dt>Effects</dt><dd>Sight max 15%</dd></div>  </dl>
+  <div class="text"><p>A spell threw sand in this person’s eyes. They can hardly see until they blink it out.</p></div>
+</article>
+<article class="entry" id="scales">
+  
+  <h2>Scales<a class="anchor" href="#scales" aria-label="Link to Scales">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div><div><dt>Effects</dt><dd>Sharp armour +15%, Blunt armour +8%</dd></div>  </dl>
+  <div class="text"><p>Small hard scales over the skin that turn some of a blade or a blow.</p></div>
+</article>
+<article class="entry" id="scoured-pattern">
+  
+  <h2>Scoured pattern<a class="anchor" href="#scoured-pattern" aria-label="Link to Scoured pattern">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>This mage burned part of their own body’s Pattern for Mana. It comes back in a day.</p></div>
+</article>
+<article class="entry" id="screaming-stones">
+  
+  <h2>Screaming stones<a class="anchor" href="#screaming-stones" aria-label="Link to Screaming stones">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div><div><dt>Effects</dt><dd>Rest fall x2</dd></div>  </dl>
+  <div class="text"><p>The stones here scream, just too quietly to be sure. Sleep won’t come.</p></div>
+</article>
+<article class="entry" id="scrying">
+  
+  <h2>Scrying<a class="anchor" href="#scrying" aria-label="Link to Scrying">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage sees a far spot as if she stood there, and her spells that need sight reach whoever is near it.</p></div>
+</article>
+<article class="entry" id="shadow-fighter">
+  
+  <h2>Shadow fighter<a class="anchor" href="#shadow-fighter" aria-label="Link to Shadow fighter">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has stood the caster’s shadow up to fight. It keeps near her, goes for her enemies, and fades when the spell ends.</p></div>
+</article>
+<article class="entry" id="shadow-flesh">
+  
+  <h2>Shadow flesh<a class="anchor" href="#shadow-flesh" aria-label="Link to Shadow flesh">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Disables all work, violent</dd></div>  </dl>
+  <div class="text"><p>A spell has made this person a shadow on the ghostly side of the world. No physical harm reaches them, and they can’t harm, work or carry, but their spells still work. In the dark nobody sees them, and they slide through walls.</p></div>
+</article>
+<article class="entry" id="shadow-walk">
+  
+  <h2>Shadow walk<a class="anchor" href="#shadow-walk" aria-label="Link to Shadow walk">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell hides this person from spirits. They pass them by, banes included.</p></div>
+</article>
+<article class="entry" id="shapechanged">
+  
+  <h2>Shapechanged<a class="anchor" href="#shapechanged" aria-label="Link to Shapechanged">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell holds this person in the body of an animal.</p></div>
+</article>
+<article class="entry" id="shaped-ephemera">
+  
+  <h2>Shaped ephemera<a class="anchor" href="#shaped-ephemera" aria-label="Link to Shaped ephemera">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Blunt armour +30%, Sharp armour +30%, Melee damage x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell has made this ghost’s own stuff into a weapon and armor. It hits harder and shrugs off more.</p></div>
+</article>
+<article class="entry" id="shaping-hands">
+  
+  <h2>Shaping hands<a class="anchor" href="#shaping-hands" aria-label="Link to Shaping hands">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Construction speed +20% up to Construction speed +100%</dd></div>  </dl>
+  <div class="text"><p>Stone, wood and metal give way under this person’s hands. Building and repairing go faster.</p></div>
+</article>
+<article class="entry" id="shared-fate">
+  
+  <h2>Shared fate<a class="anchor" href="#shared-fate" aria-label="Link to Shared fate">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person’s fate is tied to a mage’s. Wounds to one land on the other too.</p></div>
+</article>
+<article class="entry" id="sharpened-sight">
+  
+  <h2>Sharpened sight<a class="anchor" href="#sharpened-sight" aria-label="Link to Sharpened sight">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Sight +25%</dd></div>  </dl>
+  <div class="text"><p>A medallion’s talisman has sharpened this person’s sight for a little while.</p></div>
+</article>
+<article class="entry" id="shield-of-chronos">
+  
+  <h2>Shield of Chronos<a class="anchor" href="#shield-of-chronos" aria-label="Link to Shield of Chronos">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell guards this person’s past and future. Another mage’s Time spell must win a Clash of Wills to touch them.</p></div>
+</article>
+<article class="entry" id="shielded-from-shock">
+  
+  <h2>Shielded from shock<a class="anchor" href="#shielded-from-shock" aria-label="Link to Shielded from shock">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell turns electric current away from this person, and their blows carry it into whoever they strike.</p></div>
+</article>
+<article class="entry" id="signature-nimbus">
+  
+  <h2>Signature nimbus<a class="anchor" href="#signature-nimbus" aria-label="Link to Signature nimbus">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>7 days</dd></div>  </dl>
+  <div class="text"><p>A trace of the mage whose magic touched this person.</p></div>
+</article>
+<article class="entry" id="silent">
+  
+  <h2>Silent<a class="anchor" href="#silent" aria-label="Link to Silent">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell swallows every sound this person makes. Sleepers, ambushes and tripwires don’t hear them pass.</p></div>
+</article>
+<article class="entry" id="skipped-second">
+  
+  <h2>Skipped second<a class="anchor" href="#skipped-second" aria-label="Link to Skipped second">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 s</dd></div><div><dt>Effects</dt><dd>Move speed x0.9</dd></div>  </dl>
+  <div class="text"><p>A second stolen by a small spell. This person moves a little slower until it passes.</p></div>
+</article>
+<article class="entry" id="sleepless">
+  
+  <h2>Sleepless<a class="anchor" href="#sleepless" aria-label="Link to Sleepless">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Rest fall rate factor x0</dd></div>  </dl>
+  <div class="text"><p>A spell keeps this body from tiring.</p></div>
+</article>
+<article class="entry" id="slippery-ground">
+  
+  <h2>Slippery ground<a class="anchor" href="#slippery-ground" aria-label="Link to Slippery ground">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes the ground under this person slick as ice.</p></div>
+</article>
+<article class="entry" id="slowed">
+  
+  <h2>Slowed<a class="anchor" href="#slowed" aria-label="Link to Slowed">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x0.5 up to Move speed x0.12</dd></div>  </dl>
+  <div class="text"><p>A spell drags at this person’s every move.</p></div>
+</article>
+<article class="entry" id="slowed-work">
+  
+  <h2>Slowed work<a class="anchor" href="#slowed-work" aria-label="Link to Slowed work">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Global work speed x0.5 up to Global work speed x0.17</dd></div>  </dl>
+  <div class="text"><p>Time drags for this person. Every job takes many times as long.</p></div>
+</article>
+<article class="entry" id="slumbering">
+  
+  <h2>Slumbering<a class="anchor" href="#slumbering" aria-label="Link to Slumbering">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A spell keeps this beaten spirit asleep instead of fading.</p></div>
+</article>
+<article class="entry" id="social-network">
+  
+  <h2>Social network<a class="anchor" href="#social-network" aria-label="Link to Social network">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has made this mage friends in a faction overnight. Its goodwill falls back when the spell ends.</p></div>
+</article>
+<article class="entry" id="softened-armor">
+  
+  <h2>Softened armor<a class="anchor" href="#softened-armor" aria-label="Link to Softened armor">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Incoming damage +10% up to Incoming damage +50%</dd></div>  </dl>
+  <div class="text"><p>A spell has made what this person wears soft as cloth. Blows land harder.</p></div>
+</article>
+<article class="entry" id="soul-armor">
+  
+  <h2>Soul armor<a class="anchor" href="#soul-armor" aria-label="Link to Soul armor">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Mental break threshold -5%</dd></div>  </dl>
+  <div class="text"><p>A spell binds this person’s soul fast. Any spell that would tear it out must win a Clash of Wills.</p></div>
+</article>
+<article class="entry" id="soulless">
+  
+  <h2>Soulless<a class="anchor" href="#soulless" aria-label="Link to Soulless">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Enervated: Global work speed x0.7, Consciousness -15%; Thrall: Global work speed x0.7, Consciousness -15%, No mental breaks, No inspirations; Severity +1/day</dd></div>  </dl>
+  <div class="text"><p>There is no soul in this body. It goes on living, but it feels less and wants less every day, until nothing is left but a puppet that does what it’s told.</p></div>
+</article>
+<article class="entry" id="sound-from-nowhere">
+  
+  <h2>Sound from nowhere<a class="anchor" href="#sound-from-nowhere" aria-label="Link to Sound from nowhere">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div><div><dt>Effects</dt><dd>Rest fall x1.5</dd></div>  </dl>
+  <div class="text"><p>A sound with no source fills this place: A hum, a far-off voice, something breathing. No one here can rest properly.</p></div>
+</article>
+<article class="entry" id="space-ward">
+  
+  <h2>Space ward<a class="anchor" href="#space-ward" aria-label="Link to Space ward">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell folds the space around this person shut against other mages’ Space magic.</p></div>
+</article>
+<article class="entry" id="speaking-with-beasts">
+  
+  <h2>Speaking with beasts<a class="anchor" href="#speaking-with-beasts" aria-label="Link to Speaking with beasts">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Tame chance +10%, Train chance +10% up to Tame chance +50%, Train chance +50%</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person understand animals, and be understood by them.</p></div>
+</article>
+<article class="entry" id="speaking-with-the-dead">
+  
+  <h2>Speaking with the dead<a class="anchor" href="#speaking-with-the-dead" aria-label="Link to Speaking with the dead">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that shows the ghosts around them.</p></div>
+</article>
+<article class="entry" id="speed-potion">
+  
+  <h2>Speed potion<a class="anchor" href="#speed-potion" aria-label="Link to Speed potion">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Winded: Move speed x0.7, Breathing -20%; Racing: Move speed x2; Severity -5.33/day</dd></div>  </dl>
+  <div class="text"><p>A speed potion in the blood: An hour and a half at double speed, then three hours winded and slow.</p></div>
+</article>
+<article class="entry" id="spell-trigger">
+  
+  <h2>Spell trigger<a class="anchor" href="#spell-trigger" aria-label="Link to Spell trigger">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A mage has set a trigger on this person’s fate and will know when the chosen thing happens to them.</p></div>
+</article>
+<article class="entry" id="spent-luck">
+  
+  <h2>Spent luck<a class="anchor" href="#spent-luck" aria-label="Link to Spent luck">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>5 days</dd></div>  </dl>
+  <div class="text"><p>This person picked what fate would bring. Until this ends, they can’t use Shifting the Odds or Strings of Fate again.</p></div>
+</article>
+<article class="entry" id="spirit-claws">
+  
+  <h2>Spirit claws<a class="anchor" href="#spirit-claws" aria-label="Link to Spirit claws">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person’s blows bite into anyone the spirits have touched.</p></div>
+</article>
+<article class="entry" id="sprain">
+  
+  <h2>Sprain<a class="anchor" href="#sprain" aria-label="Link to Sprain">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>4 days</dd></div><div><dt>Effects</dt><dd>Moving -20%, Pain +5%</dd></div>  </dl>
+  <div class="text"><p>A turned joint. It hurts to walk on.</p></div>
+</article>
+<article class="entry" id="stealing-fire">
+  
+  <h2>Stealing fire<a class="anchor" href="#stealing-fire" aria-label="Link to Stealing fire">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this Sleeper stand beside magic without flinching. When it ends, everything they saw hits them at once.</p></div>
+</article>
+<article class="entry" id="stench-of-rot">
+  
+  <h2>Stench of rot<a class="anchor" href="#stench-of-rot" aria-label="Link to Stench of rot">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>From 1: Social impact -10%; From 2: Social impact -20%; From 3: Social impact -30%</dd></div>  </dl>
+  <div class="text"><p>This person smells of the grave. Nobody wants to stand near them, let alone listen.</p></div>
+</article>
+<article class="entry" id="sting">
+  
+  <h2>Sting<a class="anchor" href="#sting" aria-label="Link to Sting">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Pain +5%</dd></div>  </dl>
+  <div class="text"><p>A small spell’s sting, still smarting.</p></div>
+</article>
+<article class="entry" id="stolen-years">
+  
+  <h2>Stolen years<a class="anchor" href="#stolen-years" aria-label="Link to Stolen years">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>The years a spell gave this creature were taken back all at once. It lies senseless until the shock wears off.</p></div>
+</article>
+<article class="entry" id="stone-heavy">
+  
+  <h2>Stone-heavy<a class="anchor" href="#stone-heavy" aria-label="Link to Stone-heavy">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Move speed x0.6, Incoming damage x0.5</dd></div>  </dl>
+  <div class="text"><p>A bound earth elemental: Slow, hard to hurt, and it mines.</p></div>
+</article>
+<article class="entry" id="strength-of-mana">
+  
+  <h2>Strength of Mana<a class="anchor" href="#strength-of-mana" aria-label="Link to Strength of Mana">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>From 1: Melee damage x0.6, Carry capacity x0.6, Incoming damage x1.4; From 2: Melee damage x0.8, Carry capacity x0.8, Incoming damage x1.2; From 4: Melee damage x1.25, Carry capacity x1.25, Incoming damage x0.85; From 5: Melee damage x1.5, Carry capacity x1.5, Incoming damage x0.7</dd></div>  </dl>
+  <div class="text"><p>How much Mana went into this servant: The more, the harder it hits, the more it carries and the less harm it takes.</p></div>
+</article>
+<article class="entry" id="strong-elixir">
+  
+  <h2>Strong elixir<a class="anchor" href="#strong-elixir" aria-label="Link to Strong elixir">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Moving +35%, Manipulation +35%; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>The strong elixir at work. Moving and manipulation are much better.</p></div>
+</article>
+<article class="entry" id="stunning-blows">
+  
+  <h2>Stunning blows<a class="anchor" href="#stunning-blows" aria-label="Link to Stunning blows">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This person’s blows carry enough force to leave someone reeling.</p></div>
+</article>
+<article class="entry" id="summoned">
+  
+  <h2>Summoned<a class="anchor" href="#summoned" aria-label="Link to Summoned">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>6 h</dd></div>  </dl>
+  <div class="text"><p>Someone’s ritual called this creature, and it hasn’t been released yet.</p></div>
+</article>
+<article class="entry" id="summoned-2">
+  
+  <h2>Summoned<a class="anchor" href="#summoned-2" aria-label="Link to Summoned">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has called this being. It keeps near the one who called it, and it shows.</p></div>
+</article>
+<article class="entry" id="superlative-luck">
+  
+  <h2>Superlative luck<a class="anchor" href="#superlative-luck" aria-label="Link to Superlative luck">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Each charge makes the next thing this person makes come out at a master’s quality, or a surgery they do sure to succeed.</p></div>
+</article>
+<article class="entry" id="supernal-rounds">
+  
+  <h2>Supernal rounds<a class="anchor" href="#supernal-rounds" aria-label="Link to Supernal rounds">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell turns this person’s shots to light that pierces armour and reaches into Twilight.</p></div>
+</article>
+<article class="entry" id="supernal-veil">
+  
+  <h2>Supernal veil<a class="anchor" href="#supernal-veil" aria-label="Link to Supernal veil">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell hangs a veil over this person. Supernal sight slides off it.</p></div>
+</article>
+<article class="entry" id="suppressed-aura">
+  
+  <h2>Suppressed aura<a class="anchor" href="#suppressed-aura" aria-label="Link to Suppressed aura">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell dims this person’s soul. Hunters and other kinds’ senses take them for an ordinary sleeper.</p></div>
+</article>
+<article class="entry" id="suppressed-life">
+  
+  <h2>Suppressed life<a class="anchor" href="#suppressed-life" aria-label="Link to Suppressed life">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes this person look dead. Nobody attacks them until they attack.</p></div>
+</article>
+<article class="entry" id="swallowed-by-the-dark">
+  
+  <h2>Swallowed by the dark<a class="anchor" href="#swallowed-by-the-dark" aria-label="Link to Swallowed by the dark">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 s</dd></div>  </dl>
+  <div class="text"><p>The dark hides this person from everyone outside it.</p></div>
+</article>
+<article class="entry" id="swarm">
+  
+  <h2>Swarm<a class="anchor" href="#swarm" aria-label="Link to Swarm">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>She is a swarm of small animals. Single blows pass through her; fire and blasts still hurt.</p></div>
+</article>
+<article class="entry" id="sweet-sleep">
+  
+  <h2>Sweet sleep<a class="anchor" href="#sweet-sleep" aria-label="Link to Sweet sleep">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Rest rate multiplier x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell gives this person the deepest sleep there is, and good dreams in it.</p></div>
+</article>
+<article class="entry" id="sworn-oath">
+  
+  <h2>Sworn oath<a class="anchor" href="#sworn-oath" aria-label="Link to Sworn oath">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Fate witnessed this person’s oath. Keeping it brings luck; breaking it brings a hex.</p></div>
+</article>
+<article class="entry" id="talk-foreseen">
+  
+  <h2>Talk foreseen<a class="anchor" href="#talk-foreseen" aria-label="Link to Talk foreseen">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A mage has seen how her next talk with this person goes, and knows what to say.</p></div>
+</article>
+<article class="entry" id="tamed-by-magic">
+  
+  <h2>Tamed by magic<a class="anchor" href="#tamed-by-magic" aria-label="Link to Tamed by magic">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell keeps this animal tame. It goes back to the wild when the spell ends.</p></div>
+</article>
+<article class="entry" id="telepathy">
+  
+  <h2>Telepathy<a class="anchor" href="#telepathy" aria-label="Link to Telepathy">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Social impact x1.1 up to Social impact x1.5</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person hear the thoughts of those they talk to.</p></div>
+</article>
+<article class="entry" id="terrified">
+  
+  <h2>Terrified<a class="anchor" href="#terrified" aria-label="Link to Terrified">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>30 s</dd></div><div><dt>Effects</dt><dd>Shooting accuracy -0.05, Melee hit -2, Mental break threshold +10%, Move speed x0.85, Global work speed x0.75</dd></div>  </dl>
+  <div class="text"><p>Dread of the dark has hold of this person. They lose two dice on every roll, and shoot, fight, move and work worse.</p></div>
+</article>
+<article class="entry" id="the-body-is-the-temple">
+  
+  <h2>The Body Is the Temple<a class="anchor" href="#the-body-is-the-temple" aria-label="Link to The Body Is the Temple">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Scales (1 to 5): Melee hit +1.5, Melee dodge +1.5 up to Melee hit +7.5, Melee dodge +7.5</dd></div>  </dl>
+  <div class="text"><p>Unarmed, she hits and dodges in melee better with every dot of Life. Holding a weapon, it does nothing.</p></div>
+</article>
+<article class="entry" id="the-book-they-stole">
+  
+  <h2>The book they stole<a class="anchor" href="#the-book-they-stole" aria-label="Link to The book they stole">#</a></h2>
+  <div class="text"><p>Makes a stranger one of the mod’s own as they arrive. It doesn’t stay.</p></div>
+</article>
+<article class="entry" id="the-known-path">
+  
+  <h2>The Known Path<a class="anchor" href="#the-known-path" aria-label="Link to The Known Path">#</a></h2>
+  <div class="text"><p>A caravan she travels with moves 10% faster for each dot of Space.</p></div>
+</article>
+<article class="entry" id="the-penultimate-answer">
+  
+  <h2>The Penultimate Answer<a class="anchor" href="#the-penultimate-answer" aria-label="Link to The Penultimate Answer">#</a></h2>
+  <div class="text"><p>She feels every big threat a few hours before it comes.</p></div>
+</article>
+<article class="entry" id="the-supernal-self">
+  
+  <h2>The Supernal Self<a class="anchor" href="#the-supernal-self" aria-label="Link to The Supernal Self">#</a></h2>
+  <div class="text"><p>She no longer ages, and her bare hands hit ghosts and spirits.</p></div>
+</article>
+<article class="entry" id="the-trackless-way">
+  
+  <h2>The Trackless Way<a class="anchor" href="#the-trackless-way" aria-label="Link to The Trackless Way">#</a></h2>
+  <div class="text"><p>A caravan she travels with is missed by ambushes 15% of the time for each dot of Space.</p></div>
+</article>
+<article class="entry" id="the-unbroken-body">
+  
+  <h2>The Unbroken Body<a class="anchor" href="#the-unbroken-body" aria-label="Link to The Unbroken Body">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>No pain</dd></div>  </dl>
+  <div class="text"><p>She feels no pain, so pain can’t knock her down.</p></div>
+</article>
+<article class="entry" id="the-undisturbed-scene">
+  
+  <h2>The Undisturbed Scene<a class="anchor" href="#the-undisturbed-scene" aria-label="Link to The Undisturbed Scene">#</a></h2>
+  <div class="text"><p>Her Focused Mage Sight gets a die for every dot of Time.</p></div>
+</article>
+<article class="entry" id="thing-lodged-inside">
+  
+  <h2>Thing lodged inside<a class="anchor" href="#thing-lodged-inside" aria-label="Link to Thing lodged inside">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Moving -10%, Pain +15%, Healing x0</dd></div>  </dl>
+  <div class="text"><p>Something was put into this body where it stood: A stone, a splinter of wood, a fork. It hurts, and the wounds won’t close while it’s there. A doctor can cut it out.</p></div>
+</article>
+<article class="entry" id="thoughts-read">
+  
+  <h2>Thoughts read<a class="anchor" href="#thoughts-read" aria-label="Link to Thoughts read">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>A mage has a hold on this person’s surface thoughts and can follow them in a talk.</p></div>
+</article>
+<article class="entry" id="thralls-leash">
+  
+  <h2>Thrall&#39;s leash<a class="anchor" href="#thralls-leash" aria-label="Link to Thrall&#39;s leash">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sharp armour +20%, Blunt armour +20%, Mental break threshold -20%, Sight +10%, Manipulation +10%</dd></div>  </dl>
+  <div class="text"><p>A blank calm sits on this person like a hand on the shoulder. Someone else’s will keeps them steady, hardens their skin against blows and sharpens their aim. If that someone falls, the calm goes with them.</p></div>
+</article>
+<article class="entry" id="tireless-work">
+  
+  <h2>Tireless work<a class="anchor" href="#tireless-work" aria-label="Link to Tireless work">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell speeds up time for this person while they work.</p></div>
+</article>
+<article class="entry" id="tonic-of-clear-eyes">
+  
+  <h2>Tonic of clear eyes<a class="anchor" href="#tonic-of-clear-eyes" aria-label="Link to Tonic of clear eyes">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Sight +20%; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>The tonic of clear eyes at work. Sight is better.</p></div>
+</article>
+<article class="entry" id="tonic-of-steady-hands">
+  
+  <h2>Tonic of steady hands<a class="anchor" href="#tonic-of-steady-hands" aria-label="Link to Tonic of steady hands">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Manipulation +20%; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>The tonic of steady hands at work. Manipulation is better.</p></div>
+</article>
+<article class="entry" id="tonic-of-vigor">
+  
+  <h2>Tonic of vigor<a class="anchor" href="#tonic-of-vigor" aria-label="Link to Tonic of vigor">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Moving +20%; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>The tonic of vigor at work. Moving is better.</p></div>
+</article>
+<article class="entry" id="torn-from-within">
+  
+  <h2>Torn from within<a class="anchor" href="#torn-from-within" aria-label="Link to Torn from within">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Pain +30%</dd></div>  </dl>
+  <div class="text"><p>Inner wounds from a spell that burn like fire.</p></div>
+</article>
+<article class="entry" id="touch-of-the-grave">
+  
+  <h2>Touch of the grave<a class="anchor" href="#touch-of-the-grave" aria-label="Link to Touch of the grave">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person’s blows reach ghosts and anything else in Twilight.</p></div>
+</article>
+<article class="entry" id="tough-hide">
+  
+  <h2>Tough hide<a class="anchor" href="#tough-hide" aria-label="Link to Tough hide">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Sharp armour +25%, Blunt armour +15%</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature a hide that turns blades and blows.</p></div>
+</article>
+<article class="entry" id="toughened-skin">
+  
+  <h2>Toughened skin<a class="anchor" href="#toughened-skin" aria-label="Link to Toughened skin">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Sharp armour +15%, Blunt armour +15%</dd></div>  </dl>
+  <div class="text"><p>A spell has toughened this person’s skin.</p></div>
+</article>
+<article class="entry" id="tracking-by-scent">
+  
+  <h2>Tracking by scent<a class="anchor" href="#tracking-by-scent" aria-label="Link to Tracking by scent">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person follow scents like a hound. Nobody hidden or invisible close by escapes their nose.</p></div>
+</article>
+<article class="entry" id="trapped-in-a-thought">
+  
+  <h2>Trapped in a thought<a class="anchor" href="#trapped-in-a-thought" aria-label="Link to Trapped in a thought">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>A spell has caught this mind in a loop. The body doesn’t move until it ends.</p></div>
+</article>
+<article class="entry" id="treated-by-hedge-magic">
+  
+  <h2>Treated by hedge magic<a class="anchor" href="#treated-by-hedge-magic" aria-label="Link to Treated by hedge magic">#</a></h2>
+  <div class="text"><p>Some of these wounds have already had a hedge healer’s one try.</p></div>
+</article>
+<article class="entry" id="tuned-in">
+  
+  <h2>Tuned in<a class="anchor" href="#tuned-in" aria-label="Link to Tuned in">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell lets this person hear radio waves. Raiders’ chatter warns of a raid two hours early.</p></div>
+</article>
+<article class="entry" id="turned">
+  
+  <h2>Turned<a class="anchor" href="#turned" aria-label="Link to Turned">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has turned this person’s mind: They fight for another side until it ends.</p></div>
+</article>
+<article class="entry" id="turning-gravity">
+  
+  <h2>Turning gravity<a class="anchor" href="#turning-gravity" aria-label="Link to Turning gravity">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that makes down point to the edges of a place.</p></div>
+</article>
+<article class="entry" id="turning-luck">
+  
+  <h2>Turning luck<a class="anchor" href="#turning-luck" aria-label="Link to Turning luck">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A small turn of luck is coming for this person.</p></div>
+</article>
+<article class="entry" id="turning-momentum">
+  
+  <h2>Turning momentum<a class="anchor" href="#turning-momentum" aria-label="Link to Turning momentum">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell turns shots aside before they reach this person.</p></div>
+</article>
+<article class="entry" id="twilight-form">
+  
+  <h2>Twilight form<a class="anchor" href="#twilight-form" aria-label="Link to Twilight form">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Disables all work, violent</dd></div>  </dl>
+  <div class="text"><p>This person walked through a ghost gate. They are a shade on the ghostly side of the world: No physical harm reaches them, and they can’t harm, work or carry. Walking through the gate again brings them back.</p></div>
+</article>
+<article class="entry" id="twilight-sight">
+  
+  <h2>Twilight sight<a class="anchor" href="#twilight-sight" aria-label="Link to Twilight sight">#</a></h2>
+  <div class="text"><p>A Consilium mage opened this animal’s eyes to Twilight. Awake, it sees ghosts, spirits and anything hiding by magic within 8 cells, and while it stays close, so do you.</p></div>
+</article>
+<article class="entry" id="twilit-body">
+  
+  <h2>Twilit body<a class="anchor" href="#twilit-body" aria-label="Link to Twilit body">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Disables all work, violent</dd></div>  </dl>
+  <div class="text"><p>A spell has made this person a shade on the spirit side of the world. No physical harm reaches them, and they can’t harm, work or carry, but their spells still work.</p></div>
+</article>
+<article class="entry" id="two-teachers">
+  
+  <h2>Two teachers<a class="anchor" href="#two-teachers" aria-label="Link to Two teachers">#</a></h2>
+  <div class="text"><p>Makes a stranger one of the mod’s own as they arrive. It doesn’t stay.</p></div>
+</article>
+<article class="entry" id="unbroken-voice">
+  
+  <h2>Unbroken voice<a class="anchor" href="#unbroken-voice" aria-label="Link to Unbroken voice">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Trade prices +15%</dd></div>  </dl>
+  <div class="text"><p>A trader couldn’t say no to her. Her prices are better today.</p></div>
+</article>
+<article class="entry" id="uneasy-ally">
+  
+  <h2>Uneasy ally<a class="anchor" href="#uneasy-ally" aria-label="Link to Uneasy ally">#</a></h2>
+  <div class="text"><p>This hunter came along because someone said there were monsters here. They keep one eye on the person who brought them.</p></div>
+</article>
+<article class="entry" id="universal-language">
+  
+  <h2>Universal language<a class="anchor" href="#universal-language" aria-label="Link to Universal language">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Trade prices +5%, Social impact x1.2, Negotiation x1.2, Conversion power x1.2, Entity study rate x1.3</dd></div>  </dl>
+  <div class="text"><p>A spell makes every tongue plain to this person, and theirs to everyone.</p></div>
+</article>
+<article class="entry" id="unmarred-form">
+  
+  <h2>Unmarred Form<a class="anchor" href="#unmarred-form" aria-label="Link to Unmarred Form">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Healing x2, Immune to flu, plague, malaria, sleeping sickness, gut worms, muscle parasites, fibrous mechanites, sensory mechanites, diarrhea, dysentery, cholera</dd></div>  </dl>
+  <div class="text"><p>She heals twice as fast and never catches a disease.</p></div>
+</article>
+<article class="entry" id="unnerved">
+  
+  <h2>Unnerved<a class="anchor" href="#unnerved" aria-label="Link to Unnerved">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>30 s</dd></div><div><dt>Effects</dt><dd>Mental break threshold +8%, Move speed -0.3 c/s</dd></div>  </dl>
+  <div class="text"><p>This person sees things moving in the dark. They are jumpy and slower to act.</p></div>
+</article>
+<article class="entry" id="unnoticed">
+  
+  <h2>Unnoticed<a class="anchor" href="#unnoticed" aria-label="Link to Unnoticed">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell makes eyes slide off this person. Nobody minds them until they attack.</p></div>
+</article>
+<article class="entry" id="unravelled-flesh">
+  
+  <h2>Unravelled flesh<a class="anchor" href="#unravelled-flesh" aria-label="Link to Unravelled flesh">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Flesh a spell has pulled apart from its Pattern. It heals slowly, even for those who heal fast.</p></div>
+</article>
+<article class="entry" id="vampires-might">
+  
+  <h2>Vampire&#39;s might<a class="anchor" href="#vampires-might" aria-label="Link to Vampire&#39;s might">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Thirsty: Hunger x2.5; Mighty: Melee damage x1.6, Move speed x1.5, Carry capacity x1.5; Severity -3.2/day</dd></div>  </dl>
+  <div class="text"><p>Borrowed vampire strength: An hour and a half of hitting harder and running faster, then six hours ravenous, when they may fly into a rage.</p></div>
+</article>
+<article class="entry" id="veil-of-moments">
+  
+  <h2>Veil of moments<a class="anchor" href="#veil-of-moments" aria-label="Link to Veil of moments">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>No bleeding, Healing x0, No mental breaks</dd></div>  </dl>
+  <div class="text"><p>Time has stopped for this person’s ills: No bleeding, no worsening, no healing.</p></div>
+</article>
+<article class="entry" id="veiling-a-place">
+  
+  <h2>Veiling a place<a class="anchor" href="#veiling-a-place" aria-label="Link to Veiling a place">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that hides the magic in a place from Supernal sight.</p></div>
+</article>
+<article class="entry" id="venom-cursed">
+  
+  <h2>Venom-cursed<a class="anchor" href="#venom-cursed" aria-label="Link to Venom-cursed">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Move speed x0.5</dd></div>  </dl>
+  <div class="text"><p>A cursed bite drags at this spirit’s every move.</p></div>
+</article>
+<article class="entry" id="vision-draught">
+  
+  <h2>Vision draught<a class="anchor" href="#vision-draught" aria-label="Link to Vision draught">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Psychic sensitivity +50%; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>The vision draught holds the mind open. Psychic sensitivity is much higher.</p></div>
+</article>
+<article class="entry" id="vitae-potion">
+  
+  <h2>Vitae potion<a class="anchor" href="#vitae-potion" aria-label="Link to Vitae potion">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee damage x1.3, Carry capacity x1.5, Moving +15%, Healing x3; Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>Borrowed vitae in the blood: Wounds heal faster and the body is stronger and quicker. It fades in a day.</p></div>
+</article>
+<article class="entry" id="wall-from-nothing">
+  
+  <h2>Wall from nothing<a class="anchor" href="#wall-from-nothing" aria-label="Link to Wall from nothing">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A line of walls a spell made out of nothing. They go when it ends.</p></div>
+</article>
+<article class="entry" id="wall-crawling">
+  
+  <h2>Wall-crawling<a class="anchor" href="#wall-crawling" aria-label="Link to Wall-crawling">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell has given this creature hands and feet that grip stone. It walks over walls and rock as if they were floor.</p></div>
+</article>
+<article class="entry" id="warded-against-illness">
+  
+  <h2>Warded against illness<a class="anchor" href="#warded-against-illness" aria-label="Link to Warded against illness">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>15 days</dd></div>  </dl>
+  <div class="text"><p>Luck keeps one disease away from this person.</p></div>
+</article>
+<article class="entry" id="warding-fire">
+  
+  <h2>Warding fire<a class="anchor" href="#warding-fire" aria-label="Link to Warding fire">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that keeps fire in a place from spreading.</p></div>
+</article>
+<article class="entry" id="warding-gesture">
+  
+  <h2>Warding gesture<a class="anchor" href="#warding-gesture" aria-label="Link to Warding gesture">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee dodge +5</dd></div>  </dl>
+  <div class="text"><p>A sign against ill fortune guards this person from other mages’ Fate magic.</p></div>
+</article>
+<article class="entry" id="wards-and-signs">
+  
+  <h2>Wards and signs<a class="anchor" href="#wards-and-signs" aria-label="Link to Wards and signs">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Sigils of Prime hang around this person. Other mages’ spells lose strength reaching them.</p></div>
+</article>
+<article class="entry" id="warming-a-room">
+  
+  <h2>Warming a room<a class="anchor" href="#warming-a-room" aria-label="Link to Warming a room">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell that draws heat into a room.</p></div>
+</article>
+<article class="entry" id="watchtower-trance">
+  
+  <h2>Watchtower trance<a class="anchor" href="#watchtower-trance" aria-label="Link to Watchtower trance">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Consciousness max 10%</dd></div>  </dl>
+  <div class="text"><p>This person is deep in a dream that won’t let go. In it they walk through a strange country toward a tower, and the closer they come, the more the waking world looks like a painted screen. They will wake when they reach it.</p></div>
+</article>
+<article class="entry" id="water-flowing-uphill">
+  
+  <h2>Water flowing uphill<a class="anchor" href="#water-flowing-uphill" aria-label="Link to Water flowing uphill">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div>  </dl>
+  <div class="text"><p>Water here runs uphill and puddles on the ceiling. Nothing planted in it grows.</p></div>
+</article>
+<article class="entry" id="werewolf-bane">
+  
+  <h2>Werewolf bane<a class="anchor" href="#werewolf-bane" aria-label="Link to Werewolf bane">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Severity -1/day</dd></div>  </dl>
+  <div class="text"><p>Wolfsbane on the skin. Garou and Fera won’t close to melee with the wearer, and everyone nearby minds the smell.</p></div>
+</article>
+<article class="entry" id="whirlwind">
+  
+  <h2>Whirlwind<a class="anchor" href="#whirlwind" aria-label="Link to Whirlwind">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A ring of flying debris circles this pawn and batters every hostile who comes close.</p></div>
+</article>
+<article class="entry" id="whole-room-spell">
+  
+  <h2>Whole room spell<a class="anchor" href="#whole-room-spell" aria-label="Link to Whole room spell">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>This mage holds a spell over a whole room. Everyone inside has it until they walk out or the spell ends.</p></div>
+</article>
+<article class="entry" id="wild-blood">
+  
+  <h2>Wild blood<a class="anchor" href="#wild-blood" aria-label="Link to Wild blood">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Melee damage +15%, Mental break threshold +5%</dd></div>  </dl>
+  <div class="text"><p>A mage’s Nimbus flared near this person: The smell of rain and animals. Stronger for a moment, and hot-tempered.</p></div>
+</article>
+<article class="entry" id="without-a-trace">
+  
+  <h2>Without a trace<a class="anchor" href="#without-a-trace" aria-label="Link to Without a trace">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Filth rate x0</dd></div>  </dl>
+  <div class="text"><p>A spell wipes away every sign of this person’s passing. They leave no dirt or tracks behind.</p></div>
+</article>
+<article class="entry" id="wolfs-jaws">
+  
+  <h2>Wolf&#39;s jaws<a class="anchor" href="#wolfs-jaws" aria-label="Link to Wolf&#39;s jaws">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1.5 h</dd></div>  </dl>
+  <div class="text"><p>A long muzzle full of teeth, good for biting in a fight.</p></div>
+</article>
+<article class="entry" id="word-of-command">
+  
+  <h2>Word of command<a class="anchor" href="#word-of-command" aria-label="Link to Word of command">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>A spell keeps a relic’s power awake on this mage, worn or not.</p></div>
+</article>
+<article class="entry" id="wrong-gravity">
+  
+  <h2>Wrong gravity<a class="anchor" href="#wrong-gravity" aria-label="Link to Wrong gravity">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div><div><dt>Effects</dt><dd>Moving -20%</dd></div>  </dl>
+  <div class="text"><p>Gravity here is off by a little, and every step lands wrong.</p></div>
+</article>
+<article class="entry" id="wrong-light">
+  
+  <h2>Wrong light<a class="anchor" href="#wrong-light" aria-label="Link to Wrong light">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div><div><dt>Effects</dt><dd>Sight -30%</dd></div>  </dl>
+  <div class="text"><p>The light here is the wrong colour and comes from the wrong places. Eyes can’t make sense of it.</p></div>
+</article>
+<article class="entry" id="wrong-season">
+  
+  <h2>Wrong season<a class="anchor" href="#wrong-season" aria-label="Link to Wrong season">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>8.33333 s</dd></div>  </dl>
+  <div class="text"><p>Frost in summer, heat in winter: The air here has turned against the season.</p></div>
+</article>
+<article class="entry" id="years-of-weariness">
+  
+  <h2>Years of weariness<a class="anchor" href="#years-of-weariness" aria-label="Link to Years of weariness">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Move speed x0.9 up to Move speed x0.5</dd></div>  </dl>
+  <div class="text"><p>A spell put years of tiredness on this body. It drags itself along.</p></div>
+</article>
+<article class="entry" id="zoom-in">
+  
+  <h2>Zoom in<a class="anchor" href="#zoom-in" aria-label="Link to Zoom in">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Scales (1 to 5): Shooting accuracy +1, Sight +10% up to Shooting accuracy +5, Sight +50%</dd></div>  </dl>
+  <div class="text"><p>A spell bends light into a lens for this person’s eyes.</p></div>
+</article>
+</div>
+
+    <footer class="end">
+      <p class="source">Read from the game files of Awakened 1.18.0.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Reference-People.html"><small>Previous</small>People, factions and creatures</a><a rel="next" href="Reference-Thoughts.html"><small>Next</small>Every thought and mood</a>      </nav>
+    </footer>
+  </main>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

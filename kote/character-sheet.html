@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character sheet · Kindred of the East · The Rim by Night</title>
+<meta name="description" content="The four Virtues, Chi, feeding, healing, the sun clock, the Little Death, experience, Merits and Backgrounds.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/kote/character-sheet.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Character sheet · Kindred of the East · The Rim by Night">
+<meta property="og:description" content="The four Virtues, Chi, feeding, healing, the sun clock, the Little Death, experience, Merits and Backgrounds.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/kote-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="kote" style="--accent: #2f9a72; --pale: #7fcbae">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Kuei-jin: pages</button>
+  <nav class="side" id="menu" aria-label="Kindred of the East pages">
+  <a class="side-home" href="./">Kindred of the East</a>
+  <details open>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="getting-started.html">Getting started</a>
+</li>
+      <li><a href="character-sheet.html" aria-current="page">Character sheet</a>
+</li>
+      <li><a href="interface.html">Menus and buttons</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The Kuei-jin</summary>
+    <ul>
+      <li><a href="dharmas.html">Dharmas</a>
+</li>
+      <li><a href="soul-states.html">Soul states</a>
+</li>
+      <li><a href="archetypes.html">P&#39;o Archetypes</a>
+</li>
+      <li><a href="arts.html">Arts</a>
+</li>
+      <li><a href="rites.html">Rites</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="courts.html">Dealing with the courts</a>
+</li>
+      <li><a href="spirit-worlds.html">Spirit worlds</a>
+</li>
+      <li><a href="dhampyrs.html">Dhampyrs</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="settings-and-faq.html">Settings and FAQ</a>
+</li>
+      <li><a href="glossary.html">Glossary</a>
+</li>
+      <li><a href="credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+<li><a href="../kindred/">Kindred, which this adds to</a></li>    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Kindred of the East</a></li>
+<li>Start here</li>    </ol></nav>
+    <h1>Character sheet</h1>
+<h2 id="chi">Chi<a class="anchor" href="#chi" aria-label="Link to Chi">#</a></h2>
+<p>
+Chi is what keeps the body moving. There are two kinds, Yin (death) and Yang (life), and each has its own pool as deep as the
+Virtue of the same name. A third pool, Demon Chi, is as deep as the P’o and pays for the P’o’s own gifts. Demon Chi refills at dusk on a P’o roll against difficulty 6, one point per success.</p>
+<ul>
+<li>
+Every dusk costs 1 Chi. The <strong>Aspect</strong> button chooses Yin, Yang or whichever pool is fuller. Paying 1 Yin Chi animates the body for 10 nights (unless the Kuei-jin has permanent Yin imbalance, in which case it pays every night); 1 Yang Chi pays for one night. Failing to pay deals 4 blunt damage per unpaid point.</li>
+<li>
+A Kuei-jin spends one kind of Chi at a time until Dharma 4 or the Equilibrium Art.</li>
+<li>
+At 5 Chi it is hungry, and at 2 it is ravenous (scaled down for bodies with smaller total Chi pools). A body with permanent Yang imbalance (Yang 3 or more above Yin) is ravenous at 5 and out of control at 2.</li>
+<li>
+No Yin Chi can be spent in the sun.</li>
+</ul>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Dharma, Chi it can spend a turn"><table class="cols-2"><thead><tr><th scope="col">Dharma</th><th scope="col">Chi it can spend a turn</th></tr></thead><tbody>
+<tr><td data-label="Dharma">0 to 3</td><td data-label="Chi it can spend a turn">1</td></tr>
+<tr><td data-label="Dharma">4 and 5</td><td data-label="Chi it can spend a turn">2</td></tr>
+<tr><td data-label="Dharma">6</td><td data-label="Chi it can spend a turn">3</td></tr>
+<tr><td data-label="Dharma">7</td><td data-label="Chi it can spend a turn">4</td></tr>
+<tr><td data-label="Dharma">8</td><td data-label="Chi it can spend a turn">6</td></tr>
+<tr><td data-label="Dharma">9 and up</td><td data-label="Chi it can spend a turn">8</td></tr>
+</tbody></table></div>
+<h3 id="balance-and-imbalance">Balance and imbalance<a class="anchor" href="#balance-and-imbalance" aria-label="Link to Balance and imbalance">#</a></h3>
+<p>
+Holding more of a kind of Chi than its Virtue can bear, or none of the other kind, causes a temporary imbalance. A balanced Kuei-jin (Yin and Yang Virtues within 1 of each other) is also temporarily imbalanced whenever its two Chi pools differ by 2 or more. Spend the excess or feed on the other kind to even it out; an alert warns you when a Kuei-jin is imbalanced.</p>
+<p>
+A gap of 3 or more between permanent Yin and Yang Virtues creates a permanent imbalance:</p>
+<ul>
+<li>
+<strong>Permanent Yin (corpse pallor):</strong> Mortals within 6 cells who see the Kuei-jin feel eerie, social rolls against mortals are one step harder, and Yin upkeep must be paid every night.</li>
+<li>
+<strong>Permanent Yang:</strong> Hungers sooner (ravenous at 5, out of control at 2), is tempted when someone eats within 5 cells, and gets a much longer sun clock.</li>
+<li>
+<strong>Staking:</strong> A balanced Kuei-jin (Yin and Yang within 1) cannot be staked. Imbalanced Kuei-jin can only be staked by long melee weapons (never short blades, bullets or arrows).</li>
+</ul>
+<h2 id="feeding">Feeding<a class="anchor" href="#feeding" aria-label="Link to Feeding">#</a></h2>
+<p>
+Kuei-jin never get Chi from animals or children.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Source, Needs, What it gives"><table class="cols-3"><thead><tr><th scope="col">Source</th><th scope="col">Needs</th><th scope="col">What it gives</th></tr></thead><tbody>
+<tr><td data-label="Source">Flesh</td><td data-label="Needs">Nothing</td><td data-label="What it gives">1 Chi a bite (4 bite damage), from the corpse or downed body of an adult human. A cold corpse gives mostly Yin (8 in 10), a living body mostly Yang (8 in 10), and one dead under 4 h an even share. Onlookers within 12 cells are shocked</td></tr>
+<tr><td data-label="Source">Blood</td><td data-label="Needs">Dharma 1</td><td data-label="What it gives">1 Chi for each point of blood, from a living adult, a vampire or another Kuei-jin who holds still. Drinking from a vampire or a Kuei-jin never leaves it with a blood bond or a craving. It bites with fangs, growing them automatically for 1 Demon Chi if needed (a fanged maw costs 2 Demon Chi). Vials and hemogen packs need no fangs</td></tr>
+<tr><td data-label="Source">Breath</td><td data-label="Needs">Dharma 5</td><td data-label="What it gives">1 Chi a breath, with no wound, up to 5 severity of breath-drain. It leaves the victim tired</td></tr>
+<tr><td data-label="Source">Osmosis</td><td data-label="Needs">Dharma 6</td><td data-label="What it gives">Chi from a <a href="spirit-worlds.html">dragon nest</a>, with a Yin or Yang roll against the Wall. Once a season for each nest</td></tr>
+<tr><td data-label="Source">Tearing a nest</td><td data-label="Needs">A P’o roll</td><td data-label="What it gives">As much Chi as it needs, and Demon Chi with it. The nest is defiled, and the shadow soul is called</td></tr>
+</tbody></table></div>
+<p>
+The victim’s mood picks the kind of Chi in blood and breath: a happy (mood 70% or higher) or entranced victim gives Yang, a miserable (mood 30% or lower) or unwilling one gives Yin. Between those, the Kuei-jin can roll Manipulation + Yin or Yang against difficulty 6 to steer the mood before biting.</p>
+<h2 id="the-virtues">The Virtues<a class="anchor" href="#the-virtues" aria-label="Link to The Virtues">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Virtue, What it sets"><table class="cols-2"><thead><tr><th scope="col">Virtue</th><th scope="col">What it sets</th></tr></thead><tbody>
+<tr><td data-label="Virtue">Yin</td><td data-label="What it sets">How much Yin Chi it holds. Resists the fire soul</td></tr>
+<tr><td data-label="Virtue">Yang</td><td data-label="What it sets">How much Yang Chi it holds. Resists the wave soul</td></tr>
+<tr><td data-label="Virtue">Hun</td><td data-label="What it sets">The reasoning soul. Resists the shadow soul</td></tr>
+<tr><td data-label="Virtue">P’o</td><td data-label="What it sets">The demon soul. How much Demon Chi it holds</td></tr>
+</tbody></table></div>
+<p>
+Yin and Yang together can’t pass 10, and neither can Hun and P’o. The limit rises to 12 at Dharma 6, 14 at 7, 16 at 8 and 18
+at 9. Willpower starts at Hun (at least 5) and can be raised with experience up to Hun + 5 (at most 10). What each Virtue can do besides is on <a href="soul-states.html#what-each-virtue-does">Soul states</a>.</p>
+<h2 id="healing">Healing<a class="anchor" href="#healing" aria-label="Link to Healing">#</a></h2>
+<p>
+1 Chi closes a normal wound and 5 close an aggravated one. It keeps 1 Chi back for dusk (or stays above the hunger line unless set to <strong>Always</strong>). The healing habit on the Sheet page of its tab decides when it heals. <strong>Heal with Chi</strong>, in the Chi box, closes its worst wound at once whatever the habit says, and can spend its last Chi.</p>
+<h2 id="the-sun-clock">The sun clock<a class="anchor" href="#the-sun-clock" aria-label="Link to The sun clock">#</a></h2>
+<p>
+A Kuei-jin rots in the sun instead of burning. Each day it can stand as many hours of sun as its Stamina minus the Yin Chi it
+holds, up to 9 hours. A body with permanent Yang imbalance gets 5 hours for each dot of Stamina, and only direct sunlight counts against it.</p>
+<p>
+With less than 1 h left on the clock, the alert <strong>Kuei-jin in the sun</strong> fires and automatic sheltering kicks in. Past the clock, every 15 minutes costs 1 Yang Chi. With none left it costs a 5-damage sun-rot wound that no Chi mends, a point off the body and its beauty until dusk (up to 5 stacks), and 1 Yin Chi. Shade stops the clock but doesn’t refill it. Dusk does.</p>
+<h2 id="the-little-death">The Little Death<a class="anchor" href="#the-little-death" aria-label="Link to The Little Death">#</a></h2>
+<p>
+A Kuei-jin that should die lies down like a corpse while its soul waits in the Yin World, triggering the alert <strong>A colonist is in the Little Death</strong>. Every few nights (one day per dot of Yin, minimum 1 day), it spends 1 Chi and mends a wound. At 60% health it pays 1 more Chi and gets up, and the P’o rolls for the body.</p>
+<ul>
+<li>
+Leave the body where it is and keep fire away from it.</li>
+<li>
+Out of Chi, it dies for good.</li>
+<li>
+<strong>Soul Hunt:</strong> A Kuei-jin who can cross the Wall can stand within 12 cells of the body to open a way into the Yin World for 6 h. The lost soul drifts 8 to 20 cells from the body’s position in the Yin World. Right-click the soul to lead it back to the body’s cell and wake the body at once. See <a href="spirit-worlds.html">Spirit worlds</a>.</li>
+</ul>
+<h2 id="experience">Experience<a class="anchor" href="#experience" aria-label="Link to Experience">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: What, Cost"><table class="cols-2"><thead><tr><th scope="col">What</th><th scope="col">Cost</th></tr></thead><tbody>
+<tr><td data-label="What">A new Art</td><td data-label="Cost">10. It needs a teacher: a Kuei-jin in the colony who knows it better, or a lesson from a court</td></tr>
+<tr><td data-label="What">The next dot of an Art</td><td data-label="Cost">Its dots x 8</td></tr>
+<tr><td data-label="What">An elder power, level 6 to 9</td><td data-label="Cost">One less than its level, x 8</td></tr>
+<tr><td data-label="What">Yin, Yang or Hun</td><td data-label="Cost">Its dots x 3, or x 2 if it’s three or more below its partner</td></tr>
+<tr><td data-label="What">P’o</td><td data-label="Cost">Its dots</td></tr>
+<tr><td data-label="What">Willpower</td><td data-label="Cost">Its dots</td></tr>
+<tr><td data-label="What">A horoscope dot</td><td data-label="Cost">5 for each</td></tr>
+</tbody></table></div>
+<p>
+Dharma can’t be bought. It rises when a Dharma roll goes well, one roll a night at most, and only once the
+Kuei-jin has been undead long enough for the next step. Click Dharma on the sheet to see what counts as each deed
+and each act of blindness. After 4 failed Dharma rolls in a row, the Kuei-jin may switch to another Dharma.</p>
+<h2 id="backgrounds">Backgrounds<a class="anchor" href="#backgrounds" aria-label="Link to Backgrounds">#</a></h2>
+<p>
+Horoscope, jade talisman, nushi and rites are the Kuei-jin’s own. They sit on the tab’s Backgrounds page beside the ones every
+kind shares.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 5: Background, What it does"><table class="cols-2"><thead><tr><th scope="col">Background</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Background">Horoscope</td><td data-label="What it does">Once every 1 day, rolls a die for each dot. Every die showing the lucky number of its Dharma or direction adds an automatic success to its next roll (which also prevents a botch)</td></tr>
+<tr><td data-label="Background">Jade talisman</td><td data-label="What it does">Holds 1 Chi for each dot, all Yin or all Yang (click to switch type). Where the Wall is 6 or less it refills every 18 h by rolling its dots against the Wall plus 3. Whoever carries it can draw the Chi out</td></tr>
+<tr><td data-label="Background">Nushi</td><td data-label="What it does">A guardian spirit of the <a href="interface.html#the-kuei-jin-page">wu</a> that can take 25 damage per dot before being driven off. Once a day it lends Dragon Sight (sees spirits and Twilight beings) to a wu-mate for 2 h plus 2 h per dot</td></tr>
+<tr><td data-label="Background">Rites</td><td data-label="What it does">One level of <a href="rites.html">rites</a> for each dot, known without learning them. Losing dots removes the highest free rites first</td></tr>
+</tbody></table></div>
+<h2 id="merits-and-flaws">Merits and Flaws<a class="anchor" href="#merits-and-flaws" aria-label="Link to Merits and Flaws">#</a></h2>
+
+<div class="entries plain" data-count="1">
+<article class="entry" id="demon-mentor">
+  
+  <h3>Demon Mentor<a class="anchor" href="#demon-mentor" aria-label="Link to Demon Mentor">#</a></h3>
+  <div class="text"><p>A servant of the Yama Kings whispers advice in its nightmares: A die more on every roll. The leader of an akuma raid has one, and only an akuma outside the colony can.</p></div>
+</article>
+</div>
+
+<div class="entries plain" data-count="7">
+<article class="entry" id="akuma">
+  
+  <h3>Akuma<a class="anchor" href="#akuma" aria-label="Link to Akuma">#</a></h3>
+  <div class="text"><p>Branded akuma, for serving a Yama King or for breaking the old laws. Every court is its enemy, and the courts send hunters after it.</p></div>
+</article>
+<article class="entry" id="deeply-superstitious">
+  
+  <h3>Deeply Superstitious<a class="anchor" href="#deeply-superstitious" aria-label="Link to Deeply Superstitious">#</a></h3>
+  <div class="text"><p>It believes even the wildest tales about the Hungry Dead. It walks the long way round any room with a shrine or an altar, is miserable inside one, and runs from a handful of rice thrown at it.</p></div>
+</article>
+<article class="entry" id="defiled">
+  
+  <h3>Defiled<a class="anchor" href="#defiled" aria-label="Link to Defiled">#</a></h3>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Pain x0.8</dd></div>  </dl>
+  <div class="text"><p>It has swallowed foul Chi and burns with it, so wounds hurt it less. When it botches a roll that spent Chi, it rolls Stamina. If that fails, it vomits up some of its Chi as black sludge and burns its insides for good, and every blow after that does more damage.</p></div>
+</article>
+<article class="entry" id="different-body">
+  
+  <h3>Different Body<a class="anchor" href="#different-body" aria-label="Link to Different Body">#</a></h3>
+  <div class="text"><p>It came back in someone else’s corpse and wears that stranger’s face and build. Now and then the body does something its last owner used to do.</p></div>
+</article>
+<article class="entry" id="illiterate">
+  
+  <h3>Illiterate<a class="anchor" href="#illiterate" aria-label="Link to Illiterate">#</a></h3>
+  <div class="text"><p>It can neither read nor write, and puts down any book it picks up.</p></div>
+</article>
+<article class="entry" id="superstitious">
+  
+  <h3>Superstitious<a class="anchor" href="#superstitious" aria-label="Link to Superstitious">#</a></h3>
+  <dl class="stats">
+<div><dt>Who / Needs</dt><dd>Conflicts with Deeply Superstitious</dd></div>  </dl>
+  <div class="text"><p>It believes the old tales about the Hungry Dead. It walks the long way round any room with a shrine or an altar, and is miserable inside one.</p></div>
+</article>
+<article class="entry" id="vengeful-ancestors">
+  
+  <h3>Vengeful Ancestors<a class="anchor" href="#vengeful-ancestors" aria-label="Link to Vengeful Ancestors">#</a></h3>
+  <div class="text"><p>An ancestor’s ghost is ashamed of what it has become. The haunting sours its mood, and the ghost’s wailing may wake a sleeper it has fed on. A meal laid out as an offering quiets the ghost for a week.</p></div>
+</article>
+</div>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="getting-started.html">Getting started</a></li><li><a href="soul-states.html">Soul states</a></li><li><a href="interface.html">Menus and buttons</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="getting-started.html"><small>Previous</small>Getting started</a><a rel="next" href="interface.html"><small>Next</small>Menus and buttons</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#chi">Chi</a></li><li><a href="#feeding">Feeding</a></li><li><a href="#the-virtues">The Virtues</a></li><li><a href="#healing">Healing</a></li><li><a href="#the-sun-clock">The sun clock</a></li><li><a href="#the-little-death">The Little Death</a></li><li><a href="#experience">Experience</a></li><li><a href="#backgrounds">Backgrounds</a></li><li><a href="#merits-and-flaws">Merits and Flaws</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

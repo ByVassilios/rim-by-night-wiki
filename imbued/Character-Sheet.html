@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character sheet · Imbued · The Rim by Night</title>
+<meta name="description" content="Backgrounds, Awareness, Attributes, Willpower and experience.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/imbued/Character-Sheet.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Character sheet · Imbued · The Rim by Night">
+<meta property="og:description" content="Backgrounds, Awareness, Attributes, Willpower and experience.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/imbued-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="imbued" style="--accent: #c9992f; --pale: #e6c36c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Imbued: pages</button>
+  <nav class="side" id="menu" aria-label="Imbued pages">
+  <a class="side-home" href="./">Imbued</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Imbued.html">Being imbued</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Your hunter</summary>
+    <ul>
+      <li><a href="Creeds-and-Virtues.html">Creeds and Virtues</a>
+</li>
+      <li><a href="Edges.html">Edges</a>
+</li>
+      <li><a href="Character-Sheet.html" aria-current="page">Character sheet</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The hunt</summary>
+    <ul>
+      <li><a href="The-Walking-Dead.html">The afflicted</a>
+</li>
+      <li><a href="Investigation-and-Lairs.html">Investigation and lairs</a>
+</li>
+      <li><a href="Captured-Monsters-and-the-Board.html">Captured monsters and the board</a>
+</li>
+      <li><a href="Hunter-Net.html">The other cells</a>
+</li>
+      <li><a href="The-Sworn-Cell.html">The sworn cell</a>
+</li>
+      <li><a href="Living-with-Monsters.html">Living with monsters</a>
+</li>
+      <li><a href="Hunter-Tools.html">The table, the horror and the last stand</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Tips.html">Learning tips</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Imbued</a></li>
+<li>Your hunter</li>    </ol></nav>
+    <h1>Character sheet</h1>
+<h2 id="backgrounds">Backgrounds<a class="anchor" href="#backgrounds" aria-label="Link to Backgrounds">#</a></h2>
+<p>
+At the Imbuing a hunter gets the book’s 5 dots of Background, spread at random
+over its 9. Only the five that change play are kept, so most hunters have two
+or three dots between them.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Background, What it does"><table class="cols-2"><thead><tr><th scope="col">Background</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Background">Destiny</td><td data-label="What it does">Once a day for each dot, a botched Edge roll is rolled again</td></tr>
+<tr><td data-label="Background">Arsenal</td><td data-label="What it does">3% better prices a dot when this hunter trades with a <a href="Hunter-Net.html">hunter cell’s</a> post, and a crate of hunter weapons worth 150 silver a dot each season. A hunter who starts with it packs an extra hunter weapon a dot: a stake crossbow, a fire lance, an aspergillum, an incendiary shotgun</td></tr>
+<tr><td data-label="Background">Mentor</td><td data-label="What it does">An older hunter visits now and then with a monster’s weakness or the lair of a monster the colony knows. More dots, more visits</td></tr>
+<tr><td data-label="Background">Contacts</td><td data-label="What it does">One person a dot in a town near the colony, who tells the hunter what they see. See <a href="Hunter-Net.html#contacts-and-allies">Contacts and allies</a></td></tr>
+<tr><td data-label="Background">Allies</td><td data-label="What it does">One friend a dot in a town near the colony. They count as contacts too, with the same favours</td></tr>
+</tbody></table></div>
+<p>
+Hunters from a save made before Contacts and Allies came in roll those two dots once, the first time the save loads.</p>
+<p>
+Arsenal, Mentor, Contacts and Allies sit on the tab’s <strong>Backgrounds</strong> page, beside the Backgrounds every kind shares:
+Fame, Influence and Resources, and Mentor, Contacts and Allies doing more there. They rise only with standing at the
+<a href="The-Sworn-Cell.html#backgrounds">sworn cell</a>, never with experience. Destiny shows lower on the same page, with Awareness, and is never
+bought.</p>
+<h2 id="awareness">Awareness<a class="anchor" href="#awareness" aria-label="Link to Awareness">#</a></h2>
+<p>
+The feel for when something isn’t human. A hunter gains a dot for every 3
+monsters they’ve come to know, up to 5. Each dot is a die more when second sight
+meets a monster too strong for it.</p>
+<h2 id="sworn-foe">Sworn foe<a class="anchor" href="#sworn-foe" aria-label="Link to Sworn foe">#</a></h2>
+<p>
+Once, a hunter can swear against one kind of monster, from <strong>Swear against a kind...</strong> on <strong>The hunt</strong> page of their tab. It
+can’t be changed. Their blows on that kind do 10% more, counted with the colony’s files under
+their 25% ceiling. Tracking it by its footsteps and Pinpointing it get a die more;
+tracking or Pinpointing any other kind gets a die less.</p>
+<h2 id="attributes-and-willpower">Attributes and Willpower<a class="anchor" href="#attributes-and-willpower" aria-label="Link to Attributes and Willpower">#</a></h2>
+<p>
+A hunter has the same nine Attributes as everyone in The Rim by Night, read from their skills and
+health. Experience raises them: a dot costs 4 times the current rating, up to
+5. Each dot past an ordinary person’s gives the same small bonuses it gives Kindred
+and Garou (melee damage for Strength, dodge for Dexterity, and so on).</p>
+<p>
+Willpower is the ordinary kind, starting at 3 before Nerves and True Faith.
+It pays for mundane feats, never for an Edge’s cost, and a dot costs its current rating (up to 10). The
+<strong>Willpower</strong> habit on the <strong>Conduct</strong> page says when the hunter spends it:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Setting, What happens"><table class="cols-2"><thead><tr><th scope="col">Setting</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><td data-label="Setting">Never</td><td data-label="What happens">Willpower is never spent on rolls</td></tr>
+<tr><td data-label="Setting">To resist the mind</td><td data-label="What happens">The default. A point goes against a monster’s power over the mind (Dominate, a Gift of fear, a Mind spell) and makes it 1 step harder</td></tr>
+<tr><td data-label="Setting">Freely</td><td data-label="What happens">As above, and a point on each Edge roll and each Virtue roll to sway someone, for one sure success</td></tr>
+</tbody></table></div>
+<h2 id="ambitions">Ambitions<a class="anchor" href="#ambitions" aria-label="Link to Ambitions">#</a></h2>
+<p>
+Each colony hunter works toward one goal at a time, taken from the hunt. A letter offers three, and
+one of them suits the hunter’s Creed. The tab shows the goal and how far along it is, and so does
+the Quests tab. Only what happens after it is taken counts. A met ambition pays its experience the
+same day, and a new letter comes the day after. There is no deadline and no failure. Drop one, or
+turn all three down, and another letter comes in five days.</p>
+
+<div class="entries plain" data-count="38">
+<article class="entry" id="close-a-case">
+  
+  <h3>Close a case<a class="anchor" href="#close-a-case" aria-label="Link to Close a case">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>See one of the colony’s cases through to the one behind it.</p></div>
+</article>
+<article class="entry" id="destroy-a-monster">
+  
+  <h3>Destroy a monster<a class="anchor" href="#destroy-a-monster" aria-label="Link to Destroy a monster">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Kill two monsters with your own hands.</p></div>
+</article>
+<article class="entry" id="save-someone">
+  
+  <h3>Save someone<a class="anchor" href="#save-someone" aria-label="Link to Save someone">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Get someone away from a monster that has hurt them, or stand over them while they’re down.</p></div>
+</article>
+<article class="entry" id="redeem-a-monster">
+  
+  <h3>Redeem a monster<a class="anchor" href="#redeem-a-monster" aria-label="Link to Redeem a monster">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>7</dd></div>  </dl>
+  <div class="text"><p>Talk a captured monster into turning from what it is.</p></div>
+</article>
+<article class="entry" id="find-a-lair">
+  
+  <h3>Find a lair<a class="anchor" href="#find-a-lair" aria-label="Link to Find a lair">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Get a lead to where a monster sleeps.</p></div>
+</article>
+<article class="entry" id="hold-the-line">
+  
+  <h3>Hold the line<a class="anchor" href="#hold-the-line" aria-label="Link to Hold the line">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Defender</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Go a whole season without a colonist dying.</p></div>
+</article>
+<article class="entry" id="spare-a-monster">
+  
+  <h3>Spare a monster<a class="anchor" href="#spare-a-monster" aria-label="Link to Spare a monster">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Innocent</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Let a beaten monster live, or let one go on its word.</p></div>
+</article>
+<article class="entry" id="take-the-blow">
+  
+  <h3>Take the blow<a class="anchor" href="#take-the-blow" aria-label="Link to Take the blow">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Martyr</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Stand between a monster and someone who is down.</p></div>
+</article>
+<article class="entry" id="three-monsters">
+  
+  <h3>Three monsters<a class="anchor" href="#three-monsters" aria-label="Link to Three monsters">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Avenger</dd></div><div><dt>XP</dt><dd>7</dd></div>  </dl>
+  <div class="text"><p>Kill three monsters with your own hands.</p></div>
+</article>
+<article class="entry" id="unmask-them">
+  
+  <h3>Unmask them<a class="anchor" href="#unmask-them" aria-label="Link to Unmask them">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Judge</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Show two monsters for what they are, to yourself or to everyone.</p></div>
+</article>
+<article class="entry" id="mend-the-hurt">
+  
+  <h3>Mend the hurt<a class="anchor" href="#mend-the-hurt" aria-label="Link to Mend the hurt">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Redeemer</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Heal two people a monster has hurt.</p></div>
+</article>
+<article class="entry" id="learn-the-truth">
+  
+  <h3>Learn the truth<a class="anchor" href="#learn-the-truth" aria-label="Link to Learn the truth">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Visionary</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Learn three things about monsters: From a body, a book, a captive or a case.</p></div>
+</article>
+<article class="entry" id="against-the-odds">
+  
+  <h3>Against the odds<a class="anchor" href="#against-the-odds" aria-label="Link to Against the odds">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Avenger</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Do two deeds while outnumbered.</p></div>
+</article>
+<article class="entry" id="the-first-horror">
+  
+  <h3>The first horror<a class="anchor" href="#the-first-horror" aria-label="Link to The first horror">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Avenger</dd></div><div><dt>XP</dt><dd>7</dd></div>  </dl>
+  <div class="text"><p>Put down the monster that made you a hunter.</p></div>
+</article>
+<article class="entry" id="bait-and-blade">
+  
+  <h3>Bait and blade<a class="anchor" href="#bait-and-blade" aria-label="Link to Bait and blade">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Avenger</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Kill a monster that came for the bait.</p></div>
+</article>
+<article class="entry" id="not-on-my-watch">
+  
+  <h3>Not on my watch<a class="anchor" href="#not-on-my-watch" aria-label="Link to Not on my watch">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Defender, Martyr</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Rescue someone three times.</p></div>
+</article>
+<article class="entry" id="shield-wall">
+  
+  <h3>Shield wall<a class="anchor" href="#shield-wall" aria-label="Link to Shield wall">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Defender, Martyr</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Stand over someone downed, twice.</p></div>
+</article>
+<article class="entry" id="keep-them-out">
+  
+  <h3>Keep them out<a class="anchor" href="#keep-them-out" aria-label="Link to Keep them out">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Defender</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Kill five monsters on the colony’s home ground.</p></div>
+</article>
+<article class="entry" id="two-verdicts">
+  
+  <h3>Two verdicts<a class="anchor" href="#two-verdicts" aria-label="Link to Two verdicts">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Judge</dd></div><div><dt>XP</dt><dd>7</dd></div>  </dl>
+  <div class="text"><p>Close two cases.</p></div>
+</article>
+<article class="entry" id="hear-them-out">
+  
+  <h3>Hear them out<a class="anchor" href="#hear-them-out" aria-label="Link to Hear them out">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Judge, Innocent</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Parley twice.</p></div>
+</article>
+<article class="entry" id="the-evidence">
+  
+  <h3>The evidence<a class="anchor" href="#the-evidence" aria-label="Link to The evidence">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Judge, Visionary</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Examine five clues.</p></div>
+</article>
+<article class="entry" id="a-word-given">
+  
+  <h3>A word given<a class="anchor" href="#a-word-given" aria-label="Link to A word given">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Innocent, Redeemer</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Get a captive monster to swear an oath.</p></div>
+</article>
+<article class="entry" id="talk-them-round">
+  
+  <h3>Talk them round<a class="anchor" href="#talk-them-round" aria-label="Link to Talk them round">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Innocent</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Sway two people.</p></div>
+</article>
+<article class="entry" id="given-away">
+  
+  <h3>Given away<a class="anchor" href="#given-away" aria-label="Link to Given away">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Martyr</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Use an Edge on another colonist five times.</p></div>
+</article>
+<article class="entry" id="laid-to-rest">
+  
+  <h3>Laid to rest<a class="anchor" href="#laid-to-rest" aria-label="Link to Laid to rest">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Redeemer</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Put three of the walking dead to rest.</p></div>
+</article>
+<article class="entry" id="mercy">
+  
+  <h3>Mercy<a class="anchor" href="#mercy" aria-label="Link to Mercy">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Redeemer</dd></div><div><dt>XP</dt><dd>5</dd></div>  </dl>
+  <div class="text"><p>Raise Mercy to 3.</p></div>
+</article>
+<article class="entry" id="on-the-table">
+  
+  <h3>On the table<a class="anchor" href="#on-the-table" aria-label="Link to On the table">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Visionary</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Finish three autopsies.</p></div>
+</article>
+<article class="entry" id="make-do">
+  
+  <h3>Make do<a class="anchor" href="#make-do" aria-label="Link to Make do">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Visionary</dd></div><div><dt>XP</dt><dd>3</dd></div>  </dl>
+  <div class="text"><p>Do two inventive deeds.</p></div>
+</article>
+<article class="entry" id="examine-five-clues">
+  
+  <h3>Examine five clues<a class="anchor" href="#examine-five-clues" aria-label="Link to Examine five clues">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>0</dd></div>  </dl>
+  <div class="text"><p>Examine five clues.</p></div>
+</article>
+<article class="entry" id="unmask-two-monsters">
+  
+  <h3>Unmask two monsters<a class="anchor" href="#unmask-two-monsters" aria-label="Link to Unmask two monsters">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>0</dd></div>  </dl>
+  <div class="text"><p>Unmask two monsters.</p></div>
+</article>
+<article class="entry" id="parley-twice">
+  
+  <h3>Parley twice<a class="anchor" href="#parley-twice" aria-label="Link to Parley twice">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>0</dd></div>  </dl>
+  <div class="text"><p>Parley twice.</p></div>
+</article>
+<article class="entry" id="spare-a-monster-2">
+  
+  <h3>Spare a monster<a class="anchor" href="#spare-a-monster-2" aria-label="Link to Spare a monster">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>0</dd></div>  </dl>
+  <div class="text"><p>Spare a monster.</p></div>
+</article>
+<article class="entry" id="kill-five-monsters-at-home">
+  
+  <h3>Kill five monsters at home<a class="anchor" href="#kill-five-monsters-at-home" aria-label="Link to Kill five monsters at home">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>0</dd></div>  </dl>
+  <div class="text"><p>Kill five monsters on the colony’s home ground.</p></div>
+</article>
+<article class="entry" id="two-deeds-outnumbered">
+  
+  <h3>Two deeds outnumbered<a class="anchor" href="#two-deeds-outnumbered" aria-label="Link to Two deeds outnumbered">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>0</dd></div>  </dl>
+  <div class="text"><p>Do two deeds while outnumbered.</p></div>
+</article>
+<article class="entry" id="the-one-behind-it">
+  
+  <h3>The one behind it<a class="anchor" href="#the-one-behind-it" aria-label="Link to The one behind it">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Anyone</dd></div><div><dt>XP</dt><dd>12</dd></div>  </dl>
+  <div class="text"><p>Close a case.</p></div>
+</article>
+<article class="entry" id="the-road-back">
+  
+  <h3>The road back<a class="anchor" href="#the-road-back" aria-label="Link to The road back">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Innocent, Redeemer</dd></div><div><dt>XP</dt><dd>15</dd></div>  </dl>
+  <div class="text"><p>Redeem a monster.</p></div>
+</article>
+<article class="entry" id="last-line">
+  
+  <h3>Last line<a class="anchor" href="#last-line" aria-label="Link to Last line">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Defender, Martyr</dd></div><div><dt>XP</dt><dd>12</dd></div>  </dl>
+  <div class="text"><p>Get through a season with no colonist dead.</p></div>
+</article>
+<article class="entry" id="the-reckoning">
+  
+  <h3>The reckoning<a class="anchor" href="#the-reckoning" aria-label="Link to The reckoning">#</a></h3>
+  <dl class="stats">
+<div><dt>Who draws it</dt><dd>Avenger, Judge</dd></div><div><dt>XP</dt><dd>12</dd></div>  </dl>
+  <div class="text"><p>Put down the monster that made you a hunter.</p></div>
+</article>
+</div>
+
+<h2 id="experience">Experience<a class="anchor" href="#experience" aria-label="Link to Experience">#</a></h2>
+<p>
+A hunter earns 0.3 experience a day, and more for killing an enemy: from 0.05 for the weakest to 2 for the
+strongest, multiplied by 2 for a monster. Ambitions, dead cells’ casebooks,
+cell training and gatherings pay too. The <strong>Experience gained</strong> setting scales it.</p>
+<p>
+It buys <a href="#attributes-and-willpower">Attributes and Willpower</a>. Virtues, Conviction and Edges never come from experience: those
+come from deeds and cashing in Conviction.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Being-Imbued.html">Being imbued</a></li><li><a href="The-Sworn-Cell.html">The sworn cell</a></li><li><a href="Hunter-Net.html">The other cells</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Edges-Details.html"><small>Previous</small>Edges: rules and numbers</a><a rel="next" href="The-Walking-Dead.html"><small>Next</small>The afflicted</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#backgrounds">Backgrounds</a></li><li><a href="#awareness">Awareness</a></li><li><a href="#sworn-foe">Sworn foe</a></li><li><a href="#attributes-and-willpower">Attributes and Willpower</a></li><li><a href="#ambitions">Ambitions</a></li><li><a href="#experience">Experience</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

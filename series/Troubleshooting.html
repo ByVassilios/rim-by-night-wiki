@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting · Start and help · The Rim by Night</title>
+<meta name="description" content="The problems players hit most, what causes them and what to do, and how to report a bug.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/series/Troubleshooting.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Troubleshooting · Start and help · The Rim by Night">
+<meta property="og:description" content="The problems players hit most, what causes them and what to do, and how to report a bug.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="series" style="--accent: #a3182a; --pale: #e58a8a">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/" aria-current="page">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Start and help: pages</button>
+  <nav class="side" id="menu" aria-label="Start and help pages">
+  <a class="side-home" href="./">Start and help</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Install.html">Installing the mods</a>
+</li>
+      <li><a href="Choosing-Your-Mods.html">Choosing your mods</a>
+</li>
+      <li><a href="New-to-the-World-of-Darkness.html">New to the World of Darkness</a>
+</li>
+      <li><a href="How-the-Dice-Work.html">How the dice work</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Troubleshooting.html" aria-current="page">Troubleshooting</a>
+</li>
+      <li><a href="Compatibility.html">Works with other mods</a>
+</li>
+      <li><a href="Glossary.html">Glossary of every mod</a>
+</li>
+    </ul>
+  </details>
+</nav>
+
+  <main id="content" class="page help">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Start and help</a></li>
+<li>Help</li>    </ol></nav>
+    <h1>Troubleshooting</h1>
+    <ol class="questions" aria-label="On this page"><li><a href="#the-game-wont-load-the-mods-or-shows-red-errors-at-startup">The game won&#39;t load the mods, or shows red errors at startup</a></li><li><a href="#my-save-broke-after-i-turned-a-mod-off">My save broke after I turned a mod off</a></li><li><a href="#my-vampire-wont-eat-sleep-or-heal">My vampire won&#39;t eat, sleep or heal</a></li><li><a href="#my-vampire-burned-at-dawn">My vampire burned at dawn</a></li><li><a href="#my-garou-keeps-frenzying">My Garou keeps frenzying</a></li><li><a href="#my-garou-wont-heal">My Garou won&#39;t heal</a></li><li><a href="#my-hunter-cant-see-a-monster">My hunter can&#39;t see a monster</a></li><li><a href="#my-hedge-spell-always-botches">My hedge spell always botches</a></li><li><a href="#hunters-keep-coming">Hunters keep coming</a></li><li><a href="#one-faction-keeps-raiding-me">One faction keeps raiding me</a></li><li><a href="#the-courts-septs-or-visitors-have-gone-quiet">The courts, septs or visitors have gone quiet</a></li><li><a href="#is-it-this-mod-or-another-one">Is it this mod or another one?</a></li><li><a href="#reporting-a-bug">Reporting a bug</a></li></ol>
+<h2 id="the-game-wont-load-the-mods-or-shows-red-errors-at-startup">The game won’t load the mods, or shows red errors at startup<a class="anchor" href="#the-game-wont-load-the-mods-or-shows-red-errors-at-startup" aria-label="Link to The game won&#x27;t load the mods, or shows red errors at startup">#</a></h2>
+<p>
+Check that Harmony and Core are both on, and in this order: Harmony, Core, then the rest. Fera also needs Garou
+above it, and Kindred of the East needs Kindred above it. See <a href="Install.html#load-order">the load order</a>.</p>
+<h2 id="my-save-broke-after-i-turned-a-mod-off">My save broke after I turned a mod off<a class="anchor" href="#my-save-broke-after-i-turned-a-mod-off" aria-label="Link to My save broke after I turned a mod off">#</a></h2>
+<p>
+The mod has to be taken out of the save before you turn it off. Turn it back on, load the save, and follow
+<a href="Install.html#taking-one-out-of-a-save">Taking one out of a save</a>.</p>
+<h2 id="my-vampire-wont-eat-sleep-or-heal">My vampire won’t eat, sleep or heal<a class="anchor" href="#my-vampire-wont-eat-sleep-or-heal" aria-label="Link to My vampire won&#x27;t eat, sleep or heal">#</a></h2>
+<p>
+Vampires drink blood, sleep by day, and are healed only by blood, so a doctor can’t help. See
+<a href="../kindred/Being-Kindred.html">Being Kindred</a> and <a href="../kindred/Feeding.html">Feeding</a>.</p>
+<h2 id="my-vampire-burned-at-dawn">My vampire burned at dawn<a class="anchor" href="#my-vampire-burned-at-dawn" aria-label="Link to My vampire burned at dawn">#</a></h2>
+<p>
+Every vampire needs a roof within reach before sunrise. Watch for the dawn alert, and build a coffin. Soft ground can be
+dug into in an emergency. Rock and floors can’t.</p>
+<h2 id="my-garou-keeps-frenzying">My Garou keeps frenzying<a class="anchor" href="#my-garou-keeps-frenzying" aria-label="Link to My Garou keeps frenzying">#</a></h2>
+<p>
+The roll gets easier to fail as the moon fills. Keep Garou with high Rage fed and out of fights near the full moon, and leave
+Willpower set to <strong>To resist frenzy</strong>. See <a href="../garou/Frenzy-and-the-Litany.html">Frenzy, the Litany and Harano</a>.</p>
+<h2 id="my-garou-wont-heal">My Garou won’t heal<a class="anchor" href="#my-garou-wont-heal" aria-label="Link to My Garou won&#x27;t heal">#</a></h2>
+<p>
+Silver, fire and supernatural claws leave aggravated wounds, which don’t regenerate. A starving Garou doesn’t
+regenerate, and neither does a Homid in Homid form or a Lupus in Lupus form. See <a href="../core/Wounds.html">Wounds</a>.</p>
+<h2 id="my-hunter-cant-see-a-monster">My hunter can’t see a monster<a class="anchor" href="#my-hunter-cant-see-a-monster" aria-label="Link to My hunter can&#x27;t see a monster">#</a></h2>
+<p>
+At 0 Conviction a hunter is an ordinary person. A very old or powerful monster can also be too strong for their sight.</p>
+<h2 id="my-hedge-spell-always-botches">My hedge spell always botches<a class="anchor" href="#my-hedge-spell-always-botches" aria-label="Link to My hedge spell always botches">#</a></h2>
+<p>
+An obvious spell cast where a Sleeper can see always botches, whatever the dice say.</p>
+<h2 id="hunters-keep-coming">Hunters keep coming<a class="anchor" href="#hunters-keep-coming" aria-label="Link to Hunters keep coming">#</a></h2>
+<p>
+Outsiders have seen what your colonists are. Deal with witnesses before they leave, and the score that draws hunters
+fades with time. See <a href="../kindred/Masquerade-and-Hunters.html">The Masquerade and hunters</a> or
+<a href="../garou/The-Veil-and-Septs.html">The Veil, septs and hunters</a>.</p>
+<h2 id="one-faction-keeps-raiding-me">One faction keeps raiding me<a class="anchor" href="#one-faction-keeps-raiding-me" aria-label="Link to One faction keeps raiding me">#</a></h2>
+<p>
+Your colony may stand on its land. See <a href="../core/Land.html#building-on-someones-land">Building on someone’s land</a>.</p>
+<h2 id="the-courts-septs-or-visitors-have-gone-quiet">The courts, septs or visitors have gone quiet<a class="anchor" href="#the-courts-septs-or-visitors-have-gone-quiet" aria-label="Link to The courts, septs or visitors have gone quiet">#</a></h2>
+<p>
+If the colony has just gone up to orbit, nobody comes for the first 5 days. See <a href="../core/Orbit.html#when-it-begins">Life in orbit</a>. Otherwise, look in Core’s settings for the event you
+miss: each can be switched off or made rarer there.</p>
+<h2 id="is-it-this-mod-or-another-one">Is it this mod or another one?<a class="anchor" href="#is-it-this-mod-or-another-one" aria-label="Link to Is it this mod or another one?">#</a></h2>
+<ol>
+<li>
+Copy your save.</li>
+<li>
+Turn off every mod but Harmony, Core and the Rim by Night mods the save uses, and start a new game.</li>
+<li>
+If the problem is gone, turn the others back on half at a time until it returns.</li>
+</ol>
+<h2 id="reporting-a-bug">Reporting a bug<a class="anchor" href="#reporting-a-bug" aria-label="Link to Reporting a bug">#</a></h2>
+<p>
+Post it on the Workshop page of the mod it comes from, or on <a href="https://discord.gg/79ZgGkmKkx">Discord</a>, with:</p>
+<ol>
+<li>
+what you did, what you expected and what happened;</li>
+<li>
+your <code>Player.log</code>, from <code>%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\</code> on Windows;</li>
+<li>
+your mod list.</li>
+</ol>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="../kindred/Being-Kindred.html">Being Kindred</a> <span>Kindred</span></li><li><a href="../kindred/Feeding.html">Feeding</a> <span>Kindred</span></li><li><a href="../garou/Frenzy-and-the-Litany.html">Frenzy, the Litany and Harano</a> <span>Garou</span></li><li><a href="Install.html">Installing the mods</a></li><li><a href="../core/Land.html">Land, borders and safe-conducts</a> <span>The shared world</span></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="How-the-Dice-Work.html"><small>Previous</small>How the dice work</a><a rel="next" href="Compatibility.html"><small>Next</small>Works with other mods</a>      </nav>
+    </footer>
+  </main>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

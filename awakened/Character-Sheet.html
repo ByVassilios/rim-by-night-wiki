@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character sheet · Awakened · The Rim by Night</title>
+<meta name="description" content="A mage&#39;s Gnosis, Wisdom, Attributes, Willpower, Legacies and Merits, and what each costs.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/awakened/Character-Sheet.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Character sheet · Awakened · The Rim by Night">
+<meta property="og:description" content="A mage&#39;s Gnosis, Wisdom, Attributes, Willpower, Legacies and Merits, and what each costs.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/awakened-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="awakened" style="--accent: #6670c8; --pale: #a9b1f3">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Awakened: pages</button>
+  <nav class="side" id="menu" aria-label="Awakened pages">
+  <a class="side-home" href="./">Awakened</a>
+  <details open>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Awakened.html">Being Awakened</a>
+</li>
+      <li><a href="Character-Sheet.html" aria-current="page">Character sheet</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Magic</summary>
+    <ul>
+      <li><a href="Spellcasting.html">Spellcasting</a>
+</li>
+      <li><a href="Hedge-Magic.html">Hedge magic</a>
+</li>
+      <li><a href="Places-and-Items.html">Places and items</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="The-Consilium.html">The Consilium</a>
+</li>
+      <li><a href="The-Sworn-Consilium.html">The sworn Consilium</a>
+</li>
+      <li><a href="Enemies.html">Enemies</a>
+</li>
+      <li><a href="Living-with-Others.html">Living with others</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Spells.html">Every spell</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Awakened</a></li>
+<li>Start here</li>    </ol></nav>
+    <h1>Character sheet</h1>
+<h2 id="what-experience-buys">What experience buys<a class="anchor" href="#what-experience-buys" aria-label="Link to What experience buys">#</a></h2>
+<p>
+Five Beats make an Experience, and five Arcane Beats an Arcane Experience. Arcane Experience buys only magic and is spent first.
+How a mage earns them is on <a href="Being-Awakened.html#growing">Being Awakened</a>.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: What, Cost, Paid with"><table class="cols-3"><thead><tr><th scope="col">What</th><th scope="col">Cost</th><th scope="col">Paid with</th></tr></thead><tbody>
+<tr><td data-label="What">A dot of Gnosis</td><td data-label="Cost">5</td><td data-label="Paid with">Either</td></tr>
+<tr><td data-label="What">A dot of an Arcanum</td><td data-label="Cost">4</td><td data-label="Paid with">Either</td></tr>
+<tr><td data-label="What">A dot of Wisdom</td><td data-label="Cost">2</td><td data-label="Paid with">Arcane Experience</td></tr>
+<tr><td data-label="What">A dot of an Attribute</td><td data-label="Cost">4</td><td data-label="Paid with">Experience only</td></tr>
+<tr><td data-label="What">A Willpower dot she gave up</td><td data-label="Cost">1</td><td data-label="Paid with">Experience only</td></tr>
+<tr><td data-label="What">A dot of a Merit</td><td data-label="Cost">1</td><td data-label="Paid with">Either, plain Experience first</td></tr>
+<tr><td data-label="What">A rote from her Order’s library</td><td data-label="Cost">1</td><td data-label="Paid with">Either</td></tr>
+<tr><td data-label="What">A Praxis</td><td data-label="Cost">1</td><td data-label="Paid with">Either</td></tr>
+<tr><td data-label="What">A Legacy’s next Attainment</td><td data-label="Cost">1</td><td data-label="Paid with">Arcane Experience</td></tr>
+</tbody></table></div>
+<p>
+Each dot of Gnosis also gives one Praxis free. Untrained Arcana cap at 5 for Ruling, 4 for Common and 2 for Inferior; going past them needs a teacher.</p>
+<h2 id="gnosis-and-wisdom">Gnosis and Wisdom<a class="anchor" href="#gnosis-and-wisdom" aria-label="Link to Gnosis and Wisdom">#</a></h2>
+<p>
+<a href="Being-Awakened.html#gnosis">Gnosis</a> measures how far the soul has Awakened. It sets how much Mana she holds and spends, how many
+spells she can keep up, and how high her Arcana may go. <a href="Being-Awakened.html#wisdom">Wisdom</a> measures how well she keeps her judgment.
+A Banisher has Integrity in its place.</p>
+<h2 id="attributes">Attributes<a class="anchor" href="#attributes" aria-label="Link to Attributes">#</a></h2>
+<p>
+A mage has the nine Attributes everyone in the series has. Each number is the sum of these:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Part, What it is"><table class="cols-2"><thead><tr><th scope="col">Part</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><td data-label="Part">Skills, body and traits</td><td data-label="What it is">What she’d have as an ordinary person. It moves with her skills and health</td></tr>
+<tr><td data-label="Part">Experience</td><td data-label="What it is">Dots you bought on the tab</td></tr>
+<tr><td data-label="Part">The Awakening</td><td data-label="What it is">What waking up gave her</td></tr>
+<tr><td data-label="Part">Spells</td><td data-label="What it is">Added or taken off while the spell lasts</td></tr>
+<tr><td data-label="Part">Scouring</td><td data-label="What it is">A dot burned for 3 Mana, back within a day</td></tr>
+</tbody></table></div>
+<h2 id="willpower">Willpower<a class="anchor" href="#willpower" aria-label="Link to Willpower">#</a></h2>
+<p>
+Her Willpower is Resolve plus Composure as they were when she Awakened, so pain and tiredness don’t lower it.
+A dot of either bought with experience raises it. She spends it to
+hold Mage Sight open, on Scrutiny, to let a spell go for good and to win a Clash of Wills. It comes back with a night’s sleep, with
+her Virtue or Vice, and with an exceptional success.</p>
+<p>
+Letting a spell go can cost a whole dot. Buy it back on the Attributes page.</p>
+<h2 id="legacies">Legacies<a class="anchor" href="#legacies" aria-label="Link to Legacies">#</a></h2>
+<p>
+A Legacy is a Path tradition that adds a third Ruling Arcanum and five Attainments bought in order. To join one, a mage needs Gnosis 2, 2 dots in its Ruling Arcanum, its required skill and 1 Arcane Experience (or she can read a <strong>Daimonomikon</strong> for 8 hours to join that Legacy).</p>
+<p>
+Each Attainment costs 1 Arcane Experience and requires the Legacy’s Ruling Arcanum at 1 to 5, plus Gnosis 2, 2, 4, 6 and 8 with a Consilium tutor (or 1 Gnosis higher without a tutor). A mage in a Legacy can also perform a <strong>Legacy Oblation</strong> for an hour anywhere, with no Hallow needed, rolling Gnosis + Composure for 1 Mana a success up to her Legacy’s Ruling Arcanum dots each day.</p>
+<h2 id="merits">Merits<a class="anchor" href="#merits" aria-label="Link to Merits">#</a></h2>
+<p>
+<strong>Buy a Merit...</strong> is on the Sheet page of her tab.</p>
+
+<div class="entries plain" data-count="14">
+<article class="entry" id="adamant-hand" data-dots="2">
+  
+  <h3>Adamant Hand<a class="anchor" href="#adamant-hand" aria-label="Link to Adamant Hand">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Who / Needs</dt><dd>Needs Melee 12</dd></div><div><dt>Effects</dt><dd>1 dot: For 10 seconds at normal speed after a melee blow, while she holds no ranged weapon, her spells count as having an Order tool: A die more, counted as one Yantra.</dd></div>  </dl>
+  <div class="text"><p>Adamantine Arrow martial arts: A melee blow struck just before a spell counts as an Order tool, and she strikes back at once after a parry.</p></div>
+</article>
+<article class="entry" id="between-the-ticks" data-dots="2">
+  
+  <h3>Between the Ticks<a class="anchor" href="#between-the-ticks" aria-label="Link to Between the Ticks">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Who / Needs</dt><dd>Needs Time 1</dd></div><div><dt>Effects</dt><dd>1 dot: Once an hour, a spell rolls a die more.</dd></div>  </dl>
+  <div class="text"><p>She acts at the perfect moment: Once an hour, a die more on a spell.</p></div>
+</article>
+<article class="entry" id="cabal-theme" data-dots="1">
+  
+  <h3>Cabal Theme<a class="anchor" href="#cabal-theme" aria-label="Link to Cabal Theme">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Effects</dt><dd>1 dot: While she’s in the colony’s cabal, every spell rolls a die more as part of her persona Yantra.</dd></div>  </dl>
+  <div class="text"><p>Her cabal has a shared look, motto or ritual that helps her focus. While she’s in the colony’s cabal, every spell she casts rolls one more die, whatever its Arcanum. It counts as one Yantra together with Shadow Name.</p></div>
+</article>
+<article class="entry" id="destiny" data-dots="1 to 5">
+  
+  <h3>Destiny<a class="anchor" href="#destiny" aria-label="Link to Destiny">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd>1 to 5</dd></div><div><dt>Effects</dt><dd>1 dot: One Destiny point a day.<br>2 dots: Two points a day.<br>3 dots: Three points a day.<br>4 dots: Four points a day.<br>5 dots: Five points a day.</dd></div>  </dl>
+  <div class="text"><p>Her thread stands out in the skein of Fate. A point a day a dot, spent by itself: An even chance to turn aside a mental break, a bad wound when she is already hurt, or a failed surgery she performs.</p></div>
+</article>
+<article class="entry" id="familiar" data-dots="2 to 4">
+  
+  <h3>Familiar<a class="anchor" href="#familiar" aria-label="Link to Familiar">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd>2 to 4</dd></div>  </dl>
+  <div class="text"><p>A spirit, ghost or Goetia is bound to her for good. It follows her, and she can draw on its Essence as Mana. Two dots for a Rank 1 being, four for Rank 2.</p></div>
+</article>
+<article class="entry" id="fast-spells" data-dots="2">
+  
+  <h3>Fast Spells<a class="anchor" href="#fast-spells" aria-label="Link to Fast Spells">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Who / Needs</dt><dd>Needs Time 1, Shooting 8</dd></div><div><dt>Effects</dt><dd>1 dot: Her aimed spells ignore the target’s Defense (the lower of its Wits and Dexterity), as if it were downed or asleep.</dd></div>  </dl>
+  <div class="text"><p>Her aimed spells move like bullets: No one can dodge them.</p></div>
+</article>
+<article class="entry" id="high-speech" data-dots="1">
+  
+  <h3>High Speech<a class="anchor" href="#high-speech" aria-label="Link to High Speech">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Effects</dt><dd>1 dot: She can chant the High Speech as a Yantra worth 2 dice; on an instant cast it takes a turn. At a Consilium hearing she rolls a die more when she speaks it. Mages in an Order know it already.</dd></div>  </dl>
+  <div class="text"><p>She knows the High Speech of the Supernal, and can chant it as a Yantra in her spells without belonging to an Order.</p></div>
+</article>
+<article class="entry" id="lex-magica" data-dots="2">
+  
+  <h3>Lex Magica<a class="anchor" href="#lex-magica" aria-label="Link to Lex Magica">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Effects</dt><dd>1 dot: Spells of Knowing, Unveiling or Compelling gain a Yantra worth half her Order Status in dice, rounded up.</dd></div>  </dl>
+  <div class="text"><p>The laws of the Pentacle as symbols she wields: Half her Status, rounded up, is a Yantra for spells that find out or command.</p></div>
+</article>
+<article class="entry" id="mana-sensitivity" data-dots="1">
+  
+  <h3>Mana Sensitivity<a class="anchor" href="#mana-sensitivity" aria-label="Link to Mana Sensitivity">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="1 dot"><i></i></span></dd></div><div><dt>Who / Needs</dt><dd>Needs Prime 1</dd></div><div><dt>Effects</dt><dd>1 dot: Once a day, a message points out tass within 15 cells of her.</dd></div>  </dl>
+  <div class="text"><p>She feels Mana before she sees it: Tass near her shows itself, once a day.</p></div>
+</article>
+<article class="entry" id="occultation" data-dots="1 to 3">
+  
+  <h3>Occultation<a class="anchor" href="#occultation" aria-label="Link to Occultation">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd>1 to 3</dd></div><div><dt>Effects</dt><dd>1 dot: Focused Mage Sight on her rolls a die fewer.<br>2 dots: Two dice fewer.<br>3 dots: Three dice fewer.</dd></div>  </dl>
+  <div class="text"><p>She is hard to read: A die off Focused Mage Sight on her for each dot.</p></div>
+</article>
+<article class="entry" id="potent-nimbus" data-dots="1 to 2">
+  
+  <h3>Potent Nimbus<a class="anchor" href="#potent-nimbus" aria-label="Link to Potent Nimbus">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd>1 to 2</dd></div><div><dt>Effects</dt><dd>1 dot: Witnesses resist her Nimbus as if she had 2 more Gnosis, and a flare on purpose rolls a die more.<br>2 dots: As if 4 more Gnosis, and two dice more on a flare.</dd></div>  </dl>
+  <div class="text"><p>Her Nimbus hits witnesses as if she had two more Gnosis a dot, and she adds her dots to flaring it on purpose.</p></div>
+</article>
+<article class="entry" id="retainer" data-dots="1 to 5">
+  
+  <h3>Retainer<a class="anchor" href="#retainer" aria-label="Link to Retainer">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd>1 to 5</dd></div><div><dt>Effects</dt><dd>1 dot: One Sleepwalker in a town near the colony.<br>2 dots: Two Sleepwalkers.<br>3 dots: Three Sleepwalkers.<br>4 dots: Four Sleepwalkers.<br>5 dots: Five Sleepwalkers.</dd></div>  </dl>
+  <div class="text"><p>Sleepwalkers who work for her: Mortals who can stand to watch magic without forgetting it. Each lives in a town near the colony and does her a favour once a week.</p></div>
+</article>
+<article class="entry" id="shadow-name" data-dots="1 to 3">
+  
+  <h3>Shadow Name<a class="anchor" href="#shadow-name" aria-label="Link to Shadow Name">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd>1 to 3</dd></div><div><dt>Effects</dt><dd>1 dot: A die more on every spell she casts.<br>2 dots: Two dice more on every spell.<br>3 dots: Three dice more on every spell.</dd></div>  </dl>
+  <div class="text"><p>A magical persona with its own name and symbols. It is a Yantra worth a die a dot in every spell.</p></div>
+</article>
+<article class="entry" id="techné" data-dots="2">
+  
+  <h3>Techné<a class="anchor" href="#techné" aria-label="Link to Techné">#</a></h3>
+  <dl class="stats">
+<div><dt>Dots</dt><dd><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></dd></div><div><dt>Effects</dt><dd>1 dot: Any industrial or newer thing she carries is her Order’s tool for the spells her Order teaches: A die more, counted as one Yantra.</dd></div>  </dl>
+  <div class="text"><p>Free Council practice: Any machine-age thing she carries is an Order tool for her Order’s spells.</p></div>
+</article>
+</div>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Being-Awakened.html">Being Awakened</a></li><li><a href="Interface.html">Menus and buttons</a></li><li><a href="The-Sworn-Consilium.html">The sworn Consilium</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Being-Awakened.html"><small>Previous</small>Being Awakened</a><a rel="next" href="Interface.html"><small>Next</small>Menus and buttons</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#what-experience-buys">What experience buys</a></li><li><a href="#gnosis-and-wisdom">Gnosis and Wisdom</a></li><li><a href="#attributes">Attributes</a></li><li><a href="#willpower">Willpower</a></li><li><a href="#legacies">Legacies</a></li><li><a href="#merits">Merits</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every condition · The shared world · The Rim by Night</title>
+<meta name="description" content="Every health condition, state and effect a pawn can carry, as shown on its Health tab.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/core/Reference-Conditions.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Every condition · The shared world · The Rim by Night">
+<meta property="og:description" content="Every health condition, state and effect a pawn can carry, as shown on its Health tab.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="core" style="--accent: #8f8577; --pale: #d6c39c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/" aria-current="page">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Core: pages</button>
+  <nav class="side" id="menu" aria-label="The shared world pages">
+  <a class="side-home" href="./">The shared world</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Whats-New.html">What&#39;s new in the great update</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="FAQ.html">Questions about the world</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Power and people</summary>
+    <ul>
+      <li><a href="Land.html">Land, borders and safe-conducts</a>
+</li>
+      <li><a href="Factions-and-People.html">Factions, leaders and people</a>
+</li>
+      <li><a href="Prices-on-Heads.html">Prices on heads</a>
+</li>
+      <li><a href="Intelligence.html">Intel, spies and agents</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The colony</summary>
+    <ul>
+      <li><a href="The-Colony.html">The colony in the world</a>
+</li>
+      <li><a href="Faiths.html">Faiths</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Out in the world</summary>
+    <ul>
+      <li><a href="War-and-the-Road.html">War bands, sieges and the road</a>
+</li>
+      <li><a href="Orbit.html">Life in orbit</a>
+</li>
+      <li><a href="Royalty.html">Royalty and the Empire</a>
+</li>
+      <li><a href="Towns.html">Towns: visiting, defence and ways down</a>
+</li>
+      <li><a href="Wounds.html">Wounds: bashing, lethal, aggravated</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html" aria-current="page">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page reference">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">The shared world</a></li>
+<li>Reference</li>    </ol></nav>
+    <h1>Every condition</h1>
+<p>
+Every health condition, state and effect a pawn can carry, as shown on its Health tab.</p>
+
+<div class="entries plain" data-count="47">
+<article class="entry" id="bargained">
+  
+  <h2>Bargained<a class="anchor" href="#bargained" aria-label="Link to Bargained">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>This spirit struck a bargain. It serves the one it made it with for a day, then goes its own way.</p></div>
+</article>
+<article class="entry" id="blinded">
+  
+  <h2>Blinded<a class="anchor" href="#blinded" aria-label="Link to Blinded">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Sight max 0%</dd></div>  </dl>
+  <div class="text"><p>Struck in the eyes and can’t see for a few seconds.</p></div>
+</article>
+<article class="entry" id="blood-dammed">
+  
+  <h2>Blood dammed<a class="anchor" href="#blood-dammed" aria-label="Link to Blood dammed">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>3 s</dd></div>  </dl>
+  <div class="text"><p>The blood in this vampire’s veins has gone still. It can’t be spent, for powers or anything else, until the dam breaks.</p></div>
+</article>
+<article class="entry" id="bloodied">
+  
+  <h2>Bloodied<a class="anchor" href="#bloodied" aria-label="Link to Bloodied">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>12 h</dd></div>  </dl>
+  <div class="text"><p>Covered in someone else’s blood.</p></div>
+</article>
+<article class="entry" id="censer-smoke">
+  
+  <h2>Censer smoke<a class="anchor" href="#censer-smoke" aria-label="Link to Censer smoke">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5 s</dd></div>  </dl>
+  <div class="text"><p>Blessed smoke in the lungs. The thing living in this body can’t stand it.</p></div>
+</article>
+<article class="entry" id="cold-irons-touch">
+  
+  <h2>Cold iron&#39;s touch<a class="anchor" href="#cold-irons-touch" aria-label="Link to Cold iron&#39;s touch">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Cold iron has cut this sorcerer’s hold on the dead. No corpse will rise for them for a while.</p></div>
+</article>
+<article class="entry" id="corpse-servant">
+  
+  <h2>Corpse servant<a class="anchor" href="#corpse-servant" aria-label="Link to Corpse servant">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Toxic resistance +100%, Vacuum resistance +100%, Min comfortable temp -200°C, Max comfortable temp +200°C, Move speed x0.6, No pain, No bleeding, No mental breaks, No inspirations, Disables manual dumb, manual skilled, caring, social, commoner, intellectual, animals, artistic, crafting, cooking, firefighting, cleaning, hauling, plant work, mining, hunting, constructing, all work, Immune to flu, plague, malaria, sleeping sickness, fibrous mechanites, sensory mechanites, gut worms, muscle parasites, wound infection, food poisoning</dd></div>  </dl>
+  <div class="text"><p>A dead body raised to serve. It has no mind and needs nothing. It follows its master, guards a spot or attacks, and does no work. When its time is up it falls dead again.</p></div>
+</article>
+<article class="entry" id="evading">
+  
+  <h2>Evading<a class="anchor" href="#evading" aria-label="Link to Evading">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>3 s</dd></div><div><dt>Effects</dt><dd>Melee dodge +8</dd></div>  </dl>
+  <div class="text"><p>Moving too quickly to be hit easily.</p></div>
+</article>
+<article class="entry" id="fighting-beside-its-master">
+  
+  <h2>Fighting beside its master<a class="anchor" href="#fighting-beside-its-master" aria-label="Link to Fighting beside its master">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div><div><dt>Effects</dt><dd>Melee hit +3, Melee dodge +3</dd></div>  </dl>
+  <div class="text"><p>Fighting at its master’s side, as it was trained to. It reads their moves and strikes where they leave an opening.</p></div>
+</article>
+<article class="entry" id="fighting-free">
+  
+  <h2>Fighting free<a class="anchor" href="#fighting-free" aria-label="Link to Fighting free">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Swallowed, and fighting to tear their way out. Each strong heave brings them closer to being spat back out.</p></div>
+</article>
+<article class="entry" id="fugue">
+  
+  <h2>Fugue<a class="anchor" href="#fugue" aria-label="Link to Fugue">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Now and then this mind simply goes away. The body wanders off, and when they come back to themselves they have no idea how they got there.</p></div>
+</article>
+<article class="entry" id="gave-up">
+  
+  <h2>Gave up<a class="anchor" href="#gave-up" aria-label="Link to Gave up">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Moving max 0%</dd></div>  </dl>
+  <div class="text"><p>Beaten and out of ways to run, this one has dropped its weapon and gone down on its knees. It waits to hear what happens to it.</p></div>
+</article>
+<article class="entry" id="gripped">
+  
+  <h2>Gripped<a class="anchor" href="#gripped" aria-label="Link to Gripped">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5 s</dd></div><div><dt>Effects</dt><dd>Moving max 40%</dd></div>  </dl>
+  <div class="text"><p>Held by a man catcher’s collar, and dragging against it.</p></div>
+</article>
+<article class="entry" id="gripped-by-silver">
+  
+  <h2>Gripped by silver<a class="anchor" href="#gripped-by-silver" aria-label="Link to Gripped by silver">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5 s</dd></div><div><dt>Effects</dt><dd>Moving max 40%</dd></div>  </dl>
+  <div class="text"><p>Held by a man catcher’s collar, its silver spikes burning into the flesh.</p></div>
+</article>
+<article class="entry" id="hamstrung">
+  
+  <h2>Hamstrung<a class="anchor" href="#hamstrung" aria-label="Link to Hamstrung">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div><div><dt>Effects</dt><dd>Moving max 25%</dd></div>  </dl>
+  <div class="text"><p>The tendons at the back of the legs are cut, so this body can only crawl.</p></div>
+</article>
+<article class="entry" id="hamstrung-2">
+  
+  <h2>Hamstrung<a class="anchor" href="#hamstrung-2" aria-label="Link to Hamstrung">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Stage 1: Moving max 50%; From 0.8: Moving max 25%</dd></div>  </dl>
+  <div class="text"><p>A tendon in the leg is torn. A person moves at a quarter of normal speed and an animal at half, until the wound has healed.</p></div>
+</article>
+<article class="entry" id="held">
+  
+  <h2>Held<a class="anchor" href="#held" aria-label="Link to Held">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Held in a fight. Each turn, about 3 seconds, both roll Strength + Melee, and more successes than the holder break the grip. No grip lasts longer than three turns.</p></div>
+</article>
+<article class="entry" id="hired-ally">
+  
+  <h2>Hired ally<a class="anchor" href="#hired-ally" aria-label="Link to Hired ally">#</a></h2>
+  <div class="text"><p>Paid to fight and to see nothing.</p></div>
+</article>
+<article class="entry" id="hysteria">
+  
+  <h2>Hysteria<a class="anchor" href="#hysteria" aria-label="Link to Hysteria">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Every fright and every slight lands twice as hard. A vampire with it finds it harder to hold back a frenzy.</p></div>
+</article>
+<article class="entry" id="in-twilight">
+  
+  <h2>In Twilight<a class="anchor" href="#in-twilight" aria-label="Link to In Twilight">#</a></h2>
+  <div class="text"><p>The dead is on the ghostly side of the world. The living can’t see it yet, and physical harm can’t reach it.</p></div>
+</article>
+<article class="entry" id="inquisitors-training">
+  
+  <h2>Inquisitor&#39;s training<a class="anchor" href="#inquisitors-training" aria-label="Link to Inquisitor&#39;s training">#</a></h2>
+  <div class="text"><p>The Empire trained this inquisitor to fight with psycasts. They cast one at an enemy about every 10 seconds.</p></div>
+</article>
+<article class="entry" id="knowing-the-truth">
+  
+  <h2>Knowing the truth<a class="anchor" href="#knowing-the-truth" aria-label="Link to Knowing the truth">#</a></h2>
+  <div class="text"><p>Has seen or heard enough to wonder what really walks at night.</p></div>
+</article>
+<article class="entry" id="manic-depression">
+  
+  <h2>Manic-depression<a class="anchor" href="#manic-depression" aria-label="Link to Manic-depression">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Long highs and long lows, and little in between. Neither has much to do with what is actually happening.</p></div>
+</article>
+<article class="entry" id="most-wanted">
+  
+  <h2>Most wanted<a class="anchor" href="#most-wanted" aria-label="Link to Most wanted">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Melee hit +8, Melee dodge +15, Shooting accuracy +8, Move speed +1 c/s, Incoming damage x0.5, Pain x0.33</dd></div>  </dl>
+  <div class="text"><p>Its own kind’s enemies want it dead more than almost anything else, and it has outlived everyone they sent. It shrugs off half of every wound and fights like little else in the night.</p></div>
+</article>
+<article class="entry" id="multiple-personalities">
+  
+  <h2>Multiple personalities<a class="anchor" href="#multiple-personalities" aria-label="Link to Multiple personalities">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>More than one person lives in this body, and they take turns. Each has its own idea of what work is worth doing.</p></div>
+</article>
+<article class="entry" id="nemesis">
+  
+  <h2>Nemesis<a class="anchor" href="#nemesis" aria-label="Link to Nemesis">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>Scales (Got away once to Always gets away): Incoming damage x0.9, Moving +5%, Pain x0.9 up to Incoming damage x0.6, Moving +20%, Manipulation +20%, Pain x0.5</dd></div>  </dl>
+  <div class="text"><p>Got away from a fight with the colony once and remembers it. Whatever hurt them most, they’ve learned to take, and every time they escape they come back harder.</p></div>
+</article>
+<article class="entry" id="netted">
+  
+  <h2>Netted<a class="anchor" href="#netted" aria-label="Link to Netted">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Moving max 20%</dd></div>  </dl>
+  <div class="text"><p>Caught in a wire net that won’t hold long. It slows the body until it’s torn loose or cut away.</p></div>
+</article>
+<article class="entry" id="new-to-the-town">
+  
+  <h2>New to the town<a class="anchor" href="#new-to-the-town" aria-label="Link to New to the town">#</a></h2>
+  <dl class="stats">
+<div><dt>Duration</dt><dd>15 days</dd></div>  </dl>
+  <div class="text"><p>Came to live here this season.</p></div>
+</article>
+<article class="entry" id="obsessive-compulsive">
+  
+  <h2>Obsessive-compulsive<a class="anchor" href="#obsessive-compulsive" aria-label="Link to Obsessive-compulsive">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Everything has to be clean and in its place. A dirty room is torture, and now and then they drop everything to scrub.</p></div>
+</article>
+<article class="entry" id="paranoia">
+  
+  <h2>Paranoia<a class="anchor" href="#paranoia" aria-label="Link to Paranoia">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Social impact x0.8</dd></div>  </dl>
+  <div class="text"><p>Everyone is watching, and everyone wants something. They are cold with people and sometimes shut themselves away until the feeling passes.</p></div>
+</article>
+<article class="entry" id="powers-sealed">
+  
+  <h2>Powers sealed<a class="anchor" href="#powers-sealed" aria-label="Link to Powers sealed">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 h</dd></div>  </dl>
+  <div class="text"><p>Something has cut this creature off from its own power. It can’t use any of its gifts, spend its blood or heal the way it should until the seal fades.</p></div>
+</article>
+<article class="entry" id="questioned">
+  
+  <h2>Questioned<a class="anchor" href="#questioned" aria-label="Link to Questioned">#</a></h2>
+  <div class="text"><p>This prisoner has been questioned about their faction. Severity counts the answers given so far.</p></div>
+</article>
+<article class="entry" id="quicklimed">
+  
+  <h2>Quicklimed<a class="anchor" href="#quicklimed" aria-label="Link to Quicklimed">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Burned through with quicklime. Nothing can raise this body.</p></div>
+</article>
+<article class="entry" id="risen-rot">
+  
+  <h2>Risen rot<a class="anchor" href="#risen-rot" aria-label="Link to Risen rot">#</a></h2>
+  <div class="text"><p>The rot this body had when it rose.</p></div>
+</article>
+<article class="entry" id="schizophrenia">
+  
+  <h2>Schizophrenia<a class="anchor" href="#schizophrenia" aria-label="Link to Schizophrenia">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>Voices, things at the edge of sight, and a growing sense that none of it is safe. When it gets bad they wander off, lost in what only they can see.</p></div>
+</article>
+<article class="entry" id="sees-nothing">
+  
+  <h2>Sees nothing<a class="anchor" href="#sees-nothing" aria-label="Link to Sees nothing">#</a></h2>
+  <div class="text"><p>Keeps what it sees to itself.</p></div>
+</article>
+<article class="entry" id="set-psychic-sensitivity">
+  
+  <h2>Set psychic sensitivity<a class="anchor" href="#set-psychic-sensitivity" aria-label="Link to Set psychic sensitivity">#</a></h2>
+  <dl class="stats">
+<div><dt>Effects</dt><dd>50%: Psychic sensitivity x0.5; 150%: Psychic sensitivity x1.5; 200%: Psychic sensitivity x2</dd></div>  </dl>
+  <div class="text"><p>A developer set this pawn’s psychic sensitivity to test mind powers.</p></div>
+</article>
+<article class="entry" id="showing-itself">
+  
+  <h2>Showing itself<a class="anchor" href="#showing-itself" aria-label="Link to Showing itself">#</a></h2>
+  <div class="text"><p>The dead lets the living see it, pale and see-through. Ordinary weapons still pass through it.</p></div>
+</article>
+<article class="entry" id="silver-net">
+  
+  <h2>Silver net<a class="anchor" href="#silver-net" aria-label="Link to Silver net">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Moving max 0%</dd></div>  </dl>
+  <div class="text"><p>Tangled in a net of silver wire and held down, and no Garou can change form inside it. It lasts until the net is ripped apart from inside, which takes real strength, or until someone cuts it away.</p></div>
+</article>
+<article class="entry" id="silver-nitrate">
+  
+  <h2>Silver nitrate<a class="anchor" href="#silver-nitrate" aria-label="Link to Silver nitrate">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>5 s</dd></div>  </dl>
+  <div class="text"><p>Silver salts eating into the skin. They go on burning for a few seconds.</p></div>
+</article>
+<article class="entry" id="sneaking">
+  
+  <h2>Sneaking<a class="anchor" href="#sneaking" aria-label="Link to Sneaking">#</a></h2>
+  <div class="text"><p>Slipped into a hostile town by night. Its people can’t see this person unless they find them: One who notices something searches the spot, and a searcher who comes close may find who is there. Attacking anyone gives this person away.</p></div>
+</article>
+<article class="entry" id="spared">
+  
+  <h2>Spared<a class="anchor" href="#spared" aria-label="Link to Spared">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div>  </dl>
+  <div class="text"><p>The colony let this one go after it gave up. It won’t come back as a nemesis.</p></div>
+</article>
+<article class="entry" id="tales-of-the-night">
+  
+  <h2>Tales of the night<a class="anchor" href="#tales-of-the-night" aria-label="Link to Tales of the night">#</a></h2>
+  <div class="text"><p>Stories heard from those who live by night. A child who hears enough from one kind before turning 13 grows up knowing them, and what they hear most shapes them.</p></div>
+</article>
+<article class="entry" id="tie">
+  
+  <h2>Tie<a class="anchor" href="#tie" aria-label="Link to Tie">#</a></h2>
+  <div class="text"><p>Sent by someone.</p></div>
+</article>
+<article class="entry" id="tied-up">
+  
+  <h2>Tied up<a class="anchor" href="#tied-up" aria-label="Link to Tied up">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Effects</dt><dd>Moving max 0%</dd></div>  </dl>
+  <div class="text"><p>Tied hand and foot, so this body can only lie where it’s put. It lasts until the rope is worked loose, which takes a person about half a day and something stronger a few hours, or until someone cuts it.</p></div>
+</article>
+<article class="entry" id="true-faith">
+  
+  <h2>True faith<a class="anchor" href="#true-faith" aria-label="Link to True faith">#</a></h2>
+  <div class="text"><p>Faith strong enough to frighten monsters. Vampires who attack this person in close combat may break and run, and their mind is harder to bend. Living among monsters, or willingly letting a vampire feed on them, wears it down a dot at a time. Becoming a ghoul, blood bound or a vampire ends it at once.</p></div>
+</article>
+<article class="entry" id="unhealing-wounds">
+  
+  <h2>Unhealing wounds<a class="anchor" href="#unhealing-wounds" aria-label="Link to Unhealing wounds">#</a></h2>
+  <dl class="stats">
+<div><dt>Bad</dt><dd>Yes</dd></div><div><dt>Duration</dt><dd>1 day</dd></div>  </dl>
+  <div class="text"><p>Something in these wounds won’t let a vampire’s blood close them. They’ll mend in a day, the slow way.</p></div>
+</article>
+</div>
+
+    <footer class="end">
+      <p class="source">Read from the game files of The shared world 1.21.0.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Reference-People.html"><small>Previous</small>People, factions and creatures</a><a rel="next" href="Reference-Thoughts.html"><small>Next</small>Every thought and mood</a>      </nav>
+    </footer>
+  </main>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

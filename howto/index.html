@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How-To &amp; Q&amp;A · The Rim by Night</title>
+<meta name="description" content="Step-by-step guides and answers to common player questions across all The Rim by Night mods.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/howto/"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="How-To &amp; Q&amp;A · The Rim by Night">
+<meta property="og:description" content="Step-by-step guides and answers to common player questions across all The Rim by Night mods.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/" aria-current="page">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<main id="content" class="hub">
+  <header class="hub-head">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol><li><a href="../">Home</a></li><li>How-To &amp; Q&amp;A</li></ol></nav>
+    <h1>How-To &amp; Q&amp;A</h1>
+    <p class="lead">Step-by-step answers to common questions across every mod. Click any <code>#</code> link to share an answer directly.</p>
+  </header>
+
+  <form class="hub-sift" data-hub="howto" aria-label="Filter questions">
+    <label>Search questions and answers<input type="search" name="q" placeholder="Embrace, caern, paradox, load order, hunters…"></label>
+    <label>Topic
+      <select name="topic">
+        <option value="">All topics</option>
+<option value="Getting Started &amp; Mod Setup">Getting Started &amp; Mod Setup</option><option value="Kindred, Garou, Imbued &amp; Awakened Basics">Kindred, Garou, Imbued &amp; Awakened Basics</option><option value="Quests, Towns &amp; World Map">Quests, Towns &amp; World Map</option><option value="Awakened FAQ">Awakened FAQ</option><option value="Core FAQ">Core FAQ</option><option value="Garou FAQ">Garou FAQ</option><option value="Kindred FAQ">Kindred FAQ</option><option value="Kuei-jin FAQ">Kuei-jin FAQ</option><option value="Troubleshooting">Troubleshooting</option>      </select>
+    </label>
+    <label class="toggle"><input type="checkbox" name="hide-unreleased"> Hide unreleased</label>
+    <div class="hub-chips" role="group" aria-label="Filter by mod">
+      <button type="button" class="chip active" data-mod="">All mods</button>
+<button type="button" class="chip" data-mod="series" style="--accent: #a3182a">Start and help</button><button type="button" class="chip" data-mod="kindred" style="--accent: #b3182d">Kindred</button><button type="button" class="chip" data-mod="kote" style="--accent: #2f9a72">Kuei-jin</button><button type="button" class="chip" data-mod="garou" style="--accent: #5d9440">Garou</button><button type="button" class="chip" data-mod="awakened" style="--accent: #6670c8">Awakened</button><button type="button" class="chip" data-mod="core" style="--accent: #8f8577">Core</button>    </div>
+    <output class="hub-count">79 answers</output>
+  </form>
+
+  <section class="hub-list qa-list" aria-label="Questions and answers">
+    <article class="qa-item" id="how-do-i-install-and-order-the-rim-by-night-modsmods-seriestags-install-load-order-harmony-core-setuprelated-seriesinstall-serieschoosing-your-mods1-subscribe-to-harmony-the-rim-by-night-core-and-whichever-supernatural-mods-you-want2-put-harmony-at-the-top-of-your-mod-list-above-core-then-the-rim-by-night-core-then-the-standalone-mods-kindred-garou-imbued-awakened3-load-the-add-ons-below-the-mod-they-belong-to-fera-after-garou-kindred-of-the-east-after-kindred4-no-rimworld-dlc-is-required-every-mod-works-on-base-rimworld-and-adds-extra-interactions-when-royalty-ideology-biotech-anomaly-or-odyssey-are-present-can-i-add-these-mods-to-an-existing-savemods-seriestags-mid-save-existing-save-compatibility-removerelated-seriesinstall-seriestroubleshootingyes-all-rim-by-night-mods-are-built-to-be-safe-to-add-mid-save-factions-hidden-homes-and-supernatural-events-will-weave-into-the-running-world-removing-a-mod-mid-save-is-not-recommended-without-using-the-mods-removal-utility-in-mod-settings-first-how-do-i-make-a-starting-colonist-supernaturalmods-core-kindred-garou-imbued-awakened-kotetags-kuei-jin-character-creation-starting-colonist-scenario-clan-tribe-creed-pathrelated-kindredgetting-started-garougetting-started-imbuedgetting-started-awakenedgetting-started-kotegetting-started1-pick-one-of-the-mods-starting-scenarios-on-the-choose-scenario-screen--or-add-the-mods-starting-kind-scenario-part-to-any-custom-scenario2-on-the-pawn-selection-screen-click-the-configure--supernatural-setup-button-to-pick-which-colonists-start-as-kindred-garou-imbued-awakened-or-kuei-jin-and-choose-their-clan-tribe-creed-path-or-dharma3-in-an-already-running-colony-you-can-also-recruit-embrace-awaken-or-trigger-imbuing-naturally-through-gameplay-events-how-do-i-disable-a-specific-event-or-raid-i-dont-wantmods-core-kindred-garou-imbued-awakenedtags-settings-disable-event-raid-hunters-frequencyrelated-corereference-settings-seriestroubleshooting"
+      style="--accent: #a3182a; --pale: #e58a8a"
+      data-mod="series"
+      data-topic="Getting Started &amp; Mod Setup"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I install and order The Rim by Night mods?
+mods: series
+tags: install, load order, harmony, core, setup
+related: series/Install, series/Choosing-Your-Mods
+
+1. Subscribe to **Harmony**, **The Rim by Night: Core**, and whichever supernatural mods you want.
+2. Put **Harmony** at the top of your mod list (above Core), then **The Rim by Night: Core**, then the standalone mods (**Kindred**, **Garou**, **Imbued**, **Awakened**).
+3. Load the add-ons below the mod they belong to: **Fera** after Garou, **Kindred of the East** after Kindred.
+4. No RimWorld DLC is required. Every mod works on base RimWorld and adds extra interactions when Royalty, Ideology, Biotech, Anomaly or Odyssey are present.
+
+## Can I add these mods to an existing save?
+mods: series
+tags: mid-save, existing save, compatibility, remove
+related: series/Install, series/Troubleshooting
+
+Yes. All Rim by Night mods are built to be safe to add mid-save. Factions, hidden homes, and supernatural events will weave into the running world. Removing a mod mid-save is not recommended without using the mod&#39;s removal utility in Mod Settings first.
+
+## How do I make a starting colonist supernatural?
+mods: core, kindred, garou, imbued, awakened, kote
+tags: kuei-jin, character creation, starting colonist, scenario, clan, tribe, creed, path
+related: kindred/Getting-Started, garou/Getting-Started, imbued/Getting-Started, awakened/Getting-Started, kote/getting-started
+
+1. Pick one of the mod&#39;s starting scenarios on the **Choose Scenario** screen — or add the mod&#39;s starting-kind scenario part to any custom scenario.
+2. On the pawn selection screen, click the **Configure** / supernatural setup button to pick which colonists start as Kindred, Garou, Imbued, Awakened or Kuei-jin and choose their clan, tribe, creed, path or Dharma.
+3. In an already running colony, you can also recruit, Embrace, Awaken, or trigger Imbuing naturally through gameplay events.
+
+## How do I disable a specific event or raid I don&#39;t want?
+mods: core, kindred, garou, imbued, awakened
+tags: settings, disable event, raid, hunters, frequency
+related: core/Reference-Settings, series/Troubleshooting<a class="anchor" href="#how-do-i-install-and-order-the-rim-by-night-modsmods-seriestags-install-load-order-harmony-core-setuprelated-seriesinstall-serieschoosing-your-mods1-subscribe-to-harmony-the-rim-by-night-core-and-whichever-supernatural-mods-you-want2-put-harmony-at-the-top-of-your-mod-list-above-core-then-the-rim-by-night-core-then-the-standalone-mods-kindred-garou-imbued-awakened3-load-the-add-ons-below-the-mod-they-belong-to-fera-after-garou-kindred-of-the-east-after-kindred4-no-rimworld-dlc-is-required-every-mod-works-on-base-rimworld-and-adds-extra-interactions-when-royalty-ideology-biotech-anomaly-or-odyssey-are-present-can-i-add-these-mods-to-an-existing-savemods-seriestags-mid-save-existing-save-compatibility-removerelated-seriesinstall-seriestroubleshootingyes-all-rim-by-night-mods-are-built-to-be-safe-to-add-mid-save-factions-hidden-homes-and-supernatural-events-will-weave-into-the-running-world-removing-a-mod-mid-save-is-not-recommended-without-using-the-mods-removal-utility-in-mod-settings-first-how-do-i-make-a-starting-colonist-supernaturalmods-core-kindred-garou-imbued-awakened-kotetags-kuei-jin-character-creation-starting-colonist-scenario-clan-tribe-creed-pathrelated-kindredgetting-started-garougetting-started-imbuedgetting-started-awakenedgetting-started-kotegetting-started1-pick-one-of-the-mods-starting-scenarios-on-the-choose-scenario-screen--or-add-the-mods-starting-kind-scenario-part-to-any-custom-scenario2-on-the-pawn-selection-screen-click-the-configure--supernatural-setup-button-to-pick-which-colonists-start-as-kindred-garou-imbued-awakened-or-kuei-jin-and-choose-their-clan-tribe-creed-path-or-dharma3-in-an-already-running-colony-you-can-also-recruit-embrace-awaken-or-trigger-imbuing-naturally-through-gameplay-events-how-do-i-disable-a-specific-event-or-raid-i-dont-wantmods-core-kindred-garou-imbued-awakenedtags-settings-disable-event-raid-hunters-frequencyrelated-corereference-settings-seriestroubleshooting" aria-label="Link to How do I install and order The Rim by Night mods?
+mods: series
+tags: install, load order, harmony, core, setup
+related: series/Install, series/Choosing-Your-Mods
+
+1. Subscribe to **Harmony**, **The Rim by Night: Core**, and whichever supernatural mods you want.
+2. Put **Harmony** at the top of your mod list (above Core), then **The Rim by Night: Core**, then the standalone mods (**Kindred**, **Garou**, **Imbued**, **Awakened**).
+3. Load the add-ons below the mod they belong to: **Fera** after Garou, **Kindred of the East** after Kindred.
+4. No RimWorld DLC is required. Every mod works on base RimWorld and adds extra interactions when Royalty, Ideology, Biotech, Anomaly or Odyssey are present.
+
+## Can I add these mods to an existing save?
+mods: series
+tags: mid-save, existing save, compatibility, remove
+related: series/Install, series/Troubleshooting
+
+Yes. All Rim by Night mods are built to be safe to add mid-save. Factions, hidden homes, and supernatural events will weave into the running world. Removing a mod mid-save is not recommended without using the mod&#39;s removal utility in Mod Settings first.
+
+## How do I make a starting colonist supernatural?
+mods: core, kindred, garou, imbued, awakened, kote
+tags: kuei-jin, character creation, starting colonist, scenario, clan, tribe, creed, path
+related: kindred/Getting-Started, garou/Getting-Started, imbued/Getting-Started, awakened/Getting-Started, kote/getting-started
+
+1. Pick one of the mod&#39;s starting scenarios on the **Choose Scenario** screen — or add the mod&#39;s starting-kind scenario part to any custom scenario.
+2. On the pawn selection screen, click the **Configure** / supernatural setup button to pick which colonists start as Kindred, Garou, Imbued, Awakened or Kuei-jin and choose their clan, tribe, creed, path or Dharma.
+3. In an already running colony, you can also recruit, Embrace, Awaken, or trigger Imbuing naturally through gameplay events.
+
+## How do I disable a specific event or raid I don&#39;t want?
+mods: core, kindred, garou, imbued, awakened
+tags: settings, disable event, raid, hunters, frequency
+related: core/Reference-Settings, series/Troubleshooting">#</a></h2>
+        <div class="meta-line">
+          <span>Getting Started &amp; Mod Setup</span>
+          <span class="meta-mod">Start and help</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Open <strong>Options → Mod Settings → The Rim by Night</strong> and select the mod whose event you want to change. Under the <strong>Event chances</strong> section, every major incident and request has its own toggle or chance slider so you can turn it down or switch it off completely without affecting the rest of the mod.</p>
+</div>
+    </article>
+    <article class="qa-item" id="how-do-i-keep-a-vampire-fed-without-breaking-the-masquerademods-kindredtags-feeding-blood-vitae-masquerade-vessels-prisonersrelated-kindredfeeding-kindredmasquerade-and-hunters-kindredembrace-bonds-and-ghouls1-keep-willing-vessels-or-prisoners-assign-prisoners-to-keep-as-vessel-or-blood-farm-in-the-prisoner-tab-or-feed-from-ghouls-and-consenting-colonists-indoors2-avoid-witnesses-never-feed-in-front-of-visitors-traders-or-unbonded-mortals-outside-the-colony--witnesses-raise-masquerade-heat-and-draw-hunters3-never-drain-a-mortal-dry-taking-too-much-blood-kills-the-vessel-risks-humanity-loss-and-triggers-frenzy-checks-when-hungry-how-do-i-embrace-a-mortal-or-create-a-ghoulmods-kindredtags-embrace-sire-ghoul-blood-bond-vitaerelated-kindredembrace-bonds-and-ghouls-kindredclans1-to-create-a-ghoul-give-a-mortal-vampire-blood-vitae-via-the-vampires-right-click-menu-or-medicalsocial-option-ghouls-age-slowly-heal-faster-gain-basic-physical-resilience-and-become-blood-bound-after-three-drinks2-to-embrace-drain-a-mortal-and-feed-them-your-vampires-vitae-using-the-embrace-action-the-new-fledgling-inherits-the-sires-clan-starts-one-generation-higher-and-must-be-taught-disciplines-and-humanity-control-how-do-i-shift-forms-and-manage-rage-as-a-garoumods-garou-feratags-shifting-crinos-forms-rage-frenzy-deliriumrelated-garouforms-and-shifting-garoufrenzy-and-the-litany-ferafera-shared1-use-the-form-gizmo-on-a-drafted-or-undrafted-garou-to-shift-between-homid-glabro-crinos-hispo-and-lupus-fera-have-their-own-breed-forms2-crinos-is-the-war-form-massive-combat-bonuses-and-regeneration-but-mortals-who-see-it-suffer-the-delirium-and-it-threatens-the-veil3-keep-rage-in-check-with-calming-rites-pack-mates-and-avoiding-needless-humiliation--high-rage-causes-frenzy-when-wounded-or-cornered-how-do-i-open-a-caern-and-enter-the-umbramods-garoutags-caern-umbra-spirits-rites-gnosis-gauntletrelated-garourites-and-the-caern-garouthe-umbra-and-spirits1-place-a-place-of-power-from-the-architect-menu-on-thin-gauntlet-ground-and-perform-the-cleansing-and-caern-building-rites2-a-caern-restores-gnosis-rapidly-to-nearby-garou-and-empowers-rites--guard-it-because-the-wyrm-actively-tries-to-destroy-it3-to-step-sideways-into-the-umbra-use-a-reflective-surface-or-thin-gauntlet-area-and-roll-gnosis-against-the-local-gauntlet-rating-how-do-i-investigate-a-case-and-find-a-monsters-lair-as-an-imbuedmods-imbuedtags-investigation-lair-clues-hunter-net-board-casesrelated-imbuedinvestigation-and-lairs-imbuedhunter-net-imbuedcaptured-monsters-and-the-board1-build-an-investigation-board-and-check-hunter-net-messages-for-leads-rumours-and-sightings2-work-cases-by-examining-clues-questioning-witnesses-or-studying-captured-monsters-to-narrow-down-the-lairs-location3-once-the-case-is-solved-the-lair-appears-on-the-world-map-so-your-cell-can-caravan-out-and-clear-it-how-do-i-cast-spells-without-triggering-paradox-as-an-awakened-magemods-awakenedtags-spellcasting-paradox-reach-sleepers-vulgar-arcanarelated-awakenedspellcasting-awakenedbeing-awakened-awakenedreference-spells1-keep-your-reach-within-your-free-reach-limit-determined-by-your-arcanum-dots-vs-the-spells-practice-every-extra-reach-adds-paradox-dice2-avoid-casting-obvious-magic-in-front-of-sleeper-witnesses--sleepers-add-heavy-paradox-penalties-and-cause-dissonance"
+      style="--accent: #a3182a; --pale: #e58a8a"
+      data-mod="series"
+      data-topic="Kindred, Garou, Imbued &amp; Awakened Basics"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I keep a vampire fed without breaking the Masquerade?
+mods: kindred
+tags: feeding, blood, vitae, masquerade, vessels, prisoners
+related: kindred/Feeding, kindred/Masquerade-and-Hunters, kindred/Embrace-Bonds-and-Ghouls
+
+1. **Keep willing vessels or prisoners**: Assign prisoners to **Keep as vessel** or **Blood farm** in the Prisoner tab, or feed from ghouls and consenting colonists indoors.
+2. **Avoid witnesses**: Never feed in front of visitors, traders, or unbonded mortals outside the colony — witnesses raise Masquerade heat and draw hunters.
+3. **Never drain a mortal dry**: Taking too much blood kills the vessel, risks Humanity loss, and triggers frenzy checks when hungry.
+
+## How do I Embrace a mortal or create a ghoul?
+mods: kindred
+tags: embrace, sire, ghoul, blood bond, vitae
+related: kindred/Embrace-Bonds-and-Ghouls, kindred/Clans
+
+1. **To create a ghoul**: Give a mortal vampire blood (vitae) via the vampire&#39;s right-click menu or medical/social option. Ghouls age slowly, heal faster, gain basic physical resilience, and become blood-bound after three drinks.
+2. **To Embrace**: Drain a mortal and feed them your vampire&#39;s vitae using the Embrace action. The new fledgling inherits the sire&#39;s clan, starts one generation higher, and must be taught Disciplines and Humanity control.
+
+## How do I shift forms and manage Rage as a Garou?
+mods: garou, fera
+tags: shifting, crinos, forms, rage, frenzy, delirium
+related: garou/Forms-and-Shifting, garou/Frenzy-and-the-Litany, fera/Fera-Shared
+
+1. Use the **Form** gizmo on a drafted or undrafted Garou to shift between **Homid**, **Glabro**, **Crinos**, **Hispo**, and **Lupus** (Fera have their own breed forms).
+2. **Crinos** is the war form: massive combat bonuses and regeneration, but mortals who see it suffer the **Delirium** and it threatens the Veil.
+3. Keep Rage in check with calming rites, pack mates, and avoiding needless humiliation — high Rage causes frenzy when wounded or cornered.
+
+## How do I open a Caern and enter the Umbra?
+mods: garou
+tags: caern, umbra, spirits, rites, gnosis, gauntlet
+related: garou/Rites-and-the-Caern, garou/The-Umbra-and-Spirits
+
+1. Place a **Place of Power** (from the Architect menu) on thin-Gauntlet ground and perform the cleansing and Caern-building rites.
+2. A **Caern** restores Gnosis rapidly to nearby Garou and empowers rites — guard it, because the Wyrm actively tries to destroy it.
+3. To step sideways into the **Umbra**, use a reflective surface or thin Gauntlet area and roll Gnosis against the local Gauntlet rating.
+
+## How do I investigate a case and find a monster&#39;s lair as an Imbued?
+mods: imbued
+tags: investigation, lair, clues, hunter-net, board, cases
+related: imbued/Investigation-and-Lairs, imbued/Hunter-Net, imbued/Captured-Monsters-and-the-Board
+
+1. Build an **Investigation Board** and check **Hunter-Net** messages for leads, rumours, and sightings.
+2. Work cases by examining clues, questioning witnesses, or studying captured monsters to narrow down the lair&#39;s location.
+3. Once the case is solved, the lair appears on the world map so your cell can caravan out and clear it.
+
+## How do I cast spells without triggering Paradox as an Awakened mage?
+mods: awakened
+tags: spellcasting, paradox, reach, sleepers, vulgar, arcana
+related: awakened/Spellcasting, awakened/Being-Awakened, awakened/Reference-Spells
+
+1. Keep your **Reach** within your free Reach limit (determined by your Arcanum dots vs. the spell&#39;s Practice). Every extra Reach adds Paradox dice.
+2. Avoid casting obvious magic in front of **Sleeper witnesses** — Sleepers add heavy Paradox penalties and cause Dissonance.<a class="anchor" href="#how-do-i-keep-a-vampire-fed-without-breaking-the-masquerademods-kindredtags-feeding-blood-vitae-masquerade-vessels-prisonersrelated-kindredfeeding-kindredmasquerade-and-hunters-kindredembrace-bonds-and-ghouls1-keep-willing-vessels-or-prisoners-assign-prisoners-to-keep-as-vessel-or-blood-farm-in-the-prisoner-tab-or-feed-from-ghouls-and-consenting-colonists-indoors2-avoid-witnesses-never-feed-in-front-of-visitors-traders-or-unbonded-mortals-outside-the-colony--witnesses-raise-masquerade-heat-and-draw-hunters3-never-drain-a-mortal-dry-taking-too-much-blood-kills-the-vessel-risks-humanity-loss-and-triggers-frenzy-checks-when-hungry-how-do-i-embrace-a-mortal-or-create-a-ghoulmods-kindredtags-embrace-sire-ghoul-blood-bond-vitaerelated-kindredembrace-bonds-and-ghouls-kindredclans1-to-create-a-ghoul-give-a-mortal-vampire-blood-vitae-via-the-vampires-right-click-menu-or-medicalsocial-option-ghouls-age-slowly-heal-faster-gain-basic-physical-resilience-and-become-blood-bound-after-three-drinks2-to-embrace-drain-a-mortal-and-feed-them-your-vampires-vitae-using-the-embrace-action-the-new-fledgling-inherits-the-sires-clan-starts-one-generation-higher-and-must-be-taught-disciplines-and-humanity-control-how-do-i-shift-forms-and-manage-rage-as-a-garoumods-garou-feratags-shifting-crinos-forms-rage-frenzy-deliriumrelated-garouforms-and-shifting-garoufrenzy-and-the-litany-ferafera-shared1-use-the-form-gizmo-on-a-drafted-or-undrafted-garou-to-shift-between-homid-glabro-crinos-hispo-and-lupus-fera-have-their-own-breed-forms2-crinos-is-the-war-form-massive-combat-bonuses-and-regeneration-but-mortals-who-see-it-suffer-the-delirium-and-it-threatens-the-veil3-keep-rage-in-check-with-calming-rites-pack-mates-and-avoiding-needless-humiliation--high-rage-causes-frenzy-when-wounded-or-cornered-how-do-i-open-a-caern-and-enter-the-umbramods-garoutags-caern-umbra-spirits-rites-gnosis-gauntletrelated-garourites-and-the-caern-garouthe-umbra-and-spirits1-place-a-place-of-power-from-the-architect-menu-on-thin-gauntlet-ground-and-perform-the-cleansing-and-caern-building-rites2-a-caern-restores-gnosis-rapidly-to-nearby-garou-and-empowers-rites--guard-it-because-the-wyrm-actively-tries-to-destroy-it3-to-step-sideways-into-the-umbra-use-a-reflective-surface-or-thin-gauntlet-area-and-roll-gnosis-against-the-local-gauntlet-rating-how-do-i-investigate-a-case-and-find-a-monsters-lair-as-an-imbuedmods-imbuedtags-investigation-lair-clues-hunter-net-board-casesrelated-imbuedinvestigation-and-lairs-imbuedhunter-net-imbuedcaptured-monsters-and-the-board1-build-an-investigation-board-and-check-hunter-net-messages-for-leads-rumours-and-sightings2-work-cases-by-examining-clues-questioning-witnesses-or-studying-captured-monsters-to-narrow-down-the-lairs-location3-once-the-case-is-solved-the-lair-appears-on-the-world-map-so-your-cell-can-caravan-out-and-clear-it-how-do-i-cast-spells-without-triggering-paradox-as-an-awakened-magemods-awakenedtags-spellcasting-paradox-reach-sleepers-vulgar-arcanarelated-awakenedspellcasting-awakenedbeing-awakened-awakenedreference-spells1-keep-your-reach-within-your-free-reach-limit-determined-by-your-arcanum-dots-vs-the-spells-practice-every-extra-reach-adds-paradox-dice2-avoid-casting-obvious-magic-in-front-of-sleeper-witnesses--sleepers-add-heavy-paradox-penalties-and-cause-dissonance" aria-label="Link to How do I keep a vampire fed without breaking the Masquerade?
+mods: kindred
+tags: feeding, blood, vitae, masquerade, vessels, prisoners
+related: kindred/Feeding, kindred/Masquerade-and-Hunters, kindred/Embrace-Bonds-and-Ghouls
+
+1. **Keep willing vessels or prisoners**: Assign prisoners to **Keep as vessel** or **Blood farm** in the Prisoner tab, or feed from ghouls and consenting colonists indoors.
+2. **Avoid witnesses**: Never feed in front of visitors, traders, or unbonded mortals outside the colony — witnesses raise Masquerade heat and draw hunters.
+3. **Never drain a mortal dry**: Taking too much blood kills the vessel, risks Humanity loss, and triggers frenzy checks when hungry.
+
+## How do I Embrace a mortal or create a ghoul?
+mods: kindred
+tags: embrace, sire, ghoul, blood bond, vitae
+related: kindred/Embrace-Bonds-and-Ghouls, kindred/Clans
+
+1. **To create a ghoul**: Give a mortal vampire blood (vitae) via the vampire&#39;s right-click menu or medical/social option. Ghouls age slowly, heal faster, gain basic physical resilience, and become blood-bound after three drinks.
+2. **To Embrace**: Drain a mortal and feed them your vampire&#39;s vitae using the Embrace action. The new fledgling inherits the sire&#39;s clan, starts one generation higher, and must be taught Disciplines and Humanity control.
+
+## How do I shift forms and manage Rage as a Garou?
+mods: garou, fera
+tags: shifting, crinos, forms, rage, frenzy, delirium
+related: garou/Forms-and-Shifting, garou/Frenzy-and-the-Litany, fera/Fera-Shared
+
+1. Use the **Form** gizmo on a drafted or undrafted Garou to shift between **Homid**, **Glabro**, **Crinos**, **Hispo**, and **Lupus** (Fera have their own breed forms).
+2. **Crinos** is the war form: massive combat bonuses and regeneration, but mortals who see it suffer the **Delirium** and it threatens the Veil.
+3. Keep Rage in check with calming rites, pack mates, and avoiding needless humiliation — high Rage causes frenzy when wounded or cornered.
+
+## How do I open a Caern and enter the Umbra?
+mods: garou
+tags: caern, umbra, spirits, rites, gnosis, gauntlet
+related: garou/Rites-and-the-Caern, garou/The-Umbra-and-Spirits
+
+1. Place a **Place of Power** (from the Architect menu) on thin-Gauntlet ground and perform the cleansing and Caern-building rites.
+2. A **Caern** restores Gnosis rapidly to nearby Garou and empowers rites — guard it, because the Wyrm actively tries to destroy it.
+3. To step sideways into the **Umbra**, use a reflective surface or thin Gauntlet area and roll Gnosis against the local Gauntlet rating.
+
+## How do I investigate a case and find a monster&#39;s lair as an Imbued?
+mods: imbued
+tags: investigation, lair, clues, hunter-net, board, cases
+related: imbued/Investigation-and-Lairs, imbued/Hunter-Net, imbued/Captured-Monsters-and-the-Board
+
+1. Build an **Investigation Board** and check **Hunter-Net** messages for leads, rumours, and sightings.
+2. Work cases by examining clues, questioning witnesses, or studying captured monsters to narrow down the lair&#39;s location.
+3. Once the case is solved, the lair appears on the world map so your cell can caravan out and clear it.
+
+## How do I cast spells without triggering Paradox as an Awakened mage?
+mods: awakened
+tags: spellcasting, paradox, reach, sleepers, vulgar, arcana
+related: awakened/Spellcasting, awakened/Being-Awakened, awakened/Reference-Spells
+
+1. Keep your **Reach** within your free Reach limit (determined by your Arcanum dots vs. the spell&#39;s Practice). Every extra Reach adds Paradox dice.
+2. Avoid casting obvious magic in front of **Sleeper witnesses** — Sleepers add heavy Paradox penalties and cause Dissonance.">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred, Garou, Imbued &amp; Awakened Basics</span>
+          <span class="meta-mod">Start and help</span>
+        </div>
+      </header>
+      <div class="qa-body"><ol start="3">
+<li>Spend <strong>Mana</strong> to mitigate Paradox rolls when pushing a spell beyond safe limits, or cast as a <strong>Rote</strong> using its rote skills.</li>
+</ol>
+</div>
+    </article>
+    <article class="qa-item" id="how-do-i-get-missions-from-a-court-sept-cell-or-consiliummods-core-kindred-garou-imbued-awakenedtags-missions-quests-court-sept-caravan-standingrelated-corefactions-and-people-coretowns-kindredsects-and-courts1-open-the-world-or-factions-tab-or-visit-a-supernatural-factions-town-with-a-caravan-to-view-their-court-sept-cell-or-consilium-window2-missions-offered-there-do-not-come-from-the-vanilla-storyteller--you-accept-them-directly-from-the-faction-window-and-they-appear-in-your-quests-tab3-check-the-quests--missions-hubquests-to-see-what-each-mission-requires-caravan-prisoner-combat-hosting-guests-or-orbital-travel-before-accepting-how-do-i-handle-quests-that-ask-for-a-prisoner-or-vesselmods-core-kindred-imbuedtags-quests-prisoner-vessel-caravan-deliverrelated-coretowns-kindredreference-missions1-capture-a-living-mortal-or-monster-for-imbued-specimen-missions-and-keep-them-in-a-prison-cell-until-healed-enough-to-travel2-form-a-caravan-to-the-target-settlement-and-include-the-prisoner-in-the-caravan-roster3-once-the-caravan-arrives-at-the-settlement-open-the-settlements-court--faction-window-to-hand-the-prisoner-over-and-complete-the-mission-how-do-i-defend-against-or-deal-with-hunters-and-nemesesmods-core-kindred-garou-awakenedtags-hunters-masquerade-veil-nemesis-cover-up-witnessesrelated-coreprices-on-heads-kindredmasquerade-and-hunters-garouthe-veil-and-septs1-prevent-leaks-keep-supernatural-feeding-shifting-and-obvious-magic-out-of-sight-of-outside-visitors-and-traders2-use-cover-ups-and-envoys-when-a-breach-or-crime-happens-check-your-factionworld-tools-to-pay-debts-silence-witnesses-or-send-an-envoy-before-a-price-is-put-on-your-head"
+      style="--accent: #a3182a; --pale: #e58a8a"
+      data-mod="series"
+      data-topic="Quests, Towns &amp; World Map"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I get missions from a court, sept, cell, or consilium?
+mods: core, kindred, garou, imbued, awakened
+tags: missions, quests, court, sept, caravan, standing
+related: core/Factions-and-People, core/Towns, kindred/Sects-and-Courts
+
+1. Open the **World** or **Factions** tab (or visit a supernatural faction&#39;s town with a caravan) to view their court, sept, cell, or consilium window.
+2. Missions offered there do not come from the vanilla storyteller — you accept them directly from the faction window, and they appear in your **Quests** tab.
+3. Check the [Quests &amp; Missions hub](../quests/) to see what each mission requires (caravan, prisoner, combat, hosting guests, or orbital travel) before accepting.
+
+## How do I handle quests that ask for a prisoner or vessel?
+mods: core, kindred, imbued
+tags: quests, prisoner, vessel, caravan, deliver
+related: core/Towns, kindred/Reference-Missions
+
+1. Capture a living mortal (or monster, for Imbued specimen missions) and keep them in a prison cell until healed enough to travel.
+2. Form a caravan to the target settlement and include the prisoner in the caravan roster.
+3. Once the caravan arrives at the settlement, open the settlement&#39;s **court / faction window** to hand the prisoner over and complete the mission.
+
+## How do I defend against or deal with hunters and Nemeses?
+mods: core, kindred, garou, awakened
+tags: hunters, masquerade, veil, nemesis, cover-up, witnesses
+related: core/Prices-on-Heads, kindred/Masquerade-and-Hunters, garou/The-Veil-and-Septs
+
+1. **Prevent leaks**: Keep supernatural feeding, shifting, and obvious magic out of sight of outside visitors and traders.
+2. **Use cover-ups and envoys**: When a breach or crime happens, check your faction/world tools to pay debts, silence witnesses, or send an envoy before a price is put on your head.<a class="anchor" href="#how-do-i-get-missions-from-a-court-sept-cell-or-consiliummods-core-kindred-garou-imbued-awakenedtags-missions-quests-court-sept-caravan-standingrelated-corefactions-and-people-coretowns-kindredsects-and-courts1-open-the-world-or-factions-tab-or-visit-a-supernatural-factions-town-with-a-caravan-to-view-their-court-sept-cell-or-consilium-window2-missions-offered-there-do-not-come-from-the-vanilla-storyteller--you-accept-them-directly-from-the-faction-window-and-they-appear-in-your-quests-tab3-check-the-quests--missions-hubquests-to-see-what-each-mission-requires-caravan-prisoner-combat-hosting-guests-or-orbital-travel-before-accepting-how-do-i-handle-quests-that-ask-for-a-prisoner-or-vesselmods-core-kindred-imbuedtags-quests-prisoner-vessel-caravan-deliverrelated-coretowns-kindredreference-missions1-capture-a-living-mortal-or-monster-for-imbued-specimen-missions-and-keep-them-in-a-prison-cell-until-healed-enough-to-travel2-form-a-caravan-to-the-target-settlement-and-include-the-prisoner-in-the-caravan-roster3-once-the-caravan-arrives-at-the-settlement-open-the-settlements-court--faction-window-to-hand-the-prisoner-over-and-complete-the-mission-how-do-i-defend-against-or-deal-with-hunters-and-nemesesmods-core-kindred-garou-awakenedtags-hunters-masquerade-veil-nemesis-cover-up-witnessesrelated-coreprices-on-heads-kindredmasquerade-and-hunters-garouthe-veil-and-septs1-prevent-leaks-keep-supernatural-feeding-shifting-and-obvious-magic-out-of-sight-of-outside-visitors-and-traders2-use-cover-ups-and-envoys-when-a-breach-or-crime-happens-check-your-factionworld-tools-to-pay-debts-silence-witnesses-or-send-an-envoy-before-a-price-is-put-on-your-head" aria-label="Link to How do I get missions from a court, sept, cell, or consilium?
+mods: core, kindred, garou, imbued, awakened
+tags: missions, quests, court, sept, caravan, standing
+related: core/Factions-and-People, core/Towns, kindred/Sects-and-Courts
+
+1. Open the **World** or **Factions** tab (or visit a supernatural faction&#39;s town with a caravan) to view their court, sept, cell, or consilium window.
+2. Missions offered there do not come from the vanilla storyteller — you accept them directly from the faction window, and they appear in your **Quests** tab.
+3. Check the [Quests &amp; Missions hub](../quests/) to see what each mission requires (caravan, prisoner, combat, hosting guests, or orbital travel) before accepting.
+
+## How do I handle quests that ask for a prisoner or vessel?
+mods: core, kindred, imbued
+tags: quests, prisoner, vessel, caravan, deliver
+related: core/Towns, kindred/Reference-Missions
+
+1. Capture a living mortal (or monster, for Imbued specimen missions) and keep them in a prison cell until healed enough to travel.
+2. Form a caravan to the target settlement and include the prisoner in the caravan roster.
+3. Once the caravan arrives at the settlement, open the settlement&#39;s **court / faction window** to hand the prisoner over and complete the mission.
+
+## How do I defend against or deal with hunters and Nemeses?
+mods: core, kindred, garou, awakened
+tags: hunters, masquerade, veil, nemesis, cover-up, witnesses
+related: core/Prices-on-Heads, kindred/Masquerade-and-Hunters, garou/The-Veil-and-Septs
+
+1. **Prevent leaks**: Keep supernatural feeding, shifting, and obvious magic out of sight of outside visitors and traders.
+2. **Use cover-ups and envoys**: When a breach or crime happens, check your faction/world tools to pay debts, silence witnesses, or send an envoy before a price is put on your head.">#</a></h2>
+        <div class="meta-line">
+          <span>Quests, Towns &amp; World Map</span>
+          <span class="meta-mod">Start and help</span>
+        </div>
+      </header>
+      <div class="qa-body"><ol start="3">
+<li><strong>Prepare for hunter weapons</strong>: Hunters bring stakes, silver, cold iron, and coordinated teams — check the <a href="../bestiary/">Bestiary</a> for enemy combat power and gear.</li>
+</ol>
+</div>
+    </article>
+    <article class="qa-item" id="awakened-is-it-safe-on-my-main-save"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Is it safe on my main save?<a class="anchor" href="#awakened-is-it-safe-on-my-main-save" aria-label="Link to Is it safe on my main save?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, though one person tests it, so keep a backup of any save you add it to. To take it out again, use "Remove Awakened from this game" in the mod settings first.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="awakened-can-i-add-it-to-a-running-game"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I add it to a running game?<a class="anchor" href="#awakened-can-i-add-it-to-a-running-game" aria-label="Link to Can I add it to a running game?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Colonists start rolling for the Awakening from then on.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="awakened-how-do-i-take-it-out"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I take it out?<a class="anchor" href="#awakened-how-do-i-take-it-out" aria-label="Link to How do I take it out?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Use "Remove Awakened from this game" in the mod settings, save, then disable the mod.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="awakened-do-i-need-the-other-rim-by-night-mods"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Do I need the other Rim by Night mods?<a class="anchor" href="#awakened-do-i-need-the-other-rim-by-night-mods" aria-label="Link to Do I need the other Rim by Night mods?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Only Core. Kindred, Garou and Imbued add the other kinds.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="awakened-can-a-vampire-or-a-werewolf-learn-hedge-magic"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can a vampire or a werewolf learn hedge magic?<a class="anchor" href="#awakened-can-a-vampire-or-a-werewolf-learn-hedge-magic" aria-label="Link to Can a vampire or a werewolf learn hedge magic?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>A vampire never. Garou and Fera only with "Shapeshifters can learn hedge magic" turned on.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="awakened-why-did-my-hedge-spell-fail-in-front-of-a-visitor"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why did my hedge spell fail in front of a visitor?<a class="anchor" href="#awakened-why-did-my-hedge-spell-fail-in-front-of-a-visitor" aria-label="Link to Why did my hedge spell fail in front of a visitor?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>An obvious hedge spell cast where a Sleeper can see always fails with no successes, though it doesn't trigger a botch's backlash. Enemies don't count as witnesses.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="awakened-do-i-need-to-know-the-tabletop-game"
+      style="--accent: #6670c8; --pale: #a9b1f3"
+      data-mod="awakened"
+      data-topic="Awakened FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Do I need to know the tabletop game?<a class="anchor" href="#awakened-do-i-need-to-know-the-tabletop-game" aria-label="Link to Do I need to know the tabletop game?">#</a></h2>
+        <div class="meta-line">
+          <span>Awakened FAQ</span>
+          <span class="meta-mod">Awakened</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>No. The grimoire explains the rules in game.</p></div>
+      <footer class="qa-foot">
+        <a href="../awakened/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Awakened)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-claim-more-land"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I claim more land?<a class="anchor" href="#core-how-do-i-claim-more-land" aria-label="Link to How do I claim more land?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Every place the colony holds claims the ground around it. Found an outpost from a caravan on an empty tile, settle another map, or beat a town's defenders and choose Keep the town. See Land.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-claim-more-land">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-see-whose-land-is-whose"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I see whose land is whose?<a class="anchor" href="#core-how-do-i-see-whose-land-is-whose" aria-label="Link to How do I see whose land is whose?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Use the land toggle in the bottom right of the world view. Political mode colours each faction's land, Diplomatic colours it by how they feel about you, and Domains shows the supernatural domains you know of. See Land.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-see-whose-land-is-whose">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-what-are-the-things-on-the-world-map"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>What are the things on the world map?<a class="anchor" href="#core-what-are-the-things-on-the-world-map" aria-label="Link to What are the things on the world map?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>War bands, siege lines, battlefields, camps, old campsites, outposts, dueling fields, hidden camps and a few more. The table in War bands, sieges and the road says what each one is.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#what-are-the-things-on-the-world-map">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-do-guards-stop-my-caravan-and-ask-for-silver"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why do guards stop my caravan and ask for silver?<a class="anchor" href="#core-why-do-guards-stop-my-caravan-and-ask-for-silver" aria-label="Link to Why do guards stop my caravan and ask for silver?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>You crossed into a faction's land without a safe-conduct. Pay, talk your way past, or push through for a goodwill loss. Buy a safe-conduct from the comms console or at one of their towns to stop it. See Land.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-do-guards-stop-my-caravan-and-ask-for-silver">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-was-i-fined-for-flying-over-someone"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why was I fined for flying over someone?<a class="anchor" href="#core-why-was-i-fined-for-flying-over-someone" aria-label="Link to Why was I fined for flying over someone?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Shuttles, pods and gravships crossing a faction's sky without a safe-conduct get billed. A safe-conduct for their land stops it. See Land.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-was-i-fined-for-flying-over-someone">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-does-one-faction-keep-raiding-me"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why does one faction keep raiding me?<a class="anchor" href="#core-why-does-one-faction-keep-raiding-me" aria-label="Link to Why does one faction keep raiding me?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>If your colony stands on their land, they raid to take it back, on top of the storyteller's raids. Their land shows on the map overlay. A hostile faction with a supernatural home hidden in it also sends strange raids at night. See Land.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-does-one-faction-keep-raiding-me">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-keep-raids-out-of-orbit"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I keep raids out of orbit?<a class="anchor" href="#core-how-do-i-keep-raids-out-of-orbit" aria-label="Link to How do I keep raids out of orbit?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Turn off Life in orbit in this game on the World page of The Rim by Night's settings. Nobody from these mods comes up uninvited after that. See Life in orbit.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-keep-raids-out-of-orbit">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-where-did-my-kidnapped-colonist-go"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Where did my kidnapped colonist go?<a class="anchor" href="#core-where-did-my-kidnapped-colonist-go" aria-label="Link to Where did my kidnapped colonist go?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>They're held in the kidnappers' nearest town or place. Go there, select one of your people and right-click the prisoner to release them. See Factions, leaders and people.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#where-did-my-kidnapped-colonist-go">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-find-out-who-leads-a-faction"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I find out who leads a faction?<a class="anchor" href="#core-how-do-i-find-out-who-leads-a-faction" aria-label="Link to How do I find out who leads a faction?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Raise your intel on them: question one of their people taken prisoner, visit one of their towns, or leave an agent there. See Intel.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-find-out-who-leads-a-faction">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-make-a-faction-like-the-colony"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I make a faction like the colony?<a class="anchor" href="#core-how-do-i-make-a-faction-like-the-colony" aria-label="Link to How do I make a faction like the colony?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Work on its people from the People page: write, give silver, invite them over, marry into their house. A council at the council table can send a faction word of friendship, and a parley that ends a war earns both sides' thanks. See Factions, leaders and people.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-make-a-faction-like-the-colony">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-what-is-standing-and-how-is-it-different-from-goodwill"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>What is standing, and how is it different from goodwill?<a class="anchor" href="#core-what-is-standing-and-how-is-it-different-from-goodwill" aria-label="Link to What is standing, and how is it different from goodwill?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Goodwill is what a whole faction thinks of the colony. Standing is what one person thinks of its leader, from -100 to 100. Standing drifts toward their faction's goodwill over time. See Factions, leaders and people.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#what-is-standing-and-how-is-it-different-from-goodwill">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-take-over-a-town"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I take over a town?<a class="anchor" href="#core-how-do-i-take-over-a-town" aria-label="Link to How do I take over a town?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Beat everyone who fights for it, below ground included. A letter then asks whether to keep it or burn it. A kept town pays tribute, and its old faction wants it back. Agents and town states can make it easier: an open gate, hungry stores or rioting streets mean fewer defenders. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-take-over-a-town">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-get-goods-without-leaving-home"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I get goods without leaving home?<a class="anchor" href="#core-how-do-i-get-goods-without-leaving-home" aria-label="Link to How do I get goods without leaving home?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Outposts send home what they make: crops, steel, logs, silver and each mod's own goods. Held towns pay tribute. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-get-goods-without-leaving-home">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-did-my-outpost-stop-sending-deliveries"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why did my outpost stop sending deliveries?<a class="anchor" href="#core-why-did-my-outpost-stop-sending-deliveries" aria-label="Link to Why did my outpost stop sending deliveries?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Its holder is keeping them. A holder below 30 loyalty starts scheming. Hold an audience at the council table to win them back, or take the place off them with an oath ceremony. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-did-my-outpost-stop-sending-deliveries">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-what-is-the-council-table-for"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>What is the council table for?<a class="anchor" href="#core-what-is-the-council-table-for" aria-label="Link to What is the council table for?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>It's where the colony holds ceremonies: councils that declare war, make peace or pass laws, audiences, parleys between warring factions, oaths, and naming people to posts. Build it from Furniture. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#what-is-the-council-table-for">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-declare-war-or-make-peace"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I declare war or make peace?<a class="anchor" href="#core-how-do-i-declare-war-or-make-peace" aria-label="Link to How do I declare war or make peace?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Hold a council at the council table and pick the faction. Peace costs silver, more for a bigger faction or if they don't trust your word, and you only pay if they accept. The better the council, the likelier they do. You can offer each faction peace once every 15 days, and not while they have a reason for war against you. An envoy can…</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-declare-war-or-make-peace">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-hire-fighters"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I hire fighters?<a class="anchor" href="#core-how-do-i-hire-fighters" aria-label="Link to How do I hire fighters?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>From the People page, or with a caravan's Hire sellswords at a town whose faction likes you enough. Pay the second half when the contract ends. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-hire-fighters">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-is-someone-in-my-colony-a-spy"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Is someone in my colony a spy?<a class="anchor" href="#core-is-someone-in-my-colony-a-spy" aria-label="Link to Is someone in my colony a spy?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Maybe. A wanderer or refugee who joins can have been sent by another faction. Set them to question on the prisoner tab once captured, or watch for them to give themselves away; a curfew and a keeper of whispers make that likelier. A caught spy can be turned to feed their masters your lies. See Intel.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#is-someone-in-my-colony-a-spy">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-marry-into-a-faction"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I marry into a faction?<a class="anchor" href="#core-how-do-i-marry-into-a-faction" aria-label="Link to How do I marry into a faction?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>From someone's entry on the People page: give a colonist in marriage, ask for a bride or groom, promise a child, or foster a hostage. Each keeps that faction friendlier. See Factions, leaders and people.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-marry-into-a-faction">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-what-is-a-hidden-home"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>What is a hidden home?<a class="anchor" href="#core-what-is-a-hidden-home" aria-label="Link to What is a hidden home?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>A supernatural home, such as a vampire court or a hunter cell, hiding inside a mortal faction and pulling its strings. Learn the faction's secrets to find it. See Factions, leaders and people.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#what-is-a-hidden-home">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-get-into-a-dungeon"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I get into a dungeon?<a class="anchor" href="#core-how-do-i-get-into-a-dungeon" aria-label="Link to How do I get into a dungeon?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Some town buildings have a stair down: a keep's cells, a church's crypt, a cellar. Cult hideouts and buried ruins show up on the world map now and then. Take the stair with your colonists. See Towns.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-get-into-a-dungeon">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-see-the-other-levels-of-a-dungeon"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I see the other levels of a dungeon?<a class="anchor" href="#core-how-do-i-see-the-other-levels-of-a-dungeon" aria-label="Link to How do I see the other levels of a dungeon?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Use the level box beside the colonist bar, or the - and = keys, or a stair's View below and View above buttons. See Towns.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-see-the-other-levels-of-a-dungeon">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-did-a-towns-guards-attack-my-colonist"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why did a town&#39;s guards attack my colonist?<a class="anchor" href="#core-why-did-a-towns-guards-attack-my-colonist" aria-label="Link to Why did a town&#39;s guards attack my colonist?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Someone of yours was seen stealing. The guards go after the thief until they leave the map, and the town wants the matter settled after you go. See Towns.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-did-a-towns-guards-attack-my-colonist">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-can-i-turn-off-an-event-i-dont-like"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I turn off an event I don&#39;t like?<a class="anchor" href="#core-can-i-turn-off-an-event-i-dont-like" aria-label="Link to Can I turn off an event I don&#39;t like?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Every event has a switch in the settings, and the events in someone's land have sliders. Letters about wars and leaders that don't touch the colony can be filtered too.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#can-i-turn-off-an-event-i-dont-like">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-am-i-getting-so-many-letters-about-other-factions"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why am I getting so many letters about other factions?<a class="anchor" href="#core-why-am-i-getting-so-many-letters-about-other-factions" aria-label="Link to Why am I getting so many letters about other factions?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>News of wars, leaders and towns comes from factions near your homes. In the settings, shorten how far rumour travels, raise the colony wealth needed to hear it, or switch the news off. Allies, factions you have ties with and factions your colonists have family in always send theirs.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-am-i-getting-so-many-letters-about-other-factions">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-is-a-ghost-walking-around-my-colony"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why is a ghost walking around my colony?<a class="anchor" href="#core-why-is-a-ghost-walking-around-my-colony" aria-label="Link to Why is a ghost walking around my colony?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Someone who died in the colony's care within the last year has come back. After a few nights of signs they show themselves. Select a colonist and right-click the ghost to talk and learn what they want. Ignore them long enough and they turn into a hostile Spectre. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-is-a-ghost-walking-around-my-colony">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-what-are-the-villages-ruins-and-watchtowers-on-the-world-map"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>What are the villages, ruins and watchtowers on the world map?<a class="anchor" href="#core-what-are-the-villages-ruins-and-watchtowers-on-the-world-map" aria-label="Link to What are the villages, ruins and watchtowers on the world map?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Minor places placed when Shape new worlds is on: farming, fishing, logging and mining villages, hamlets, waystations, frontier outposts and hidden wild sites such as abandoned mines, overgrown watchtowers and smugglers' coves. Caravans can trade, buy bulk crates, rebuild raided villages, prospect mines or claim some as outposts. See Land.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#what-are-the-villages-ruins-and-watchtowers-on-the-world-map">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-why-isnt-a-book-counting-or-why-cant-a-colonist-read-it"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why isn&#39;t a book counting, or why can&#39;t a colonist read it?<a class="anchor" href="#core-why-isnt-a-book-counting-or-why-cant-a-colonist-read-it" aria-label="Link to Why isn&#39;t a book counting, or why can&#39;t a colonist read it?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>A book only counts inside a library, a closed room with a bookcase in it. Check the Books tab on your colonist's sheet: greyed-out books explain why they cannot teach that colonist yet. See The colony in the world.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#why-isnt-a-book-counting-or-why-cant-a-colonist-read-it">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="core-how-do-i-clear-a-false-price-on-a-colonists-head"
+      style="--accent: #8f8577; --pale: #d6c39c"
+      data-mod="core"
+      data-topic="Core FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I clear a false price on a colonist&#39;s head?<a class="anchor" href="#core-how-do-i-clear-a-false-price-on-a-colonists-head" aria-label="Link to How do I clear a false price on a colonist&#39;s head?">#</a></h2>
+        <div class="meta-line">
+          <span>Core FAQ</span>
+          <span class="meta-mod">Core</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Open the Wanted tab on the Factions window, select the price and pick This isn't true, then question a prisoner from the framer's faction or keep an agent in one of their towns. One lead clears the charge and turns the price onto the framer. See Prices on heads.</p></div>
+      <footer class="qa-foot">
+        <a href="../core/FAQ.html#how-do-i-clear-a-false-price-on-a-colonists-head">Read full answer in Questions about the world (Core)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-can-i-add-this-to-an-existing-save"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I add this to an existing save?<a class="anchor" href="#garou-can-i-add-this-to-an-existing-save" aria-label="Link to Can I add this to an existing save?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Nothing changes until someone becomes Garou. The septs appear the first time the colony has a Garou.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-can-i-remove-it-from-a-save"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I remove it from a save?<a class="anchor" href="#garou-can-i-remove-it-from-a-save" aria-label="Link to Can I remove it from a save?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, with the button made for it. Load the game, open the mod settings and press **Remove Garou from this game**. Everyone on the Penumbra comes home first. Then every Garou becomes mortal again, kinfolk lose their blood, and the mod's items, buildings, spirits, factions, quests and sites are deleted, the septs and the homestead with…</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-my-colony-has-no-garou-how-do-i-get-one"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>My colony has no Garou. How do I get one?<a class="anchor" href="#garou-my-colony-has-no-garou-how-do-i-get-one" aria-label="Link to My colony has no Garou. How do I get one?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>A kinfolk colonist can go through the First Change (see [Packs and Kinfolk](Packs-and-Kinfolk.md#the-first-change)). Without kin, wait for a stray cub: a rare offer in the Quests tab about a hurt, half-wild stranger at the edge of your land. Accept it and they're the colony's first Garou, and kin and lost cubs start coming after that.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-do-i-need-any-dlc"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Do I need any DLC?<a class="anchor" href="#garou-do-i-need-any-dlc" aria-label="Link to Do I need any DLC?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>No. It runs on Core alone.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-does-it-work-with-kindred"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Kindred?<a class="anchor" href="#garou-does-it-work-with-kindred" aria-label="Link to Does it work with Kindred?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. See [Kindred and Garou](Kindred-and-Garou.md).</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-does-it-work-with-modded-races"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with modded races?<a class="anchor" href="#garou-does-it-work-with-modded-races" aria-label="Link to Does it work with modded races?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>The Garou tab and silver are added to every humanlike race at startup, and nothing assumes a human body layout. A form changes stats and looks, never the body.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-does-it-work-with-dubs-bad-hygiene"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Dubs Bad Hygiene?<a class="anchor" href="#garou-does-it-work-with-dubs-bad-hygiene" aria-label="Link to Does it work with Dubs Bad Hygiene?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Garou and Fera are alive, so they need the toilet, water and a wash like anyone, but dirty water and filth never make them ill, just as bad food doesn't. Gifts that hold off hunger hold off thirst too: Cocoon, Survivor, a Ratkin's survival and a Gurahl's hibernation.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-does-it-work-with-factions-redistributed"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Factions Redistributed?<a class="anchor" href="#garou-does-it-work-with-factions-redistributed" aria-label="Link to Does it work with Factions Redistributed?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Septs and Fera homes away from your colony follow its temperature, biome and grouping settings, and each starts with temperatures that suit it. The septs near your colony stay near it whatever the settings say.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-does-it-work-with-combat-motion-and-parry"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Combat Motion and Parry?<a class="anchor" href="#garou-does-it-work-with-combat-motion-and-parry" aria-label="Link to Does it work with Combat Motion and Parry?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, but you don't need both. The Rim by Night has its own swings, parries, dashes and special moves, for every fight in the game. With Combat Motion and Parry loaded, ours switch off and its motions play for Garou and Fera too. Its extra parries don't count when one is on either side, and its auto combat is off, because Unleash does…</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-does-it-work-with-combat-extended"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Combat Extended?<a class="anchor" href="#garou-does-it-work-with-combat-extended" aria-label="Link to Does it work with Combat Extended?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, through The Rim by Night: Core. With CE loaded, the claws and bites, the fetish weapons, the Gifts' armour, projectiles and damage are all in CE's units.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-will-it-slow-my-game-down"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Will it slow my game down?<a class="anchor" href="#garou-will-it-slow-my-game-down" aria-label="Link to Will it slow my game down?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>It shouldn't. Pawns who aren't Garou cost nothing per tick, and nothing scans every pawn on the map.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-can-i-get-into-a-hostile-town-without-attacking-it"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I get into a hostile town without attacking it?<a class="anchor" href="#garou-can-i-get-into-a-hostile-town-without-attacking-it" aria-label="Link to Can I get into a hostile town without attacking it?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. A caravan standing on any hostile town gets **Enter town**, day or night, whoever is in it. There is no Attack button: a fight starts when one of yours attacks someone inside. The caravan walks onto the town's map unseen, and the town's people and guns can't go for anyone they haven't found. A townsman with a clear view may notice…</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-will-a-town-i-visit-again-have-the-same-people"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Will a town I visit again have the same people?<a class="anchor" href="#garou-will-a-town-i-visit-again-have-the-same-people" aria-label="Link to Will a town I visit again have the same people?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Every town the colony walks into keeps its people between visits, unless they died or left. A friendly town stays friendly while you're there: its people only turn on you if the faction does.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="garou-where-do-i-look-something-up-in-game"
+      style="--accent: #5d9440; --pale: #a5cf89"
+      data-mod="garou"
+      data-topic="Garou FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Where do I look something up in game?<a class="anchor" href="#garou-where-do-i-look-something-up-in-game" aria-label="Link to Where do I look something up in game?">#</a></h2>
+        <div class="meta-line">
+          <span>Garou FAQ</span>
+          <span class="meta-mod">Garou</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>The [grimoire](Interface.md#the-grimoire), the book button in the bottom-right corner. Type a question on its Ask tab.</p></div>
+      <footer class="qa-foot">
+        <a href="../garou/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Garou)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-can-i-add-this-to-an-existing-save"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I add this to an existing save?<a class="anchor" href="#kindred-can-i-add-this-to-an-existing-save" aria-label="Link to Can I add this to an existing save?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Nothing changes until someone becomes Kindred. Courts are placed when the mod is first loaded into the save.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-can-i-remove-it-from-a-save"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I remove it from a save?<a class="anchor" href="#kindred-can-i-remove-it-from-a-save" aria-label="Link to Can I remove it from a save?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, with the button made for it. Load the game, open the mod settings and press **Remove Kindred from this game**. Every vampire and ghoul becomes mortal again, the mod's items, buildings, creatures, factions, quests and sites are deleted, and the game is saved under a new name and taken back to the main menu. Then turn the mod off and…</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-do-i-need-any-dlc"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Do I need any DLC?<a class="anchor" href="#kindred-do-i-need-any-dlc" aria-label="Link to Do I need any DLC?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>No. It runs on Core alone and gets along with all the DLCs.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-can-a-sanguophage-be-embraced"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can a sanguophage be Embraced?<a class="anchor" href="#kindred-can-a-sanguophage-be-embraced" aria-label="Link to Can a sanguophage be Embraced?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. It keeps its hemogen powers and pays for them in vitae, with no hemogen bar. See [Feeding](Feeding.md#biotech-hemogen).</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-does-it-work-with-modded-races"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with modded races?<a class="anchor" href="#kindred-does-it-work-with-modded-races" aria-label="Link to Does it work with modded races?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, if the race is humanlike and has blood. The Kindred tab and recipes are added to every humanlike race at startup, and nothing assumes a human body layout. A pawn with no teeth gets no bite, and one with no heart can't be staked.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-what-about-other-mods"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>What about other mods?<a class="anchor" href="#kindred-what-about-other-mods" aria-label="Link to What about other mods?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>The mod avoids overwriting vanilla behaviour where it can, so it gets along with most other mods. Mods that cure or block mental states also work on frenzies. Blood packs and pouches from Vanilla Races Expanded - Sanguophage and Hellsing ARMS Ultimate can be drunk by Kindred like blood vials.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-will-it-slow-my-game-down"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Will it slow my game down?<a class="anchor" href="#kindred-will-it-slow-my-game-down" aria-label="Link to Will it slow my game down?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>It shouldn't. Non-vampires cost nothing per tick, and nothing scans every pawn on the map.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-does-it-work-with-facial-animation"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Facial Animation?<a class="anchor" href="#kindred-does-it-work-with-facial-animation" aria-label="Link to Does it work with Facial Animation?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Facial Animation draws its own eyes, so the mod's eye overlays step aside and its eyes take the colour instead: red while a vampire has the beast's senses (Protean 1), amber for a Gangrel's animal eyes.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-does-it-work-with-factions-redistributed"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Factions Redistributed?<a class="anchor" href="#kindred-does-it-work-with-factions-redistributed" aria-label="Link to Does it work with Factions Redistributed?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. In a new world, it moves the settlements before the vampire courts choose their towns, so every court keeps its home. It never moves settlements in a save.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-does-it-work-with-combat-motion-and-parry"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Combat Motion and Parry?<a class="anchor" href="#kindred-does-it-work-with-combat-motion-and-parry" aria-label="Link to Does it work with Combat Motion and Parry?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes, but you don't need both. The Rim by Night has its own swings, parries, dashes and special moves, for every fight in the game. With Combat Motion and Parry loaded, ours switch off and its motions play for vampires too. Its extra parries don't count when a vampire is on either side, and its auto combat is off, because Unleash does…</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-does-it-work-with-combat-extended"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Combat Extended?<a class="anchor" href="#kindred-does-it-work-with-combat-extended" aria-label="Link to Does it work with Combat Extended?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. With CE loaded, the fangs and the mod's weapons become CE weapons, armour and the powers' projectiles hit in CE's units, and the hunters' guns and the Ivory Bow are CE guns that need no ammo.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-does-it-work-with-dubs-bad-hygiene"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Does it work with Dubs Bad Hygiene?<a class="anchor" href="#kindred-does-it-work-with-dubs-bad-hygiene" aria-label="Link to Does it work with Dubs Bad Hygiene?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Vampires need no toilet and no water, catch none of its gut diseases and get dirty at a quarter of the usual speed, so they still want a bath now and then. Raised corpses, ghosts and phantoms have none of its needs. Ghouls are alive and need all of it. If you turned on the needs override in its settings, its own lists there decide…</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-can-i-get-into-a-hostile-town-without-attacking-it"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can I get into a hostile town without attacking it?<a class="anchor" href="#kindred-can-i-get-into-a-hostile-town-without-attacking-it" aria-label="Link to Can I get into a hostile town without attacking it?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. A caravan standing on any hostile town gets **Enter town**, day or night, whoever is in it. There is no Attack button: a fight starts when one of yours attacks someone inside. The caravan walks onto the town's map unseen, and the town's people and guns can't go for anyone they haven't found. A townsman with a clear view may notice…</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-will-a-town-i-visit-again-have-the-same-people"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Will a town I visit again have the same people?<a class="anchor" href="#kindred-will-a-town-i-visit-again-have-the-same-people" aria-label="Link to Will a town I visit again have the same people?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. Every town the colony walks into keeps its people between visits, unless they died or left. A friendly town stays friendly while you're there: its people only turn on you if the faction does.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kindred-where-do-i-look-something-up-in-game"
+      style="--accent: #b3182d; --pale: #ec8a96"
+      data-mod="kindred"
+      data-topic="Kindred FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Where do I look something up in game?<a class="anchor" href="#kindred-where-do-i-look-something-up-in-game" aria-label="Link to Where do I look something up in game?">#</a></h2>
+        <div class="meta-line">
+          <span>Kindred FAQ</span>
+          <span class="meta-mod">Kindred</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>The [grimoire](Interface.md#the-grimoire), the book button in the bottom-right corner. Type a question on its Ask tab.</p></div>
+      <footer class="qa-foot">
+        <a href="../kindred/Settings-and-FAQ.html">Read full answer in Settings and FAQ (Kindred)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-why-is-my-kuei-jin-starving-when-it-has-blood-to-drink"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why is my Kuei-jin starving when it has blood to drink?<a class="anchor" href="#kote-why-is-my-kuei-jin-starving-when-it-has-blood-to-drink" aria-label="Link to Why is my Kuei-jin starving when it has blood to drink?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>A Kuei-jin needs Dharma 1 to live on blood, and fangs to bite. It grows them for 1 Demon Chi when it feeds, so with no Demon Chi left it can't. Blood vials and hemogen packs need no fangs. A chih-mei lives on flesh alone, and no Kuei-jin can take Chi from animals or children.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#why-is-my-kuei-jin-starving-when-it-has-blood-to-drink">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-why-did-my-dead-colonist-get-up"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why did my dead colonist get up?<a class="anchor" href="#kote-why-did-my-dead-colonist-get-up" aria-label="Link to Why did my dead colonist get up?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>An adult who dies at your colony has a small chance to come back 3 days to 12 days later. The alert A grave has gone cold warns you. Dig the body up and burn it in a crematorium to stop it, or set both return chances to 0% in the settings. See the Second Breath.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#why-did-my-dead-colonist-get-up">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-my-kuei-jin-looks-dead-what-do-i-do"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>My Kuei-jin looks dead. What do I do?<a class="anchor" href="#kote-my-kuei-jin-looks-dead-what-do-i-do" aria-label="Link to My Kuei-jin looks dead. What do I do?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>If the alert says A colonist is in the Little Death, leave the body where it is, and don't cremate it. It mends a wound every few nights for 1 Chi and gets up at 60% health. If it runs out of Chi, it dies for good. Another Kuei-jin who can cross the Wall can also run a soul hunt to wake it early.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#my-kuei-jin-looks-dead-what-do-i-do">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-why-did-my-kuei-jin-stop-obeying-me"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why did my Kuei-jin stop obeying me?<a class="anchor" href="#kote-why-did-my-kuei-jin-stop-obeying-me" aria-label="Link to Why did my Kuei-jin stop obeying me?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>It's in fire, wave or shadow soul. A shadow soul lasts one to three hours, and the P'o behaves as its Archetype does. If the Kuei-jin stayed aware, the Soul box lets it spend Willpower to make the P'o hesitate. See Soul states.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#why-did-my-kuei-jin-stop-obeying-me">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-how-long-can-it-stay-in-the-sun"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How long can it stay in the sun?<a class="anchor" href="#kote-how-long-can-it-stay-in-the-sun" aria-label="Link to How long can it stay in the sun?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>As many hours a day as its Stamina minus its Yin Chi (or 5 hours per Stamina with permanent Yang imbalance). The Soul page of its tab shows what's left today. Past that it rots every 15 minutes. See the sun clock.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#how-long-can-it-stay-in-the-sun">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-why-did-shih-hunters-or-akuma-attack-my-colony"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why did Shih hunters or Akuma attack my colony?<a class="anchor" href="#kote-why-did-shih-hunters-or-akuma-attack-my-colony" aria-label="Link to Why did Shih hunters or Akuma attack my colony?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Mortal Shih demon hunters attack by day when a colony shelters Kuei-jin. They fight hand to hand, carry wards that drain Demon Chi, and pull back at nightfall. Akuma are rare elite Kuei-jin sworn to the Yama Kings who raid by night, more often emerging from a defiled dragon nest. Both can be turned off in settings.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#why-did-shih-hunters-or-akuma-attack-my-colony">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-why-cant-it-learn-a-new-art"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Why can&#39;t it learn a new Art?<a class="anchor" href="#kote-why-cant-it-learn-a-new-art" aria-label="Link to Why can&#39;t it learn a new Art?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>A new Art needs a teacher once the free dots are spent: a Kuei-jin in the colony who knows it better, or a lesson from a court. More dots of an Art it already has need only experience.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#why-cant-it-learn-a-new-art">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-how-do-i-raise-its-dharma"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I raise its Dharma?<a class="anchor" href="#kote-how-do-i-raise-its-dharma" aria-label="Link to How do I raise its Dharma?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Dharma can't be bought. Acts that suit it can earn a Dharma roll, one a night at most, and a good roll raises it. It also has to have been undead long enough for the next step. The Sheet page lists what its Dharma looks for.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#how-do-i-raise-its-dharma">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-can-a-colony-have-both-vampires-and-kuei-jin"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Can a colony have both vampires and Kuei-jin?<a class="anchor" href="#kote-can-a-colony-have-both-vampires-and-kuei-jin" aria-label="Link to Can a colony have both vampires and Kuei-jin?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Yes. They are different kinds with their own courts, their own tab and their own page in the Splats window.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#can-a-colony-have-both-vampires-and-kuei-jin">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="kote-how-do-i-take-the-mod-out-of-a-save"
+      style="--accent: #2f9a72; --pale: #7fcbae"
+      data-mod="kote"
+      data-topic="Kuei-jin FAQ"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>How do I take the mod out of a save?<a class="anchor" href="#kote-how-do-i-take-the-mod-out-of-a-save" aria-label="Link to How do I take the mod out of a save?">#</a></h2>
+        <div class="meta-line">
+          <span>Kuei-jin FAQ</span>
+          <span class="meta-mod">Kuei-jin</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Load the save and press Remove Kindred of the East from this game in its settings. The game saves a copy with "without Kindred of the East" in its name. Turn the mod off, then load that copy. Do it before you take out Kindred.</p></div>
+      <footer class="qa-foot">
+        <a href="../kote/settings-and-faq.html#how-do-i-take-the-mod-out-of-a-save">Read full answer in Settings and FAQ (Kuei-jin)</a>
+      </footer>
+    </article>
+    <article class="qa-item" id="series-is-it-this-mod-or-another-one"
+      style="--accent: #a3182a; --pale: #e58a8a"
+      data-mod="series"
+      data-topic="Troubleshooting"
+      data-tags=""
+      data-unreleased="false">
+      <header class="qa-top">
+        <h2>Is it this mod or another one?<a class="anchor" href="#series-is-it-this-mod-or-another-one" aria-label="Link to Is it this mod or another one?">#</a></h2>
+        <div class="meta-line">
+          <span>Troubleshooting</span>
+          <span class="meta-mod">Start and help</span>
+        </div>
+      </header>
+      <div class="qa-body"><p>Copy your save. Turn off every mod but Harmony, Core and the Rim by Night mods the save uses, and start a new game. If the problem is gone, turn the others back on half at a time until it returns.</p></div>
+      <footer class="qa-foot">
+        <a href="../series/Troubleshooting.html#is-it-this-mod-or-another-one">Read full answer in Troubleshooting (Start and help)</a>
+      </footer>
+    </article>
+  </section>
+</main>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

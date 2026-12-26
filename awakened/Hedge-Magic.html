@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hedge magic · Awakened · The Rim by Night</title>
+<meta name="description" content="Hedge magic is the small magic of people who never Awakened, taken from Sorcerer (Revised).">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/awakened/Hedge-Magic.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Hedge magic · Awakened · The Rim by Night">
+<meta property="og:description" content="Hedge magic is the small magic of people who never Awakened, taken from Sorcerer (Revised).">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/awakened-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="awakened" style="--accent: #6670c8; --pale: #a9b1f3">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Awakened: pages</button>
+  <nav class="side" id="menu" aria-label="Awakened pages">
+  <a class="side-home" href="./">Awakened</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Getting-Started.html">Getting started</a>
+</li>
+      <li><a href="Being-Awakened.html">Being Awakened</a>
+</li>
+      <li><a href="Character-Sheet.html">Character sheet</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Magic</summary>
+    <ul>
+      <li><a href="Spellcasting.html">Spellcasting</a>
+</li>
+      <li><a href="Hedge-Magic.html" aria-current="page">Hedge magic</a>
+        <ul><li><a href="Hedge-Magic-Details.html">Hedge magic: rules and numbers</a></li></ul>
+</li>
+      <li><a href="Places-and-Items.html">Places and items</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The world</summary>
+    <ul>
+      <li><a href="The-Consilium.html">The Consilium</a>
+</li>
+      <li><a href="The-Sworn-Consilium.html">The sworn Consilium</a>
+</li>
+      <li><a href="Enemies.html">Enemies</a>
+</li>
+      <li><a href="Living-with-Others.html">Living with others</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Settings-and-FAQ.html">Settings and FAQ</a>
+</li>
+      <li><a href="Glossary.html">Glossary</a>
+</li>
+      <li><a href="Credits.html">Credits</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Powers.html">Every power</a>
+</li>
+      <li><a href="Reference-Spells.html">Every spell</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Awakened</a></li>
+<li>Magic</li>    </ol></nav>
+    <h1>Hedge magic</h1>
+<p>
+Hedge magic is the small magic of people who never Awakened, taken from <em>Sorcerer</em> (Revised). It’s far weaker than a mage’s Arcana: each path does its own one kind of thing, rated 1 to 5, and most casting costs Willpower. It uses no Mana. A pawn with a path gets a <strong>Sorcerer</strong> tab, with pages for the paths, their dots, the spells, the rituals and (for colonists) when to cast unasked.</p>
+<p>
+For exact Willpower rules, teaching math and why a hedge spell or ritual might fail, see <a href="Hedge-Magic-Details.html">Hedge magic: rules and numbers</a>.</p>
+<h2 id="who-can-learn">Who can learn<a class="anchor" href="#who-can-learn" aria-label="Link to Who can learn">#</a></h2>
+<ul>
+<li>
+Mortals, Kinfolk and Fera kin, ghouls and Imbued hunters.</li>
+<li>
+Garou and Fera only with the setting <strong>Shapeshifters can learn hedge magic</strong>, which is off by default. They pay nothing extra.</li>
+<li>
+Never a vampire, an Abomination, a mage or a Biotech blood-feeder.</li>
+<li>
+A sorcerer who is Embraced loses the magic at the rise. With Kindred loaded, they get a head start in blood sorcery
+instead (<a href="../kindred/Embrace-Bonds-and-Ghouls.html#ghoul-witches">Ghoul witches</a>).</li>
+</ul>
+<p>
+A pawn knows at most 2 paths, or 3 with the Hedge witch background.</p>
+<h2 id="learning">Learning<a class="anchor" href="#learning" aria-label="Link to Learning">#</a></h2>
+<p>
+Paths cost no XP. Time is the price. A path’s rituals come with its rating: at dot 2 a sorcerer knows every ritual of level 1 and 2.</p>
+<ul>
+<li>
+<strong>Tomes.</strong> There’s one for each path. Study it a chapter at a time in a library, like a <a href="Places-and-Items.html#tomes">mage’s tome</a>, but with no price and no dangers. The first three chapters teach dots 1 to 3, each needing the dot before. A tome can lie loose there or sit in the bookcase. <strong>Books</strong> on a colonist’s own tab lists the library’s hedge tomes they can study, with how far they are through a chapter or which one comes next. Hunters and cultists sometimes carry a hedge tome, exotic traders (orbital and outlander caravans) may stock one, the Consilium sells one for 500 silver on the Awakened page of the <strong>Splats</strong> window, and the Consilium’s Provost sends one for 3 standing.</li>
+<li>
+<strong>A colony mage or the Consilium.</strong> Select a colony mage, right-click the colonist and choose <strong>Teach hedge magic</strong>. The mage needs the path’s Arcanum at the dot being taught or higher. The two sit at a table for 24 hours of work per dot (in 3-hour daily sittings), so dot 3 takes 72 hours (3 days of work) and dot 5 takes 120 hours (5 days of work); a broken-off lesson carries on later. Alternatively, pay the Consilium for sorcerer lessons on the Awakened page of the <strong>Splats</strong> window at 400 silver per dot taught (1,600 for dot 4, 2,000 for dot 5). These two ways are the only path to dots 4 and 5.</li>
+<li>
+<strong>The Hedge witch backstory.</strong> Pick it by hand for a starting colonist (it never rolls at random). They begin with one random path at 2, its level 1 and 2 rituals and room for a third path. It also gives +3 Intellectual and +2 Medicine.</li>
+</ul>
+<h2 id="casting">Casting<a class="anchor" href="#casting" aria-label="Link to Casting">#</a></h2>
+<ul>
+<li>
+Each path rolls an Attribute and an Ability. Occult, Alchemy and Fortune Telling use the Intellectual skill, Intuition and Intimidation use Social, and Animal Ken uses Animals.</li>
+<li>
+Difficulty is 3 plus the spell’s level, 10 at most. One success makes a simple effect work, and three make most spells sure.</li>
+<li>
+A spell takes 1 second to cast at any level, like a mage’s. Where a spell scales, right-click its button to pick the level.</li>
+<li>
+A ritual takes from 10 minutes to hours. The caster walks up to the target and works in place. Interrupted, it fails and costs nothing.</li>
+<li>
+A botch (no successes and at least one 1) sets off the path’s own backlash.</li>
+</ul>
+<h3 id="willpower">Willpower<a class="anchor" href="#willpower" aria-label="Link to Willpower">#</a></h3>
+<p>
+Hunters, Garou and Fera spend their kind’s own Willpower. Everyone else, ghouls and Kinfolk included, gets a pool of a mortal’s Willpower (Nerves and True Faith raise it), and a point more for each path dot past the third, all paths counted, up to 10. It gets 1 point back on waking from 6 hours of sleep or more, once a day. A colonist whose Willpower habit is <strong>Spend freely</strong> adds a point to each casting for one sure success.</p>
+<h3 id="attributes">Attributes<a class="anchor" href="#attributes" aria-label="Link to Attributes">#</a></h3>
+<p>
+The Attributes page of the tab shows the nine Attributes a sorcerer rolls. Each dot more costs 4 Experience, up to 5. Bought dots count in every roll, hedge or not, and give the same stats a mage’s do: more melee damage for Strength, better aim for Perception, and so on. A ghoul’s or hunter’s own dots count too.</p>
+<p>
+Experience comes in Beats, five to one, shown on the right of the Willpower bar. A sorcerer gets a Beat every three days, one a day for a spell that works, and one for a raid faced, a quest done, a recruit won or a masterwork made, each at most once an hour. A sorcerer who Awakens keeps the dots and the Experience.</p>
+<h3 id="sleepers-and-obvious-spells">Sleepers and obvious spells<a class="anchor" href="#sleepers-and-obvious-spells" aria-label="Link to Sleepers and obvious spells">#</a></h3>
+<p>
+Hedge magic never rolls <a href="Spellcasting.html#paradox">Paradox</a>. Instead, an <strong>obvious</strong> spell cast where a <a href="Spellcasting.html#paradox-witnesses">Sleeper can see</a> fails, though without a botch’s backlash. Enemies don’t count as witnesses, so you can fight raiders with it. Subtle spells work in front of anyone.</p>
+<p>
+Hedge mages are knowing: they never count as Sleeper witnesses to a mage’s spell. The Lex Magica doesn’t bind them.</p>
+<h3 id="dark-paths">Dark paths<a class="anchor" href="#dark-paths" aria-label="Link to Dark paths">#</a></h3>
+<p>
+Hellfire, Shadowcasting, Fortune’s curses and the Daimonic summoning ritual are dark. Each casting has a 5% chance to cost the caster a dot of True Faith, hunters included.</p>
+<h2 id="awakening">Awakening<a class="anchor" href="#awakening" aria-label="Link to Awakening">#</a></h2>
+<p>
+A hedge mage who Awakens loses every path. A path at 3 or 4 leaves one free dot in its Arcanum, and a path at 5 leaves two. Enchantment’s dots go to Matter or Prime, whichever is lower. A dot the new mage’s Gnosis or limits can’t hold is lost, and a message says what was gained.</p>
+<h2 id="other-hedge-mages">Other hedge mages<a class="anchor" href="#other-hedge-mages" aria-label="Link to Other hedge mages">#</a></h2>
+<ul>
+<li>
+<strong>Cultist raiders.</strong> One in ten fomori, Black Spiral Dancers (only with the shapeshifter setting) and blood cult thugs knows Hellfire, Shadowcasting or Fascination at 1 to 3, and casts it in a fight until the Willpower runs out. Their own side doesn’t count as a witness.</li>
+<li>
+<strong>Kin visitors.</strong> With Garou loaded, one in twenty Kinfolk or Fera kin among friendly visitors and traders knows Healing, Divination or Fortune. A caravan with such a trader may carry the path’s tome for sale.</li>
+</ul>
+<h2 id="the-paths">The paths<a class="anchor" href="#the-paths" aria-label="Link to The paths">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Path, Arcanum, Roll, Willpower, Rituals"><table class="cols-5"><thead><tr><th scope="col">Path</th><th scope="col">Arcanum</th><th scope="col">Roll</th><th scope="col">Willpower</th><th scope="col">Rituals</th></tr></thead><tbody>
+<tr><td data-label="Path"><a href="#alchemy">Alchemy</a></td><td data-label="Arcanum"><a href="Spells-Matter.html">Matter</a></td><td data-label="Roll">Intelligence + Alchemy (Intellectual)</td><td data-label="Willpower">1 a batch</td><td data-label="Rituals">10 formulas</td></tr>
+<tr><td data-label="Path"><a href="#conjuration">Conjuration</a></td><td data-label="Arcanum"><a href="Spells-Space.html">Space</a></td><td data-label="Roll">Dexterity + Occult (Intellectual)</td><td data-label="Willpower">1, or 0 for a prepared item</td><td data-label="Rituals">2</td></tr>
+<tr><td data-label="Path"><a href="#conveyance">Conveyance</a></td><td data-label="Arcanum"><a href="Spells-Space.html">Space</a></td><td data-label="Roll">Stamina + Occult (Intellectual)</td><td data-label="Willpower">1</td><td data-label="Rituals">3</td></tr>
+<tr><td data-label="Path"><a href="#divination">Divination</a></td><td data-label="Arcanum"><a href="Spells-Time.html">Time</a></td><td data-label="Roll">Perception + Fortune Telling (Intellectual)</td><td data-label="Willpower">0</td><td data-label="Rituals">none</td></tr>
+<tr><td data-label="Path"><a href="#enchantment">Enchantment</a></td><td data-label="Arcanum">Matter or Prime</td><td data-label="Roll">Intelligence + Occult (Intellectual)</td><td data-label="Willpower">1 a batch</td><td data-label="Rituals">2 formulas</td></tr>
+<tr><td data-label="Path"><a href="#fascination">Fascination</a></td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="Roll">Charisma + Occult (Intellectual)</td><td data-label="Willpower">0</td><td data-label="Rituals">none</td></tr>
+<tr><td data-label="Path"><a href="#fortune">Fortune</a></td><td data-label="Arcanum"><a href="Spells-Fate.html">Fate</a></td><td data-label="Roll">Manipulation + Intimidation (Social)</td><td data-label="Willpower">1</td><td data-label="Rituals">1</td></tr>
+<tr><td data-label="Path"><a href="#healing">Healing</a></td><td data-label="Arcanum"><a href="Spells-Life.html">Life</a></td><td data-label="Roll">Manipulation + Intuition (Social)</td><td data-label="Willpower">1</td><td data-label="Rituals">3</td></tr>
+<tr><td data-label="Path"><a href="#hellfire">Hellfire</a></td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="Roll">Manipulation + Occult (Intellectual)</td><td data-label="Willpower">1</td><td data-label="Rituals">2, and 8 effects</td></tr>
+<tr><td data-label="Path"><a href="#mana-manipulation">Mana Manipulation</a></td><td data-label="Arcanum"><a href="Spells-Prime.html">Prime</a></td><td data-label="Roll">Manipulation + Occult (Intellectual)</td><td data-label="Willpower">1</td><td data-label="Rituals">2</td></tr>
+<tr><td data-label="Path"><a href="#oneiromancy">Oneiromancy</a></td><td data-label="Arcanum"><a href="Spells-Mind.html">Mind</a></td><td data-label="Roll">Wits + Occult (Intellectual)</td><td data-label="Willpower">0</td><td data-label="Rituals">none</td></tr>
+<tr><td data-label="Path"><a href="#shadowcasting">Shadowcasting</a></td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="Roll">Manipulation + Occult (Intellectual)</td><td data-label="Willpower">1</td><td data-label="Rituals">none</td></tr>
+<tr><td data-label="Path"><a href="#shapeshifting">Shapeshifting</a></td><td data-label="Arcanum"><a href="Spells-Life.html">Life</a></td><td data-label="Roll">Stamina + Animal Ken (Animals)</td><td data-label="Willpower">1</td><td data-label="Rituals">none</td></tr>
+<tr><td data-label="Path"><a href="#summoning-binding-and-warding">Summoning, Binding and Warding</a></td><td data-label="Arcanum"><a href="Spells-Spirit.html">Spirit</a></td><td data-label="Roll">Intelligence + Occult (Intellectual)</td><td data-label="Willpower">1</td><td data-label="Rituals">15</td></tr>
+<tr><td data-label="Path"><a href="#weather-control">Weather Control</a></td><td data-label="Arcanum"><a href="Spells-Forces.html">Forces</a></td><td data-label="Roll">Manipulation + Willpower</td><td data-label="Willpower">1 to 4</td><td data-label="Rituals">none</td></tr>
+</tbody></table></div>
+<h2 id="alchemy">Alchemy<a class="anchor" href="#alchemy" aria-label="Link to Alchemy">#</a></h2>
+<p>
+Every formula is a bill at a <strong>hedge laboratory</strong> (Production tab, no research or power) or a drug lab. It takes a day of work for each level, a day less for each dot above that level, and never under an hour. What comes out keeps for a season. The ritual formulas need only the dot.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Dot, Formulas, Ritual formulas"><table class="cols-3"><thead><tr><th scope="col">Dot</th><th scope="col">Formulas</th><th scope="col">Ritual formulas</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Formulas">Painkiller (much less pain for a day), sleeping draught (Stamina roll or 6 hours’ sleep), contact poison (a coated melee weapon dulls and slows for 6 hours)</td><td data-label="Ritual formulas">Sleep powder (a thrown cloud of the sleeping draught), cold cure pill (clears flu and keeps it off 5 days)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Formulas">Tonics of vigor, steady hands and clear eyes (better moving, manipulation or sight for a day), vision draught (psychic sensitivity up for a day)</td><td data-label="Ritual formulas">Prophecy draught (shows the next thing coming and about when), speed potion (double speed for 90 minutes, then winded)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Formulas">None</td><td data-label="Ritual formulas">Alchemical alloy (a material for armor and blades), revealing dust (ends illusions and shows the hidden where thrown)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Formulas">Strong elixir (much better moving and manipulation for a day)</td><td data-label="Ritual formulas">Physical surge (stronger still and less pain, 90 minutes), longevity regimen (a pill every 5 days slows aging; stop and about a year comes back in 3 days)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Formulas">Vitae potion (with Kindred, from a blood vial: faster healing, harder hits, quicker), horror’s flesh potion (with Imbued, from an autopsy piece: tougher, wounds knit)</td><td data-label="Ritual formulas">Werewolf bane (for a day no Garou or Fera closes to melee, and people mind the smell), vampire’s might (90 minutes of strength and speed, then a thirst and a short temper)</td></tr>
+</tbody></table></div>
+<p>
+Sleep draughts and powder almost never touch a vampire.</p>
+<p>
+<strong>Botch:</strong> the batch explodes, catches fire or comes out as a foul draught that poisons.</p>
+<h2 id="conjuration">Conjuration<a class="anchor" href="#conjuration" aria-label="Link to Conjuration">#</a></h2>
+<p>
+<strong>Prepare</strong> bonds up to as many items as the caster’s rating, and those come at no Willpower. A snatch is one harder, and harder again against someone who resists, as is an unwilling person.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Dot, Spells"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spells</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spells">Pull an item of up to 5 kg to your side from beside you</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spells">Pull up to 45 kg from 6 cells</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spells">Pull up to 450 kg from 30 cells. Snatch weapon (obvious): tear a weapon from someone’s hands</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Pull up to 5 tonnes from anywhere on the map. Bring a downed or willing colonist or prisoner to your side (obvious)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Pull anything, whatever it weighs. Bring anyone, though an unwilling person rarely comes (obvious)</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Ritual, Dot, What it does"><table class="cols-3"><thead><tr><th scope="col">Ritual</th><th scope="col">Dot</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Ritual">Sword summoning (obvious)</td><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="What it does">A prepared weapon anywhere on the map comes to hand, free</td></tr>
+<tr><td data-label="Ritual">Whirlwind (obvious)</td><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="What it does">A ring of flying debris deals blunt damage to enemies within 3 cells for an hour</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the thing is lost, or the wrong one arrives, or it arrives broken. A snatch costs you your own weapon, and a person may arrive hurt.</p>
+<h2 id="conveyance">Conveyance<a class="anchor" href="#conveyance" aria-label="Link to Conveyance">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 5: Dot, Spell"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spell</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spell">Swift feet: run three times as fast for 40 seconds</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spell">Quickened road: your caravan, or the people beside you, move half as fast again for a day</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spell">Step through (obvious): to a spot in sight, with one friend beside you</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Long step (obvious): anywhere on the map, with two friends</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Long step takes three friends. Across the world (obvious): to a colony settlement or camp, or as guests at a friendly town, court or sept, anywhere on the world, with up to three</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0" role="region" aria-label="Table 6: Ritual, Dot, Time, What it does"><table class="cols-4"><thead><tr><th scope="col">Ritual</th><th scope="col">Dot</th><th scope="col">Time</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Ritual">Teleport ward</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Time">2 hours</td><td data-label="What it does">For 15 days nothing teleports or skips into the room, psycasts, Awakened Space and a vampire’s Path of Mercury included</td></tr>
+<tr><td data-label="Ritual">Homeward</td><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Time">1 hour</td><td data-label="What it does">From a site or the road, you and those beside you, or the whole caravan, go to the nearest home</td></tr>
+<tr><td data-label="Ritual">Teleportal</td><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Time">6 hours</td><td data-label="What it does">Two lasting gates anyone can walk through. Costs a permanent Willpower dot</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> a fall, the wrong place, or a hostile spirit takes notice.</p>
+<h2 id="divination">Divination<a class="anchor" href="#divination" aria-label="Link to Divination">#</a></h2>
+<p>
+The roll is secret, so the reader never knows how good a reading was. It reads the storyteller’s coming events and quest deadlines, and where nothing is coming yet, how long the colony has gone without a raid. For a week after a reading the reader feels the next raid a few hours before it comes. A click casts it on the reader, with no aiming. To read someone else, right-click the spell and pick Read someone’s fate in the builder. It then reads them instead: whether they will die soon, whether they are close to breaking, and whether a prisoner will join, one more answer a dot. A failed roll still gives a reading, right half the time. A weak roll gives a vaguer reading that is sometimes wrong.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 7: Dot, Reading"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Reading</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Reading">A vague omen about the next week</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Reading">A yes or no question about the next three days: a raid, a visitor, bad weather or disease</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Reading">The kind of the next threat</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Reading">Its kind and day</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Reading">The next three threats with kind and day, nearly always right on three successes</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> a false reading in full detail, told as confidently as any other.</p>
+<h2 id="enchantment">Enchantment<a class="anchor" href="#enchantment" aria-label="Link to Enchantment">#</a></h2>
+<p>
+Every talisman is a bill at the hedge laboratory. It takes a piece of apparel or a weapon, some silver or herbal medicine, and a day of work for each level. One talisman does one thing. Nothing here is a spell, so nothing is obvious.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 8: Dot, Talismans, Ritual formula"><table class="cols-3"><thead><tr><th scope="col">Dot</th><th scope="col">Talismans</th><th scope="col">Ritual formula</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Talismans">+1 to shooting, melee, construction, crafting, medicine, social, intellectual or plants; a steadier gun; a doll for restful sleep; a medallion that sharpens sight once a day</td><td data-label="Ritual formula">Eldritch Mark: the maker’s name on an item, seen only by mages and hedge mages. The maker’s Sense charge finds it at any of the colony’s homes</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Talismans">The same, at +2</td><td data-label="Ritual formula">Enhance craftsmanship: one quality level up, mended, and it never wears out. Once per item</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Talismans">Shoes that double speed while fleeing, an amulet that soaks sorcery three times a day, a blade with aggravated damage to ghosts and the dead, a flask that stops the first ranged hit each day</td><td data-label="Ritual formula">none</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Talismans">The Heartseeker dagger (a good hit stakes a vampire), a torc of strength, an answering skull (names the next threat at the new moon), silvered mail (sharp damage becomes blunt, and it frays)</td><td data-label="Ritual formula">none</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Talismans">A purse that finds a little silver every day, an amulet of near invulnerability (ages its wearer five years a use), an amulet that hides from magical sight, a golem servant (20 stone blocks and silver, no item)</td><td data-label="Ritual formula">none</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the item carries a hidden curse that slows its owner’s work, or the bench blows up.</p>
+<h2 id="fascination">Fascination<a class="anchor" href="#fascination" aria-label="Link to Fascination">#</a></h2>
+<p>
+Each dot adds that many dice to the caster’s social rolls while the charm lasts. Those held think better of the caster, and a held prisoner is easier to recruit. It’s one harder from dot 3, and one harder against a Willpower of 5 or more. Mages with Mind and anyone with Dominate or Presence ignore it. Garou and Fera roll Willpower to shake it off.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 9: Dot, Reaches, For"><table class="cols-3"><thead><tr><th scope="col">Dot</th><th scope="col">Reaches</th><th scope="col">For</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Reaches">One person</td><td data-label="For">3 hours</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Reaches">Two</td><td data-label="For">3 hours</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Reaches">Up to six</td><td data-label="For">A day</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Reaches">Up to twenty; a visitor’s faction thinks better of you</td><td data-label="For">A week</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Reaches">Hundreds; the person you picked rolls Willpower or does as asked (a prisoner’s resistance drops sharply, a visitor leaves silver)</td><td data-label="For">15 days</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the charm turns and the caster loses social dice for a day, or the subject becomes obsessed.</p>
+<h2 id="fortune">Fortune<a class="anchor" href="#fortune" aria-label="Link to Fortune">#</a></h2>
+<p>
+A supernatural target resists a curse with Willpower. Every curse is dark. At dot 3 the spell also reaches two more of the target’s own nearby. At 4 and 5 it reaches their whole faction on the map, or their blood family, except the death curse, which takes one.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 10: Dot, Curse (dark), Blessing"><table class="cols-3"><thead><tr><th scope="col">Dot</th><th scope="col">Curse (dark)</th><th scope="col">Blessing</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Curse (dark)">The next blow lands twice as hard, or the next thing made comes out worse</td><td data-label="Blessing">The next attack misses, or the next thing made comes out better</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Curse (dark)">Flu or a turned ankle (always the ankle on an enemy)</td><td data-label="Blessing">Immunity to one disease for 15 days</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Curse (dark)">A badly hurt limb or malaria (always the limb on an enemy)</td><td data-label="Blessing">Better shooting, melee and dodging for 15 days</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Curse (dark)">A blind eye, a limp, shaking hands, a weak heart or a hoarse voice, for good. Someone not fighting you may get a bad trait instead</td><td data-label="Blessing">15 days of luck in fights, work, study and sickness</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Curse (dark)">Death curse: a heart attack or fatal accident in 1 to 3 days, once in 15 days</td><td data-label="Blessing">One deadly blow or death curse turned aside within 15 days</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0" role="region" aria-label="Table 11: Ritual, Dot, What it does"><table class="cols-3"><thead><tr><th scope="col">Ritual</th><th scope="col">Dot</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Ritual">The last curse (dark)</td><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="What it does">One hour. All permanent Willpower goes into a curse two dots above the rating (5 at most), and the caster dies</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the curse falls on the caster, or the blessing twists into a curse.</p>
+<h2 id="healing">Healing<a class="anchor" href="#healing" aria-label="Link to Healing">#</a></h2>
+<p>
+Touch only, one try per wound. Never aggravated wounds, the dead or the undead. Difficulty is 1 lower when Medicine is at least four times the rating.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 12: Dot, Spells"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spells</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spells">Ease pain: half the pain for a day, and one wound won’t get infected</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spells">Stop bleeding. Settle poisons: food poisoning, hangover, mild toxins or overdose</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spells">Heal one bruise, cut or scratch. Break flu or malaria</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Mend flesh (obvious): half the worst wound. Drive out plague, parasites, a bad back, frailty or asthma</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Heal deep wounds (obvious). Restore an eye, ear, sight or hearing (obvious)</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0" role="region" aria-label="Table 13: Ritual, Dot, What it does"><table class="cols-3"><thead><tr><th scope="col">Ritual</th><th scope="col">Dot</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Ritual">Healing sleep</td><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="What it does">2 hours over a sleeper: they wake rested, with bruises, crush wounds and fractures healed</td></tr>
+<tr><td data-label="Ritual">Purge</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">1 hour: flushes drugs, toxins and food poisoning, never vitae or a blood bond</td></tr>
+<tr><td data-label="Ritual">Wakey-wakey</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">10 minutes: wakes the drugged or unnaturally asleep</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the wound festers or the sickness worsens, sometimes spreading to the healer.</p>
+<h2 id="hellfire">Hellfire<a class="anchor" href="#hellfire" aria-label="Link to Hellfire">#</a></h2>
+<p>
+Dark, and every cast is obvious. There is one roll, as for an Awakened attack spell: each success on the casting roll is two dice of fire, counting no more than the rating, and three successes or more burn aggravated.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 14: Dot, Reach of the bolt and the burst, Burst radius"><table class="cols-3"><thead><tr><th scope="col">Dot</th><th scope="col">Reach of the bolt and the burst</th><th scope="col">Burst radius</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Reach of the bolt and the burst">Touch</td><td data-label="Burst radius">1.5 cells</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Reach of the bolt and the burst">3 cells</td><td data-label="Burst radius">2.5 cells</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Reach of the bolt and the burst">8 cells</td><td data-label="Burst radius">3.5 cells</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Reach of the bolt and the burst">15 cells</td><td data-label="Burst radius">4.5 cells</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Reach of the bolt and the burst">45 cells</td><td data-label="Burst radius">5.5 cells</td></tr>
+</tbody></table></div>
+<p>
+Each effect comes with the dot it names. A higher level reaches further.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 15: Effect or ritual, Dot, What it does"><table class="cols-3"><thead><tr><th scope="col">Effect or ritual</th><th scope="col">Dot</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Effect or ritual">Decay</td><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="What it does">Rots one target’s gear: a step of quality, and damage</td></tr>
+<tr><td data-label="Effect or ritual">Dust storm</td><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="What it does">Blinds everyone in a patch</td></tr>
+<tr><td data-label="Effect or ritual">Sleet</td><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="What it does">Frostbite and slowed movement in a patch</td></tr>
+<tr><td data-label="Effect or ritual">Smoke</td><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="What it does">A choking cloud (blind smoke without Biotech)</td></tr>
+<tr><td data-label="Effect or ritual">Lightning</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">A bolt that wounds and stuns</td></tr>
+<tr><td data-label="Effect or ritual">Tanglewood</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">Nearby plants hold one target; three successes stake a vampire</td></tr>
+<tr><td data-label="Effect or ritual">Earthquake</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">Damages and stuns everyone and everything in a patch</td></tr>
+<tr><td data-label="Effect or ritual">Drowning tide</td><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="What it does">Drowns a patch. Needs deep water in range</td></tr>
+<tr><td data-label="Effect or ritual">Fire’s weal (ritual)</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">1 hour to cast. For 90 minutes fire does a tenth of its harm and can’t catch the caster alight</td></tr>
+<tr><td data-label="Effect or ritual">Hellblade (ritual)</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">1 hour to cast. For 90 minutes each melee blow adds an aggravated burn</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the fire turns on the caster.</p>
+<h2 id="mana-manipulation">Mana Manipulation<a class="anchor" href="#mana-manipulation" aria-label="Link to Mana Manipulation">#</a></h2>
+<p>
+A hedge mage holds no Mana, so it all moves through a Hallow, an object or a mage.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 16: Dot, Spells"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spells</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spells">Sense charge: a letter listing Hallows, caerns, enchanted items and vitae on the map, and your Eldritch Marks at the colony’s other homes</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spells">See Mana: for an hour, supernatural creatures and spells being cast nearby show what they are</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spells">Block a Hallow’s Mana for a day, draining a Mana a success from each hostile mage within 15 cells. Store a point of Mana in a tass item, from a Hallow or a willing mage</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Draw a Hallow’s Mana into a mage. Strip Mana from a mage, or Gnosis from a Garou; Willpower resists</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">A shield for a day that counters the next hostile spell in sight. Stop a spell mid-cast. Turn a Hallow’s Resonance</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0" role="region" aria-label="Table 17: Ritual, Dot, What it does"><table class="cols-3"><thead><tr><th scope="col">Ritual</th><th scope="col">Dot</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td data-label="Ritual">Infusion</td><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="What it does">1 hour near a Hallow: 2 of its Mana become a drink that gives a mage 1</td></tr>
+<tr><td data-label="Ritual">Shape mana</td><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="What it does">2 hours in a room: clears Blasphemy’s bad energy, and colonists there work a little faster for 3 days</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the flow snaps back and burns the caster (blunt damage).</p>
+<h2 id="oneiromancy">Oneiromancy<a class="anchor" href="#oneiromancy" aria-label="Link to Oneiromancy">#</a></h2>
+<p>
+Only works on a sleeper. Dots 1 to 3 need touch.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 18: Dot, Spells"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spells</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spells">Read the dream: shows a trait or a hidden spy, or nothing</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spells">A kind dream: a good memory</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spells">A steadying dream (1 Willpower back, or cheer) or a nightmare (bad mood, lost rest)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Send a good dream or a nightmare to any sleeper on the map, for four nights</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spells">Meld the dreams of up to five sleepers, who think better of each other. Each is steadied as at level 3, and a prisoner among them loses some resistance</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the caster falls into a nightmare and may have a mental break.</p>
+<h2 id="shadowcasting">Shadowcasting<a class="anchor" href="#shadowcasting" aria-label="Link to Shadowcasting">#</a></h2>
+<p>
+Dark.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 19: Dot, Spell"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spell</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spell">Deepen the shadows for about 3 hours. They count as darkness for witnesses</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spell">Cloak of shadow: hard to see and hit. A person you pick may see phantoms and be unnerved</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spell">Aura of panic (obvious): nearby enemies roll Willpower or flee</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Near-terror (obvious): enemies roll Willpower or lose two dice on rolls and do everything worse. Enemy turrets are stunned</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Engulfing dark (obvious): enemies roll Willpower or are stunned, and your side inside can’t be seen from outside</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the shadows turn on the caster, or something steps out of them.</p>
+<h2 id="shapeshifting">Shapeshifting<a class="anchor" href="#shapeshifting" aria-label="Link to Shapeshifting">#</a></h2>
+<p>
+Each shape lasts 90 minutes.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 20: Dot, Spell"><table class="cols-2"><thead><tr><th scope="col">Dot</th><th scope="col">Spell</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spell">Change your hair or skin colour, and look better for it (+1 beauty)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spell">Claws or scales (obvious)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spell">One animal part: a wolf’s jaws, a hawk’s eyes or gills (obvious)</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Half-shift (obvious), yourself or someone you touch</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">A small animal the colony has seen (obvious). Cast on another, it changes you both, and your gear drops</td></tr>
+</tbody></table></div>
+<p>
+Dots 4 and 5 won’t change an enemy, or another Garou or Fera.</p>
+<p>
+<strong>Botch:</strong> stuck in the shape for a day, or an animal’s mind takes over and the caster goes berserk.</p>
+<h2 id="summoning-binding-and-warding">Summoning, Binding and Warding<a class="anchor" href="#summoning-binding-and-warding" aria-label="Link to Summoning, Binding and Warding">#</a></h2>
+<p>
+Everything here is a ritual. All 15 need only dot 1, so the first dot brings every one of them. There are five areas, each with a call, a ward and a binding.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 21: Area, Calls (1 hour)"><table class="cols-2"><thead><tr><th scope="col">Area</th><th scope="col">Calls (1 hour)</th></tr></thead><tbody>
+<tr><td data-label="Area">Material</td><td data-label="Calls (1 hour)">A wild animal, small at level 1, large at 2</td></tr>
+<tr><td data-label="Area">Ephemera</td><td data-label="Calls (1 hour)">A spirit, simple at 1 and 2, self-willed at 3</td></tr>
+<tr><td data-label="Area">Necromancy</td><td data-label="Calls (1 hour)">A ghost of the level’s strength, 1 to 5</td></tr>
+<tr><td data-label="Area">Daimonic (the call is dark)</td><td data-label="Calls (1 hour)">A Goetia of the level’s strength, 1 to 5</td></tr>
+<tr><td data-label="Area">Technomantic</td><td data-label="Calls (1 hour)">A small mechanoid at 1 and 2, a turret at 3, a large mechanoid at 4 and 5</td></tr>
+</tbody></table></div>
+<p>
+A higher level reaches greater creatures: small animals and simple spirits first, then large animals, then people and self-willed spirits, then ghouls, hedge mages and hunters, and at 5 vampires, Garou and their like. It also lasts longer: 6 hours, a day, 3 days, 7 days, then 15 days.</p>
+<ul>
+<li>
+<strong>Ward</strong> (2 hours): a circle that a creature of the level’s tier or below, not on your side, crosses only by beating the ritual’s roll. Inside, it fights the caster worse.</li>
+<li>
+<strong>Bind</strong> (1 hour): at level 1 it can’t attack the caster, at 2 it also answers a question, at 3 it does one job, at 4 it follows the caster’s orders, and at 5 anyone’s.</li>
+</ul>
+<p>
+<strong>Botch:</strong> a call arrives hostile, a ward hedges in the caster for an hour a level, or the creature grows resistant to binding.</p>
+<h2 id="weather-control">Weather Control<a class="anchor" href="#weather-control" aria-label="Link to Weather Control">#</a></h2>
+<p>
+The caster rolls once for each level of the spell and adds the successes, 5 at most. Called weather covers the map for 2 hours a success.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 22: Dot, Spell, Willpower"><table class="cols-3"><thead><tr><th scope="col">Dot</th><th scope="col">Spell</th><th scope="col">Willpower</th></tr></thead><tbody>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="1 dot"><i></i></span></td><td data-label="Spell">Gentle breeze: people nearby feel better</td><td data-label="Willpower">1</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="2 dots"><i></i><i></i></span></td><td data-label="Spell">Call fog, or clear the sky</td><td data-label="Willpower">1</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="3 dots"><i></i><i></i><i></i></span></td><td data-label="Spell">Call rain and wind, or warm or cool the air by up to 15 °C</td><td data-label="Willpower">3</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Call a storm (obvious)</td><td data-label="Willpower">3</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="4 dots"><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Lightning or hail on one person under open sky (obvious)</td><td data-label="Willpower">2</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">A commanded thunderstorm or blizzard (obvious)</td><td data-label="Willpower">4</td></tr>
+<tr><td data-label="Dot"><span class="dots" role="img" aria-label="5 dots"><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Spell">Command a strike from that storm: no roll (obvious)</td><td data-label="Willpower">0</td></tr>
+</tbody></table></div>
+<p>
+<strong>Botch:</strong> the caster is struck by their own lightning, or a heat wave or cold snap sets in for a day.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="../kindred/Embrace-Bonds-and-Ghouls.html">Embrace, bonds and ghouls</a> <span>Kindred</span></li><li><a href="Hedge-Magic-Details.html">Hedge magic: rules and numbers</a></li><li><a href="Places-and-Items.html">Places and items</a></li><li><a href="Spellcasting.html">Spellcasting</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Spellcasting-Details.html"><small>Previous</small>Spellcasting: rules and numbers</a><a rel="next" href="Hedge-Magic-Details.html"><small>Next</small>Hedge magic: rules and numbers</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#who-can-learn">Who can learn</a></li><li><a href="#learning">Learning</a></li><li><a href="#casting">Casting</a></li><li><a href="#awakening">Awakening</a></li><li><a href="#other-hedge-mages">Other hedge mages</a></li><li><a href="#the-paths">The paths</a></li><li><a href="#alchemy">Alchemy</a></li><li><a href="#conjuration">Conjuration</a></li><li><a href="#conveyance">Conveyance</a></li><li><a href="#divination">Divination</a></li><li><a href="#enchantment">Enchantment</a></li><li><a href="#fascination">Fascination</a></li><li><a href="#fortune">Fortune</a></li><li><a href="#healing">Healing</a></li><li><a href="#hellfire">Hellfire</a></li><li><a href="#mana-manipulation">Mana Manipulation</a></li><li><a href="#oneiromancy">Oneiromancy</a></li><li><a href="#shadowcasting">Shadowcasting</a></li><li><a href="#shapeshifting">Shapeshifting</a></li><li><a href="#summoning-binding-and-warding">Summoning, Binding and Warding</a></li><li><a href="#weather-control">Weather Control</a></li></ul>
+  </nav>
+</div>
+<script type="application/json" id="moved">{"hedge-magic-rules-and-numbers": "Hedge-Magic-Details.html", "path-limits-and-learning": "Hedge-Magic-Details.html#path-limits-and-learning", "why-a-hedge-spell-or-ritual-didnt-work": "Hedge-Magic-Details.html#why-a-hedge-spell-or-ritual-didnt-work", "willpower-and-attributes": "Hedge-Magic-Details.html#willpower-and-attributes", "witnesses-and-dark-paths": "Hedge-Magic-Details.html#witnesses-and-dark-paths"}</script><footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

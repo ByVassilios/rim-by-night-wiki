@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installing the mods · Start and help · The Rim by Night</title>
+<meta name="description" content="What to subscribe to, the load order, adding the mods to a running save and taking them out again.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/series/Install.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Installing the mods · Start and help · The Rim by Night">
+<meta property="og:description" content="What to subscribe to, the load order, adding the mods to a running save and taking them out again.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="series" style="--accent: #a3182a; --pale: #e58a8a">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/">The shared world</a>
+    <a href="../series/" aria-current="page">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Start and help: pages</button>
+  <nav class="side" id="menu" aria-label="Start and help pages">
+  <a class="side-home" href="./">Start and help</a>
+  <details open>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Install.html" aria-current="page">Installing the mods</a>
+</li>
+      <li><a href="Choosing-Your-Mods.html">Choosing your mods</a>
+</li>
+      <li><a href="New-to-the-World-of-Darkness.html">New to the World of Darkness</a>
+</li>
+      <li><a href="How-the-Dice-Work.html">How the dice work</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Help</summary>
+    <ul>
+      <li><a href="Troubleshooting.html">Troubleshooting</a>
+</li>
+      <li><a href="Compatibility.html">Works with other mods</a>
+</li>
+      <li><a href="Glossary.html">Glossary of every mod</a>
+</li>
+    </ul>
+  </details>
+</nav>
+
+  <main id="content" class="page install">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">Start and help</a></li>
+<li>Start here</li>    </ol></nav>
+    <h1>Installing the mods</h1>
+<h2 id="what-you-need">What you need<a class="anchor" href="#what-you-need" aria-label="Link to What you need">#</a></h2>
+<ul>
+<li>
+RimWorld 1.6 or 1.7. No DLC is needed, and all of them work alongside the mods.</li>
+<li>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077">Harmony</a>.</li>
+<li>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3827268537">The Rim by Night: Core</a>. Every other mod in the series runs on it.</li>
+<li>
+One or more of the mods below. All of them are in the <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a>.</li>
+</ul>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Mod, Also needs"><table class="cols-2"><thead><tr><th scope="col">Mod</th><th scope="col">Also needs</th></tr></thead><tbody>
+<tr><td data-label="Mod"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3826613907">Kindred</a></td><td data-label="Also needs">Harmony, Core</td></tr>
+<tr><td data-label="Mod"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3831126280">Garou</a></td><td data-label="Also needs">Harmony, Core</td></tr>
+<tr><td data-label="Mod"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3834799343">Imbued</a></td><td data-label="Also needs">Harmony, Core</td></tr>
+<tr><td data-label="Mod"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3843627972">Awakened</a></td><td data-label="Also needs">Harmony, Core</td></tr>
+<tr><td data-label="Mod"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3858482231">Fera</a></td><td data-label="Also needs">Harmony, Core, Garou</td></tr>
+<tr><td data-label="Mod"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863060180">Kindred of the East</a></td><td data-label="Also needs">Harmony, Core, Kindred</td></tr>
+</tbody></table></div>
+<p>
+Fera and Kindred of the East are in beta.</p>
+<h2 id="load-order">Load order<a class="anchor" href="#load-order" aria-label="Link to Load order">#</a></h2>
+<ol>
+<li>
+Harmony</li>
+<li>
+The Rim by Night: Core</li>
+<li>
+Kindred, Garou and Imbued, in any order</li>
+<li>
+Awakened, after Kindred, Garou and Imbued</li>
+<li>
+Fera, after Garou</li>
+<li>
+Kindred of the East, after Kindred, Garou, Imbued and Fera</li>
+</ol>
+<p>
+If you use Vanilla Psycasts Expanded, or its Hemosage or Puppeteer add-ons, load them before Kindred, Garou, Imbued
+and Awakened. RimWorld’s own sort button follows all of these rules.</p>
+<h2 id="adding-them-to-a-running-save">Adding them to a running save<a class="anchor" href="#adding-them-to-a-running-save" aria-label="Link to Adding them to a running save">#</a></h2>
+<p>
+Every mod in the series can be added to a save that is already running. Keep a backup of the save first in case you want to roll back. Your existing colonists stay ordinary people until something in the game changes one of them, while the added mod’s hidden factions, courts, septs, cells or Consilia settle into the world once the save loads.</p>
+<h2 id="taking-one-out-of-a-save">Taking one out of a save<a class="anchor" href="#taking-one-out-of-a-save" aria-label="Link to Taking one out of a save">#</a></h2>
+<p>
+Turning a content mod off without this leaves the save broken.</p>
+<ol>
+<li>
+Load the save.</li>
+<li>
+Open Options, Mod settings, The Rim by Night, and find the mod’s page.</li>
+<li>
+Press its “Remove ... from this game” button. The supernatural colonists become ordinary people, the mod’s
+things, factions and sites go, and the game is saved under a new name.</li>
+<li>
+Turn the mod off in the mod list, then load the new save.</li>
+</ol>
+<p>
+Take Fera out before Garou, and Kindred of the East before Kindred: an add-on can’t load without the mod it belongs to.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="./"><small>Previous</small>Start and help</a><a rel="next" href="Choosing-Your-Mods.html"><small>Next</small>Choosing your mods</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#what-you-need">What you need</a></li><li><a href="#load-order">Load order</a></li><li><a href="#adding-them-to-a-running-save">Adding them to a running save</a></li><li><a href="#taking-one-out-of-a-save">Taking one out of a save</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>

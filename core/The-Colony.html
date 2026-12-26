@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The colony in the world · The shared world · The Rim by Night</title>
+<meta name="description" content="Beyond its home map, the colony can hold outposts and towns, hire fighters, swear itself to a faction and run its affairs from a council table.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/core/The-Colony.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="The colony in the world · The shared world · The Rim by Night">
+<meta property="og:description" content="Beyond its home map, the colony can hold outposts and towns, hire fighters, swear itself to a faction and run its affairs from a council table.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=e0ac58ef">
+<script src="../assets/wiki.js?v=e0ac58ef" defer></script>
+</head>
+<body data-base="../" data-stamp="e0ac58ef" data-section="core" style="--accent: #8f8577; --pale: #d6c39c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/" aria-current="page">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Core: pages</button>
+  <nav class="side" id="menu" aria-label="The shared world pages">
+  <a class="side-home" href="./">The shared world</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Whats-New.html">What&#39;s new in the great update</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="FAQ.html">Questions about the world</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Power and people</summary>
+    <ul>
+      <li><a href="Land.html">Land, borders and safe-conducts</a>
+</li>
+      <li><a href="Factions-and-People.html">Factions, leaders and people</a>
+</li>
+      <li><a href="Prices-on-Heads.html">Prices on heads</a>
+</li>
+      <li><a href="Intelligence.html">Intel, spies and agents</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>The colony</summary>
+    <ul>
+      <li><a href="The-Colony.html" aria-current="page">The colony in the world</a>
+</li>
+      <li><a href="Faiths.html">Faiths</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Out in the world</summary>
+    <ul>
+      <li><a href="War-and-the-Road.html">War bands, sieges and the road</a>
+</li>
+      <li><a href="Orbit.html">Life in orbit</a>
+</li>
+      <li><a href="Royalty.html">Royalty and the Empire</a>
+</li>
+      <li><a href="Towns.html">Towns: visiting, defence and ways down</a>
+</li>
+      <li><a href="Wounds.html">Wounds: bashing, lethal, aggravated</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">The shared world</a></li>
+<li>The colony</li>    </ol></nav>
+    <h1>The colony in the world</h1>
+<p>
+Beyond its home map, the colony can hold outposts and towns, hire fighters, swear itself to a faction and
+run its affairs from a council table. The <strong>Colony</strong> page on the Factions tab shows all of it.</p>
+<h2 id="outposts">Outposts<a class="anchor" href="#outposts" aria-label="Link to Outposts">#</a></h2>
+<p>
+An outpost is a place the colony holds away from home. Its people live there without a map of their
+own and send home what they make. Found one with a caravan’s <strong>Found outpost</strong> button on an empty tile;
+the people you choose stay behind. Each outpost also claims <a href="Land.html">land</a> around it.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Outpost, Sends home or does"><table class="cols-2"><thead><tr><th scope="col">Outpost</th><th scope="col">Sends home or does</th></tr></thead><tbody>
+<tr><td data-label="Outpost">Farm</td><td data-label="Sends home or does">Potatoes, more with better Plants</td></tr>
+<tr><td data-label="Outpost">Mine</td><td data-label="Sends home or does">Steel, more with better Mining</td></tr>
+<tr><td data-label="Outpost">Logging camp</td><td data-label="Sends home or does">Logs, more with better Plants</td></tr>
+<tr><td data-label="Outpost">Trade post</td><td data-label="Sends home or does">Silver, more with better Social</td></tr>
+<tr><td data-label="Outpost">Watchtower</td><td data-label="Sends home or does">Warns you 3 hours ahead when a faction settled within 30 tiles sends a raid at the colony</td></tr>
+<tr><td data-label="Outpost">Listening post</td><td data-label="Sends home or does">Learns a little more about factions settled within 25 tiles every few days</td></tr>
+</tbody></table></div>
+<p>
+Each mod adds its own, such as a herd house, a Kinfolk farm, a safehouse, a hallow or a dragon nest. Some
+only work in certain biomes; the button says which. People at an outpost mend injuries daily.</p>
+<p>
+A caravan can <strong>Join outpost</strong> to leave everything it carries there, and the outpost’s people can
+<strong>Form caravan</strong> to come home. <strong>Pack up</strong> abandons it (blocked while anyone is still on its map). An outpost with nobody left is abandoned on its own. Founding an outpost or keeping a town requires enough colonists in the caravan to stay behind.</p>
+<p>
+When raiders are coming for an outpost, a letter tells you. Your people there fight them on a map: start the fight at
+once, or use the day you have to send help. When the day runs out, the fight starts. A held town with none of your people
+in it fights alone, with its chance of holding shown.</p>
+<h2 id="held-towns">Held towns<a class="anchor" href="#held-towns" aria-label="Link to Held towns">#</a></h2>
+<p>
+Beat every defender of a town and a letter asks what to do with it. <strong>Keep the town</strong> and it becomes the
+colony’s: its people stay and pay tribute, and the faction you took it from wants it back. Or burn it.
+Burning a town of someone’s ally costs goodwill with that ally too. <strong>Enter town</strong> walks in, but
+what you build or break there isn’t kept after you leave.</p>
+<h2 id="holders">Holders<a class="anchor" href="#holders" aria-label="Link to Holders">#</a></h2>
+<p>
+An outpost or a held town can be given to a holder, someone who runs it for the colony, with an oath
+ceremony. A holder starts at 60 loyalty, more if they already think well of the colony. Below 30 an
+ambitious holder starts scheming: keeping deliveries for themselves, or selling news of the colony to
+another faction. Below 10 they may hand the place to another faction. An audience at the council table
+wins them back.</p>
+<h2 id="hired-help">Hired help<a class="anchor" href="#hired-help" aria-label="Link to Hired help">#</a></h2>
+<p>
+Fighters can be hired from other factions, from the People page or by a caravan at their town with
+<strong>Hire sellswords</strong>. A faction only sells fighters once its goodwill is high enough. Half the price is paid
+now and half when the contract ends. Refuse to pay the rest and the sellsword turns their weapon on the
+colony, and their faction remembers.</p>
+<h2 id="the-council-table">The council table<a class="anchor" href="#the-council-table" aria-label="Link to The council table">#</a></h2>
+<p>
+Build a <strong>council table</strong> (Furniture). Its room is the colony’s chamber: the grander the room, the better
+its ceremonies go. <strong>Hold a ceremony</strong> on the table picks a ceremony, what it decides, who leads it and
+who attends (only one ceremony can run at a time). A ceremony takes 1 h, and its quality comes from the room’s impressiveness (up to 30%), the leader’s Charisma + Social (up to 40%), and up to 4 attendees (8% each).</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Ceremony, Decides"><table class="cols-2"><thead><tr><th scope="col">Ceremony</th><th scope="col">Decides</th></tr></thead><tbody>
+<tr><td data-label="Ceremony">Council</td><td data-label="Decides">War on a faction, peace with an enemy, a friendly word or a public snub, a law passed or repealed</td></tr>
+<tr><td data-label="Ceremony">Audience</td><td data-label="Decides">Hears a holder, to win back their loyalty, or a known guest on the map, who leaves thinking better or worse of you</td></tr>
+<tr><td data-label="Ceremony">Parley</td><td data-label="Decides">Sits two factions at war at your table. A good one ends their war, and both remember who arranged it</td></tr>
+<tr><td data-label="Ceremony">Oath</td><td data-label="Decides">Swears the colony to a faction or breaks with one, gives a place to a holder or takes it back, or turns a caught spy</td></tr>
+<tr><td data-label="Ceremony">Naming</td><td data-label="Decides">Names a steward, a keeper of whispers or a marshal, or strips one of the post</td></tr>
+<tr><td data-label="Ceremony">Hosting</td><td data-label="Decides">Invites guests to a gathering one of the mods lets you host</td></tr>
+</tbody></table></div>
+<p>
+Some ceremonies need 15 days before you can hold them again for the same faction, person or home: a word of
+friendship, an audience, a parley between the same two factions, and the ones that earn standing, Status or
+Glory with a home you’re sworn to, such as an Elysium, a moot or an Assembly. The window shows how long is left.</p>
+<p>
+They open in a window at the table, and work the same with and without Ideology.</p>
+<h2 id="posts">Posts<a class="anchor" href="#posts" aria-label="Link to Posts">#</a></h2>
+<p>
+Appoint colonists to posts with a <strong>Naming</strong> ceremony at the council table. A post holder who is Greedy or Jealous and dislikes the colony’s leader may try a palace coup (see <a href="#plots-and-courting">Plots and courting</a>).</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Post, Does"><table class="cols-2"><thead><tr><th scope="col">Post</th><th scope="col">Does</th></tr></thead><tbody>
+<tr><td data-label="Post">Steward</td><td data-label="Does">Outpost deliveries and held town tribute are a fifth higher</td></tr>
+<tr><td data-label="Post">Keeper of whispers</td><td data-label="Does">Hidden spies show themselves 1.5x more often, listening posts learn half again as much, and you can feed lies through a courted colonist</td></tr>
+<tr><td data-label="Post">Marshal</td><td data-label="Does">Adds 4 to the defence of every outpost and held town</td></tr>
+</tbody></table></div>
+<h2 id="laws">Laws<a class="anchor" href="#laws" aria-label="Link to Laws">#</a></h2>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Law, Does"><table class="cols-2"><thead><tr><th scope="col">Law</th><th scope="col">Does</th></tr></thead><tbody>
+<tr><td data-label="Law">Curfew</td><td data-label="Does">People resent it, but hidden spies show themselves half again as often</td></tr>
+<tr><td data-label="Law">Law of silence</td><td data-label="Does">A witness your people fail to talk round still keeps quiet one time in four</td></tr>
+<tr><td data-label="Law">Martial law</td><td data-label="Does">Outposts and held towns defend themselves a third better, but people hate it and holders chafe</td></tr>
+<tr><td data-label="Law">Open gates</td><td data-label="Does">People like it and held towns pay a fifth more, but twice as many strangers who join are spies</td></tr>
+<tr><td data-label="Law">The tithe</td><td data-label="Does">Held towns pay half again as much, and their holders lose loyalty every season</td></tr>
+</tbody></table></div>
+<h2 id="the-library-and-the-vault">The library and the vault<a class="anchor" href="#the-library-and-the-vault" aria-label="Link to The library and the vault">#</a></h2>
+<p>
+A closed room with a bookcase in it makes a <strong>library</strong>. Select the bookcase and press <strong>Library</strong> to open
+the window for all of them: the libraries of a colony add up. Books count on the shelves and lying
+in the room. Books anywhere else count for nothing, and the window lists them.</p>
+<p>
+What a colonist can read, and how far they have got, is on their own tab under <strong>Books</strong>, on the page with their
+growth or powers. Only books in a library that suit them are listed, and a grey one says why it can’t teach them yet.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 5: Page, What it shows"><table class="cols-2"><thead><tr><th scope="col">Page</th><th scope="col">What it shows</th></tr></thead><tbody>
+<tr><td data-label="Page">Knowledge</td><td data-label="What it shows">Each mod’s points and tier, what the tier gives and what the next one brings. The mods’ points are never added together</td></tr>
+<tr><td data-label="Page">Books</td><td data-label="What it shows">Every book, where it is and its points. Each title counts once</td></tr>
+<tr><td data-label="Page">Projects</td><td data-label="What it shows">What each colonist is researching, writing or studying. <strong>Choose a project</strong> beside a colonist starts one, and its row’s tooltip says what it needs before it moves. Under <strong>The colony’s research</strong> is a row for each kind of supernatural in the colony. Its button is grey if that kind shares no research or has no topic open yet</td></tr>
+<tr><td data-label="Page">Visitors</td><td data-label="What it shows">Who the books and the vault may bring, raiders included, and how many points are missing</td></tr>
+<tr><td data-label="Page">Vault</td><td data-label="What it shows">The supernatural objects lying in a library, or worn or carried by a colonist, and what they’re worth</td></tr>
+</tbody></table></div>
+<div class="table" tabindex="0" role="region" aria-label="Table 6: Mod, Books, Tiers at, Objects in the vault"><table class="cols-4"><thead><tr><th scope="col">Mod</th><th scope="col">Books</th><th scope="col">Tiers at</th><th scope="col">Objects in the vault</th></tr></thead><tbody>
+<tr><td data-label="Mod">Kindred</td><td data-label="Books">A rare lore text 3, any other 1, treatises 1 each up to 10</td><td data-label="Tiers at">10, 30, 60</td><td data-label="Objects in the vault">A relic 3</td></tr>
+<tr><td data-label="Mod">Awakened</td><td data-label="Books">A grimoire its rotes’ dots, a tome its strongest chapter’s dots</td><td data-label="Tiers at">5, 12, 25</td><td data-label="Objects in the vault">An Artifact 5</td></tr>
+<tr><td data-label="Mod">Garou and Fera</td><td data-label="Books">A sept tome 1, or 2 if it teaches a rite</td><td data-label="Tiers at">None yet</td><td data-label="Objects in the vault">A fetish 2 a level, talens 1 each up to 5, the caern 5 a level</td></tr>
+<tr><td data-label="Mod">Imbued</td><td data-label="Books">A casebook 1</td><td data-label="Tiers at">None yet</td><td data-label="Objects in the vault">None</td></tr>
+<tr><td data-label="Mod">Kindred of the East</td><td data-label="Books">None</td><td data-label="Tiers at">None</td><td data-label="Objects in the vault">A jade talisman 1</td></tr>
+</tbody></table></div>
+<p>
+In a save from before the library, books that lie outside one stop counting. A letter tells you how many.</p>
+<h2 id="tales-of-the-night">Tales of the night<a class="anchor" href="#tales-of-the-night" aria-label="Link to Tales of the night">#</a></h2>
+<p>
+With Biotech, any child of the colony may want a story from a colonist who lives by night. It is one of the
+things children learn from, like lessons or radio talking, and it only comes up if the colony has such a colonist.
+The child goes to the nearest one who is awake and free, and that colonist stops work to tell the story.
+They sit down if there are two free seats close together in the room. It teaches skills as fast as a lesson, with no desk
+and no childcare work. A story breaks no Veil or Masquerade.</p>
+<p>
+A story counts once the child has listened for an hour. The child’s health tab shows the count for each kind of
+teller. At 13, a child who heard 8 from one kind knows that kind, with no breaking point. The kind they heard most
+also leaves something more:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 7: Teller, What stays with the child"><table class="cols-2"><thead><tr><th scope="col">Teller</th><th scope="col">What stays with the child</th></tr></thead><tbody>
+<tr><td data-label="Teller">Vampire or ghoul</td><td data-label="What stays with the child">Nothing more</td></tr>
+<tr><td data-label="Teller">Garou, Fera or Kinfolk</td><td data-label="What stays with the child">If they are Kinfolk who could Change, each trigger is 10 points likelier to bring the First Change</td></tr>
+<tr><td data-label="Teller">Hunter</td><td data-label="What stays with the child">2 more dice on every breaking point</td></tr>
+<tr><td data-label="Teller">Mage or hedge sorcerer</td><td data-label="What stays with the child">Seeing magic never shakes them badly, and they remember it for three hours, not one</td></tr>
+<tr><td data-label="Teller">Kuei-jin or dhampyr</td><td data-label="What stays with the child">A fresh corpse or a stranger’s death doesn’t trouble them. A dhampyr child wakes with 1 more Chi</td></tr>
+</tbody></table></div>
+<p>
+Now and then a story gives the child a nightmare, with -4 mood for half a day. The child likes the teller more for
+every story, frightening or not.</p>
+<p>
+A child the game would call a plain “colony child” at 13 gets a childhood from the tales they heard most, with about
+five points of skills. One grown in a vat keeps that childhood.</p>
+<p>
+Strangers have such pasts too. About half of the vampires, ghouls, Garou, Kinfolk, Fera, hunters, mages, Kuei-jin,
+dhampyrs and shih you meet have a childhood of their clan, tribe, breed, Creed, Path or Dharma, and the rest have an
+ordinary one. Your own colonists keep theirs when they are Embraced, Change or Awaken.</p>
+<h2 id="secrets">Secrets<a class="anchor" href="#secrets" aria-label="Link to Secrets">#</a></h2>
+<p>
+A colonist who does something their own people would punish, with only other colonists watching, has a <strong>secret</strong>. It shows
+on their tab: what they did, and that someone may have seen. Who saw stays unsaid until that person acts or you press
+<strong>Ask around</strong>, once every 5 days.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 8: Who, What counts"><table class="cols-2"><thead><tr><th scope="col">Who</th><th scope="col">What counts</th></tr></thead><tbody>
+<tr><td data-label="Who">Vampire, under a sect that keeps the Traditions</td><td data-label="What counts">Diablerie, an Embrace without leave, a breach of the Masquerade another colonist hushed up</td></tr>
+<tr><td data-label="Who">Garou</td><td data-label="What counts">A break of the Litany no other Garou saw</td></tr>
+<tr><td data-label="Who">Imbued hunter</td><td data-label="What counts">Standing by, leaving someone to a monster, or an execution, when the Creed forbids it</td></tr>
+<tr><td data-label="Who">Mage</td><td data-label="What counts">A crime under the Lex Magica no outsider saw</td></tr>
+</tbody></table></div>
+<p>
+About once a season a secret moves. A friend keeps it. A colonist of high Humanity, Honor, Virtue or Wisdom may go and tell.
+A greedy one, or one who dislikes the doer, asks a price: something from your stores, the best free bed or a few idle days. Four
+payments end it. Say no, or nothing for 15 days, and half the time they tell. The doer may also want to confess, which costs
+less than being found out. At most one letter about secrets comes every 5 days.</p>
+<p>
+Reading a vampire’s aura shows diablerie, and a mage’s Know Nature or Mental Scan shows every secret the subject hides.</p>
+<p>
+A child under 13 who knows may say it in front of a visitor, a small breach. Right-click the child to ask them to keep quiet.</p>
+<h2 id="rumours-and-rivals">Rumours and rivals<a class="anchor" href="#rumours-and-rivals" aria-label="Link to Rumours and rivals">#</a></h2>
+<p>
+Stories pass in ordinary talk, true ones and lies. Whoever believes one thinks up to 12 less of the person it’s about, until it dies
+after 20 days. That person can answer each story once, from their tab.</p>
+<p>
+Colonists who can’t stand each other tell lies and split friends on their own. Kind ones make peace with a rival, and so can a doctor
+who tends one. You can order all three by right-clicking a colonist. A lie told badly is seen through, and costs the liar 20
+opinion with both.</p>
+<p>
+Turn any of this off under “Intrigue and diplomacy” in the settings.</p>
+<h2 id="hearings-and-how-to-win-one">Hearings, and how to win one<a class="anchor" href="#hearings-and-how-to-win-one" aria-label="Link to Hearings, and how to win one">#</a></h2>
+<p>
+When a vampire’s court, a sept, a cell or a Consilium learns a colonist’s secret, or puts a price on them that isn’t a death sentence, it
+calls them to a <strong>hearing</strong>. Attend, and a judge comes to the colony for half a day: the Prince or the Sheriff, the nearest sept’s elder,
+the cell’s most seasoned hunter, or the Provost. Select the accused, or one colonist speaking for them, and right-click the judge.
+In the window, pick Plead or Argue and click the charge: that gives all three answers, and the window shows each roll, what the judge made of it and the verdict. The judge leaves right after.</p>
+<p>
+To win a hearing, the accused gives three answers, each Charisma or Manipulation + Social at 6, a point harder for a Serious charge and two for a Capital one. A confession
+makes it a point easier, and so does each of up to two colonists who think well of the accused. Three answers that land clear them and lift
+the price. Two leave a debt: a trivial boon to the Prince, a point of Honor, the net’s trust or a penance with the Consilium. Fewer, or
+refusing, mean a season of shame: a bad mood, and others of their kind think less of them.</p>
+<p>
+A rumour about a colonist can be taken to a hearing from their tab to clear the name. If it was a lie and the hearing still goes against
+them, they hold it against whoever started it. The same goes for a frame that comes out later. Mages answer for real crimes before the Lex.</p>
+<h2 id="plots-and-courting">Plots and courting<a class="anchor" href="#plots-and-courting" aria-label="Link to Plots and courting">#</a></h2>
+<p>
+With 4 or more colonists of one kind, some may <strong>plot</strong> against their leader, or against one whose secret they know. You get a warning
+letter with both sides, their power and the odds. Backing a side counts as two backers. The plotters meet 3 times at night, and each
+meeting costs secrecy, more if someone sees them. A Kindred with Auspex, a Philodox or a mage with Mind nearby gives it away. Once it’s out,
+punish the leader, pardon them all or let the target decide. Otherwise the move comes 20 to 40 days later. Whoever loses carries a season’s
+shame. Nobody dies of it or leaves, and there is at most one plot a year, never during a raid.</p>
+<p>
+A Greedy or Jealous post holder who dislikes the colony’s leader may try a <strong>coup</strong>, winning over the other post holders one a week. With
+half of them the lead is theirs. Warn the leader and you choose: purge them from every post, take away the one they used, or pardon them.</p>
+<p>
+A rival faction may <strong>court</strong> an unhappy colonist of one of the kinds: the Sabbat, the Wyrm, hunter-net or the Seers of the Throne. First a
+rumour, then their offer. Talk them round, give them what they want, feed lies through them if you have a spymaster, or let it run. Let run,
+they stay and resent it, unless “colonists may leave” is on in the settings.</p>
+<h2 id="vows">Vows<a class="anchor" href="#vows" aria-label="Link to Vows">#</a></h2>
+<p>
+After a death, a rescue or a betrayal, a letter may ask if a colonist can swear something. Say no, or nothing, and nothing happens. A
+vow shows on their tab; hover it to see what keeps and breaks it.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 9: Vow, Offered when, Kept, Broken"><table class="cols-4"><thead><tr><th scope="col">Vow</th><th scope="col">Offered when</th><th scope="col">Kept</th><th scope="col">Broken</th></tr></thead><tbody>
+<tr><td data-label="Vow">Vengeance</td><td data-label="Offered when">Someone they loved is killed and the killer gets away</td><td data-label="Kept">The killer dies by any colonist’s hand</td><td data-label="Broken">Peace with the killer’s people, or letting the killer walk off unhurt nearby</td></tr>
+<tr><td data-label="Vow">Protection</td><td data-label="Offered when">Someone saves them from bleeding to death or sets them free from captivity</td><td data-label="Kept">That person lives out the year</td><td data-label="Broken">They die while the one who swore is there and on their feet</td></tr>
+<tr><td data-label="Vow">Never again</td><td data-label="Offered when">A vampire of Humanity 6 or more fed on the unwilling, or a hunter stood by or abandoned someone</td><td data-label="Kept">A year without it</td><td data-label="Broken">Doing it again</td></tr>
+<tr><td data-label="Vow">Truth</td><td data-label="Offered when">Their secret is told</td><td data-label="Kept">A year without a lie</td><td data-label="Broken">Spreading a false story or lying to a faction for the colony</td></tr>
+<tr><td data-label="Vow">No forgiveness</td><td data-label="Offered when">Their secret is told</td><td data-label="Kept">The teller leaves or dies</td><td data-label="Broken">Making peace with them</td></tr>
+</tbody></table></div>
+<p>
+A vow kept is +8 mood for 10 days, and one broken -10, fading over 15. A vampire gets a point of Willpower back, or tests Humanity. A
+Garou gains or loses a point of Honor, two if it was sworn before a Philodox of the colony. A hunter gains a point of Conviction, or
+risks a derangement. For a mage a broken vow is an act of hubris. A vow made to an outsider also counts toward the colony’s word.</p>
+<h2 id="who-inherits">Who inherits<a class="anchor" href="#who-inherits" aria-label="Link to Who inherits">#</a></h2>
+<p>
+Who gets a dead colonist’s things? When a colonist dies and leaves a fetish, a grimoire, a masterwork or legendary piece, a relic of their faith or a good bedroom of their
+own, a letter names up to three who could have it: the closest kin first, then packmates and friends. Whoever is passed over thinks 10
+less of the heir for 30 days. Let the first two settle it and the stronger takes it, sometimes after a fistfight.</p>
+<h2 id="swearing-to-a-faction">Swearing to a faction<a class="anchor" href="#swearing-to-a-faction" aria-label="Link to Swearing to a faction">#</a></h2>
+<p>
+The colony has a rank in each faction: friend, trusted friend, honoured friend. Raise it with <strong>Ask to be
+raised</strong> on the People page. Once a faction counts you an honoured friend, it will take the colony’s oath
+at an oath ceremony. Sworn, the colony pays tribute in silver every season (150 silver per rank; missing it costs deeds and changes goodwill by -15) and
+marches when its liege goes to war, and the liege may send fighters when raiders attack the colony or ambush a caravan, unless the raiders are
+its own allies. The chance is 30% for a retainer, 50% for a vassal, 60% for a lord and 70% for a warden, and more of them come at a higher rank. Tribute paid on time (10 deeds), missions done for the liege’s people (15 deeds) and its enemies killed (2 deeds) all
+count as deeds, and 60 deeds raise the colony’s rank: retainer, vassal, lord, warden of the region.
+Breaking the oath, at a ceremony or from the Colony page, changes goodwill by -60 and is taken as betrayal, worst under a king or a
+dictator.</p>
+<h2 id="the-restless-dead">The restless dead<a class="anchor" href="#the-restless-dead" aria-label="Link to The restless dead">#</a></h2>
+<p>
+Colonists, prisoners and slaves who die in the colony’s care are remembered for 60 days (one year). A violent or bad death and an unburied body both make them much likelier to return, and a new (dark) moon doubles the chance. At most one ghost walks at a time.</p>
+<p>
+For the first nights there are signs around the colony: dreams, spooked animals, knocked items and chilled rooms. On night 3 to 4 the dead shows itself. Select a colonist and right-click the ghost to talk (it answers only so many questions a day):</p>
+<ul>
+<li>
+About 25% of returning dead don’t know they are dead and must be told first (roll at difficulty 6).</li>
+<li>
+Once you learn what it wants (a proper burial, an apology from someone who hated it, or justice against its killer) and fulfil it, the ghost leaves in peace and loved ones get a goodbye thought.</li>
+<li>
+Left alone, the haunting grows a step every 5 days (colder rooms, nightmares, doors opening). After <strong>Days before an ignored ghost turns hostile</strong> (default 15 days, range 5 to 60 or Never), it turns into a hostile <strong>Spectre</strong> that attacks the living with ghostly powers.</li>
+</ul>
+<h2 id="ambitions-backgrounds-virtues-and-beasts">Ambitions, Backgrounds, Virtues and beasts<a class="anchor" href="#ambitions-backgrounds-virtues-and-beasts" aria-label="Link to Ambitions, Backgrounds, Virtues and beasts">#</a></h2>
+<ul>
+<li>
+<strong>Ambitions:</strong> each supernatural colonist is offered 3 ambitions at a time. Declining or dropping one starts a wait (<strong>Days between ambition offers</strong>, default 5 days, range 1 to 30) before the next letter. After the first letter, 33.33% of offers include a long ambition.</li>
+<li>
+<strong>Backgrounds:</strong> Allies, Contacts, Fame, Influence, Mentor and Resources are shared across mods and bought with standing at your home. Rivals can strike at a Background dot; answer the letter in time or lose the dot.</li>
+<li>
+<strong>Virtues and Vices:</strong> kinds that use Virtues and Vices (such as mages) gain back all Willpower once a day by acting on their Virtue, and 1 Willpower once an hour by indulging their Vice (or 1 a night from sleep). Acting on a Virtue within the last hour adds 1 die to soul rolls; indulging a Vice takes 1 die away.</li>
+<li>
+<strong>Trained beasts and the kennel:</strong> build a <strong>Kennel</strong> and assign up to 6 animals and a kennel master so they learn half again as fast and forget training at half the rate. Trained animals can watch for enemies, sniff out hidden foes, hunt small game, guard posts, carry messages to towns up to 25 tiles away, or scout the spirit side for 3 hours (once every 1 day). Flying animals can also be sent to scout world tiles and towns.</li>
+</ul>
+
+    <footer class="end">
+      <p class="source">Last changed 26 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Land.html">Land, borders and safe-conducts</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="Intelligence.html"><small>Previous</small>Intel, spies and agents</a><a rel="next" href="Faiths.html"><small>Next</small>Faiths</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#outposts">Outposts</a></li><li><a href="#held-towns">Held towns</a></li><li><a href="#holders">Holders</a></li><li><a href="#hired-help">Hired help</a></li><li><a href="#the-council-table">The council table</a></li><li><a href="#posts">Posts</a></li><li><a href="#laws">Laws</a></li><li><a href="#the-library-and-the-vault">The library and the vault</a></li><li><a href="#tales-of-the-night">Tales of the night</a></li><li><a href="#secrets">Secrets</a></li><li><a href="#rumours-and-rivals">Rumours and rivals</a></li><li><a href="#hearings-and-how-to-win-one">Hearings, and how to win one</a></li><li><a href="#plots-and-courting">Plots and courting</a></li><li><a href="#vows">Vows</a></li><li><a href="#who-inherits">Who inherits</a></li><li><a href="#swearing-to-a-faction">Swearing to a faction</a></li><li><a href="#the-restless-dead">The restless dead</a></li><li><a href="#ambitions-backgrounds-virtues-and-beasts">Ambitions, Backgrounds, Virtues and beasts</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>
