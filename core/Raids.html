@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raids · The shared world · The Rim by Night</title>
+<meta name="description" content="Raids that split into groups, raiders who use cover and climb walls, raiders who hold a room and make demands, and infiltrators.">
+<link rel="canonical" href="https://byvassilios.github.io/rim-by-night-wiki/core/Raids.html"><meta property="og:site_name" content="The Rim by Night">
+<meta property="og:title" content="Raids · The shared world · The Rim by Night">
+<meta property="og:description" content="Raids that split into groups, raiders who use cover and climb walls, raiders who hold a room and make demands, and infiltrators.">
+<meta property="og:image" content="https://byvassilios.github.io/rim-by-night-wiki/img/core-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(localStorage.getItem('rbn-theme')==='light')document.documentElement.dataset.theme='light';</script>
+<link rel="stylesheet" href="../assets/wiki.css?v=f6d4c399">
+<script src="../assets/wiki.js?v=f6d4c399" defer></script>
+</head>
+<body data-base="../" data-stamp="f6d4c399" data-section="core" style="--accent: #8f8577; --pale: #d6c39c">
+<a class="skip" href="#content">Skip to the page</a>
+<header class="top">
+  <a class="wordmark" href="../">The Rim <i>by</i> Night</a>
+  <nav class="global" aria-label="Site">
+    <details class="mods">
+      <summary>Mods</summary>
+      <ul>
+        <li style="--accent: #b3182d; --pale: #ec8a96"><a href="../kindred/"><b>Kindred</b> <span>Vampire: The Masquerade</span></a></li>
+        <li class="dlc" style="--accent: #2f9a72; --pale: #7fcbae"><a href="../kote/"><b>Kindred of the East</b> <span>The Kuei-jin</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #5d9440; --pale: #a5cf89"><a href="../garou/"><b>Garou</b> <span>Werewolf: The Apocalypse</span></a></li>
+        <li class="dlc" style="--accent: #b87a35; --pale: #dfae74"><a href="../fera/"><b>Fera</b> <span>The Changing Breeds</span> <em class="status">In beta</em></a></li>
+        <li style="--accent: #c9992f; --pale: #e6c36c"><a href="../imbued/"><b>Imbued</b> <span>Hunter: The Reckoning</span></a></li>
+        <li style="--accent: #6670c8; --pale: #a9b1f3"><a href="../awakened/"><b>Awakened</b> <span>Mage: The Awakening</span></a></li>
+      </ul>
+    </details>
+    <a href="../bestiary/">Bestiary</a>
+    <a href="../quests/">Quests</a>
+    <a href="../items/">Items</a>
+    <a href="../howto/">How-To</a>
+    <a href="../core/" aria-current="page">The shared world</a>
+    <a href="../series/">Start &amp; help</a>
+  </nav>
+  <form class="find" role="search" aria-label="Quick search" action="../search.html">
+    <label class="hide" for="q">Search the wiki</label>
+    <input type="search" id="q" name="q" placeholder="Search powers, creatures, quests, how-to…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="hits" id="hits" role="listbox" aria-label="Search results" hidden></div>
+  </form>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Dark and Light theme" title="Switch Dark / Light theme">Light</button>
+</header>
+<div class="wrap">
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Core: pages</button>
+  <nav class="side" id="menu" aria-label="The shared world pages">
+  <a class="side-home" href="./">The shared world</a>
+  <details>
+    <summary>Start here</summary>
+    <ul>
+      <li><a href="Whats-New.html">What&#39;s new in the great update</a>
+</li>
+      <li><a href="Interface.html">Menus and buttons</a>
+</li>
+      <li><a href="The-Storyteller.html">The Storyteller</a>
+</li>
+      <li><a href="FAQ.html">Questions about the world</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Power and people</summary>
+    <ul>
+      <li><a href="Land.html">Land, borders and safe-conducts</a>
+</li>
+      <li><a href="Factions-and-People.html">Factions, leaders and people</a>
+</li>
+      <li><a href="How-People-Answer.html">How people answer</a>
+</li>
+      <li><a href="Prices-on-Heads.html">Prices on heads</a>
+</li>
+      <li><a href="Intelligence.html">Intel, spies and agents</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>The colony</summary>
+    <ul>
+      <li><a href="The-Colony.html">The colony in the world</a>
+</li>
+      <li><a href="Famous-Gear.html">Famous weapons and clothes</a>
+</li>
+      <li><a href="Faiths.html">Faiths</a>
+</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>Out in the world</summary>
+    <ul>
+      <li><a href="War-and-the-Road.html">War bands, sieges and the road</a>
+</li>
+      <li><a href="Raids.html" aria-current="page">Raids</a>
+</li>
+      <li><a href="Witnesses.html">Witnesses and suspicion</a>
+</li>
+      <li><a href="Moonlight.html">Moonlight</a>
+</li>
+      <li><a href="Portable-Camp.html">The portable camp</a>
+</li>
+      <li><a href="Orbit.html">Life in orbit</a>
+</li>
+      <li><a href="Royalty.html">Royalty and the Empire</a>
+</li>
+      <li><a href="Towns.html">Towns: visiting, defence and ways down</a>
+</li>
+      <li><a href="Wounds.html">Wounds: bashing, lethal, aggravated</a>
+</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Reference</summary>
+    <ul>
+      <li><a href="Reference-Events.html">Every event</a>
+</li>
+      <li><a href="Reference-Missions.html">Every mission and quest</a>
+</li>
+      <li><a href="Reference-Items.html">Every item</a>
+</li>
+      <li><a href="Reference-Buildings.html">Every building</a>
+</li>
+      <li><a href="Reference-People.html">People, factions and creatures</a>
+</li>
+      <li><a href="Reference-Conditions.html">Every condition</a>
+</li>
+      <li><a href="Reference-Thoughts.html">Every thought and mood</a>
+</li>
+      <li><a href="Reference-Minds.html">Mental states and inspirations</a>
+</li>
+      <li><a href="Reference-Settings.html">Every setting</a>
+</li>
+      <li><a href="Reference-Alerts.html">Every alert</a>
+</li>
+      <li><a href="Reference-Other.html">Everything else</a>
+</li>
+    </ul>
+  </details>
+  <ul class="kin">
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</nav>
+
+  <main id="content" class="page guide">
+    <nav class="crumbs" aria-label="Breadcrumbs"><ol>
+      <li><a href="../">Home</a></li><li><a href="./">The shared world</a></li>
+<li>Out in the world</li>    </ol></nav>
+    <h1>Raids</h1>
+<p>
+A raid on your colony may split up to go after several things at once. Raiders move to better cover, some try to
+take a room and bargain for it, and a few powers get over your walls. All of this works with every mod in the series.</p>
+<h2 id="raids-that-split-up">Raids that split up<a class="anchor" href="#raids-that-split-up" aria-label="Link to Raids that split up">#</a></h2>
+<p>
+A hostile raid with more than 10 people who can fight splits into two to
+4 groups. One group always attacks the colony. Each other group gets a target
+of its own:</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 1: Target, When, What the group does"><table class="cols-3"><thead><tr><th scope="col">Target</th><th scope="col">When</th><th scope="col">What the group does</th></tr></thead><tbody>
+<tr><td data-label="Target">Your prisoners</td><td data-label="When">You hold one of the raiders’ own people</td><td data-label="What the group does">Breaks in, lets them out and leaves with them</td></tr>
+<tr><td data-label="Target">Stores</td><td data-label="When">You have something worth taking in the library vault or your stores</td><td data-label="What the group does">Steals it</td></tr>
+<tr><td data-label="Target">Beds</td><td data-label="When">At least 3 colonists’ beds</td><td data-label="What the group does">Attacks where they sleep</td></tr>
+<tr><td data-label="Target">Walls</td><td data-label="When">You have walls</td><td data-label="What the group does">Breaks in at the weakest one</td></tr>
+<tr><td data-label="Target">Way out</td><td data-label="When">A raid in four groups</td><td data-label="What the group does">Holds the edge they came from</td></tr>
+</tbody></table></div>
+<p>
+Sieges, sappers, breachers, drop pods into the colony, mechanoids, insects and Anomaly’s creatures don’t split. When
+the group that attacks the colony flees, the others leave soon after.</p>
+<p>
+The raid letter says nothing about groups. A message names them when your night watch hears the raid coming, or when an
+awake colonist with keen senses sees or hears one of the groups within 40 cells. It needs the setting <strong>Colonists use powers outside fights</strong>.</p>
+<p>
+The setting <strong>Raids split up</strong> turns this off. It is on the <strong>Enemies and visitors</strong> page, under <strong>In a fight</strong>.</p>
+<h2 id="raiders-who-use-the-ground">Raiders who use the ground<a class="anchor" href="#raiders-who-use-the-ground" aria-label="Link to Raiders who use the ground">#</a></h2>
+<p>
+With <strong>Careful raiders</strong> on, raiders who attack the colony do more than stand where they first stopped to shoot.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 2: Raiders, Take better cover, Flank, Back off"><table class="cols-4"><thead><tr><th scope="col">Raiders</th><th scope="col">Take better cover</th><th scope="col">Flank</th><th scope="col">Back off</th></tr></thead><tbody>
+<tr><td data-label="Raiders">Industrial tech and above</td><td data-label="Take better cover">Yes</td><td data-label="Flank">Yes</td><td data-label="Back off">Yes</td></tr>
+<tr><td data-label="Raiders">Medieval</td><td data-label="Take better cover">Yes</td><td data-label="Flank">Yes</td><td data-label="Back off">No</td></tr>
+<tr><td data-label="Raiders">Tribal and animal-age</td><td data-label="Take better cover">No</td><td data-label="Flank">No</td><td data-label="Back off">No</td></tr>
+<tr><td data-label="Raiders">Supernatural kinds, any tech</td><td data-label="Take better cover">Yes</td><td data-label="Flank">Only fast stalkers and brawlers</td><td data-label="Back off">Yes</td></tr>
+</tbody></table></div>
+<ul>
+<li>
+A raider under fire in the open moves to cover within 8 cells that still
+lets them shoot.</li>
+<li>
+In a group of 6 or more, up to a third go round to your side, out of sight where
+they can, and wait there before they attack.</li>
+<li>
+3 raiders or fewer who face at least twice as many guns, and are losing, pull back
+to their own people or try another side. They do this once a raid.</li>
+</ul>
+<p>
+Raiders in a mental break or a frenzy do none of it. Nor do animals, mechanoids or your own colonists.</p>
+<h2 id="who-leads-them">Who leads them<a class="anchor" href="#who-leads-them" aria-label="Link to Who leads them">#</a></h2>
+<p>
+The character of a faction’s leader matters. It changes what its raids go for, how many people they lose before they
+run, and whether they take captives. No letter tells you which leader does what. A new leader changes the next raid.
+See <a href="Factions-and-People.html">Factions, leaders and people</a>.</p>
+<p>
+The setting <strong>Leaders shape raids</strong> turns this off.</p>
+<h2 id="survivors-tell">Survivors tell<a class="anchor" href="#survivors-tell" aria-label="Link to Survivors tell">#</a></h2>
+<p>
+Raiders who get home tell their faction where it went wrong. If 3 or more of a raid
+are killed or taken on one side of the map, and at least one raider gets away, that faction knows the side is deadly for
+6 days. Its raids then walk in from another side
+60% of the time. Raiders you let go count as getting home. If nobody gets
+home, the faction learns nothing.</p>
+<p>
+The setting <strong>Raiders remember deadly sides</strong> turns this off.</p>
+<h2 id="raiders-who-hold-a-room">Raiders who hold a room<a class="anchor" href="#raiders-who-hold-a-room" aria-label="Link to Raiders who hold a room">#</a></h2>
+<p>
+Some raids of 6 or more people take a room instead of fighting you for the whole
+colony. Vampires, hunters and the other people of these mods do it in 15% of such
+raids, and other raiders with industrial tech or better in 5%. It never happens
+in your first 2 raids, or twice within
+20 days.</p>
+<p>
+They pick a roofed room with a door of yours: a library first, then an altar or sacred ground, then a relic’s room,
+then your stores. They go in, shut the doors and send a letter with one demand. You have
+12 h to answer.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 3: Demand, What it costs you"><table class="cols-2"><thead><tr><th scope="col">Demand</th><th scope="col">What it costs you</th></tr></thead><tbody>
+<tr><td data-label="Demand">Silver or goods</td><td data-label="What it costs you">A tenth of your items’ wealth, from 300 to 3000 silver</td></tr>
+<tr><td data-label="Demand">A person</td><td data-label="What it costs you">One of theirs you hold, someone they put a price on, or a colonist who wronged them. That person leaves with them</td></tr>
+<tr><td data-label="Demand">A relic or book</td><td data-label="What it costs you">One they claim, or one made for their kind</td></tr>
+<tr><td data-label="Demand">A promise</td><td data-label="What it costs you">An oath to their faction, or a truce that you pay for</td></tr>
+</tbody></table></div>
+<ul>
+<li>
+<strong>give it</strong>: They leave.</li>
+<li>
+<strong>refuse</strong>, or no answer: They wreck the room for 2 h, then attack or leave.</li>
+<li>
+<strong>talk them down</strong>: Your best talker rolls once. Success halves a price, or ends a demand for a person and they leave.</li>
+</ul>
+<p>
+You can drive them out at any time. They flee once half of them are dead, down or taken. If you pay and then attack them
+as they leave, you <a href="Factions-and-People.html#the-colonys-word">break your word</a>.</p>
+<p>
+The setting <strong>Raiders hold buildings</strong> turns this off.</p>
+<h2 id="infiltrators">Infiltrators<a class="anchor" href="#infiltrators" aria-label="Link to Infiltrators">#</a></h2>
+<p>
+A raid of 8 or more from one of these mods’ peoples has a
+30% chance of an infiltrator, and of two from
+20. Only a raider with a power to go unseen or to look like someone else can
+be one.</p>
+<p>
+An infiltrator waits for the fighting to start, goes round it and tries one of these: free the raiders’ people from your
+cells, kill a colonist in their sleep, or steal the best thing in your vault. Then it leaves.</p>
+<p>
+Your colonists can see through its power as they would any other time. An awake colonist with keen senses within
+15 cells also gets extra chances. A letter names who saw it and what it came
+for. Once wounded after that, it leaves the map.</p>
+<p>
+The setting <strong>Infiltrators in raids</strong> turns this off.</p>
+<h2 id="over-the-walls">Over the walls<a class="anchor" href="#over-the-walls" aria-label="Link to Over the walls">#</a></h2>
+<p>
+Walls don’t stop everyone. A power that climbs or leaps gets over, for your colonists and for enemies alike. There are
+no ladders, and strength alone isn’t enough.</p>
+<div class="table" tabindex="0" role="region" aria-label="Table 4: Who, How"><table class="cols-2"><thead><tr><th scope="col">Who</th><th scope="col">How</th></tr></thead><tbody>
+<tr><td data-label="Who">Vampires with Feral Claws, bone spurs or the Horrid Form</td><td data-label="How">Climb, at 2 lower difficulty</td></tr>
+<tr><td data-label="Who">Vampires with Potence</td><td data-label="How">Climb, with their Potence dots added to the roll</td></tr>
+<tr><td data-label="Who">Ananasi in any form but Homid</td><td data-label="How">Climb without a roll</td></tr>
+<tr><td data-label="Who">Vampires with Flight (Take Wing)</td><td data-label="How">Fly over</td></tr>
+<tr><td data-label="Who">Garou with Hare’s Leap, Great Leap or Wings of Pegasus</td><td data-label="How">Leap or fly over</td></tr>
+<tr><td data-label="Who">Vampires with Leaps and Bounds or Mercury Step</td><td data-label="How">Leap or step over</td></tr>
+</tbody></table></div>
+<p>
+To climb, draft the colonist, right-click a spot beyond the wall and pick <strong>Climb over the wall</strong>. Each try takes 3
+seconds and rolls Dexterity + Melee at difficulty 6 for rock and rough stone,
+difficulty 8 for anything smoother. One success gets them over. A botch drops them with
+a small bruise. The climber can be hit while at the wall.</p>
+<p>
+You can’t climb with a roof over either side, through more than 3 cells of wall,
+or while carrying someone.</p>
+<p>
+Hare’s Leap, Great Leap and Leaps and Bounds roll Strength + Melee at difficulty 3 to clear a wall. With no success the leaper lands on the near side and the power is
+still spent. Hare’s Leap and Take Wing can’t come down under a roof on the far side.</p>
+<p>
+An enemy who can cross does so when walking in is more than twice as far as the straight line, or there’s no way in.
+They don’t go alone before the fighting starts.</p>
+<p>
+The setting <strong>Enemies climb walls</strong> turns this off for enemies. Your colonists can still climb.</p>
+
+    <footer class="end">
+      <p class="source">Last changed 27 December 2026.        Something wrong? <a href="https://discord.gg/79ZgGkmKkx">Tell us on Discord</a>.</p>
+      <nav class="related" aria-labelledby="related"><h2 id="related">Related pages</h2>
+        <ul><li><a href="Witnesses.html">Witnesses and suspicion</a></li><li><a href="War-and-the-Road.html">War bands, sieges and the road</a></li><li><a href="Factions-and-People.html">Factions, leaders and people</a></li></ul>
+      </nav>
+      <nav class="turn" aria-label="Previous and next page">
+<a rel="prev" href="War-and-the-Road.html"><small>Previous</small>War bands, sieges and the road</a><a rel="next" href="Witnesses.html"><small>Next</small>Witnesses and suspicion</a>      </nav>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="On this page"><h2>On this page</h2>
+    <ul><li><a href="#raids-that-split-up">Raids that split up</a></li><li><a href="#raiders-who-use-the-ground">Raiders who use the ground</a></li><li><a href="#who-leads-them">Who leads them</a></li><li><a href="#survivors-tell">Survivors tell</a></li><li><a href="#raiders-who-hold-a-room">Raiders who hold a room</a></li><li><a href="#infiltrators">Infiltrators</a></li><li><a href="#over-the-walls">Over the walls</a></li></ul>
+  </nav>
+</div>
+<footer class="foot">
+  <img src="../img/dark-pack-logo.png" width="120" alt="Dark Pack logo" loading="lazy">
+  <p>This is not official World of Darkness material. Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href="https://www.worldofdarkness.com">worldofdarkness.com</a>.</p>
+  <ul>
+    <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841910475">Workshop collection</a></li>
+    <li><a href="https://discord.gg/79ZgGkmKkx">Discord</a></li>
+    <li><a href="../series/Glossary.html">Glossary</a></li>
+    <li><a href="../series/Troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+</footer>
+</body>
+</html>
